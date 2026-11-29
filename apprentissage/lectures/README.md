@@ -8,7 +8,8 @@ Ce fichier est refait par `python scripts/lectures.py index`.
 
 | Lu le | Fiche de lecture | Organisme | Document | Statut |
 |---|---|---|---|---|
-| 2026-11-27 | [[2026-11-27-faq-pea-et-pea-pme-eti\|FAQ PEA et PEA PME-ETI]] | AMF | [PDF](https://www.amf-france.org/sites/institutionnel/files/pdf/59241/fr/FAQ_PEA_et_PEA_PME-ETI.pdf?1772813436) | ⏳ à vérifier |
+| 2026-11-29 | [[2026-11-29-the-gt-score-a-robust-objective-function-for-reducing-overfi\|The GT-Score: A Robust Objective Function for Reducing Overfitting in Data-Driven Trading Strategies]] | arXiv (q-fin.ST), Sheppert | [PDF](https://arxiv.org/pdf/2602.00080) | ⏳ à vérifier |
+| 2026-11-27 | [[2026-11-27-faq-pea-et-pea-pme-eti\|FAQ PEA et PEA PME-ETI]] | AMF | [PDF](https://www.amf-france.org/sites/institutionnel/files/pdf/59241/fr/FAQ_PEA_et_PEA_PME-ETI.pdf?1772813436) | ✅ relue le 2026-11-27 |
 | 2026-11-26 | [[2026-11-26-accessible-color-sequences-for-data-visualization\|Accessible Color Sequences for Data Visualization]] | arXiv (Petroff, Johns Hopkins) | [PDF](https://arxiv.org/pdf/2107.02270) | ✅ relue le 2026-11-26 |
 | 2026-11-25 | [[2026-11-25-detailed-study-of-a-moving-average-trading-rule\|Detailed study of a moving average trading rule]] | arXiv (Université de São Paulo, Cincinnati) | [PDF](https://arxiv.org/pdf/1907.00212) | ✅ relue le 2026-11-25 |
 | 2026-11-24 | [[2026-11-24-financial-stability-review-may-2026\|Financial Stability Review, May 2026]] | Banque centrale européenne | [PDF](https://www.ecb.europa.eu/press/financial-stability-publications/fsr/pdf/ecb.fsr202605~50566915a7.en.pdf) | ✅ relue le 2026-11-24 |
