@@ -28,6 +28,7 @@ Une leçon par ligne, datée, 60 lignes au plus. Relue chaque nuit avant de trav
 - 2026-11-26 · Nuit sans changement : rien ne gênait, étude faite ; ne pas forcer. Une recherche web donne peu : préférer WebFetch d'une page précise.
 - 2026-11-27 · Deuxième nuit sans changement ; une adresse GitHub devinée donne 404 : ne fetch que des adresses déjà vues. Details (GOV.UK) : replier seulement le secondaire.
 - 2026-11-28 · Troisième nuit sans changement ; la capture de rendre est pleine page : ouvrir à part une fenêtre 390×844. Études (a) et (e) en retard.
+- 2026-11-29 · Graphique ETF à 360 px vérifié (CAC.PA) ✅ ; choisir un ETF qui a une courbe ; nuit sans changement.
 
 ## Ce qui a été annulé, et pourquoi
 
