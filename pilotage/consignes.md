@@ -9,9 +9,9 @@ Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour ch
 - Les commits « Propriétaire : » du 27/11 (67af515, 5a42a52, 0e01fb0 et suivants) sont **voulus par le propriétaire** : agent Journaux, 7 onglets, petits prix sous **10 €** au lieu de 2 €. Le 🔴 « titre retiré : 10 petits prix (moins de 2 €) » du contrôle design vient de ce choix : **ne pas annuler**, écrire « ✅ gardé, choix du propriétaire » dans le rapport. Il disparaît seul après 30 h.
 
 ## Priorités pour l'agent de nuit
-- (28/11) D-20261128-1 (note « sortir du PEA ») confirmée ✅, texte relu contre la FAQ AMF p. 2. Réalise l'idée n° 91 (repère inflation zone euro, **source Eurostat ouverte**, rien en extrait) ou n° 87 si une date officielle est publiée. Ligne à **12 colonnes** dans le **tableau**.
-- (28/11) **Presse** : 2 articles entiers de 2 sources, 2 chiffres du corps de chaque, **date de l'article lue** ; sinon « ❔ bloqué ».
-- (28/11) Éligibilité : 18 « à vérifier » (20 hier). Une **page ouverte** pour ALV.DE puis IBE.MC ; sinon « ❔ bloqué ».
+- (29/11) D-20261129-1 (compte à rebours BCE/Fed, idée n° 85) réalisée par le chef. Prends n° 94 (renoter) ou n° 87 si une date officielle est lisible ; **cherche le mot-clé dans `scripts/` avant** (n° 91 était un doublon). Ligne à **12 colonnes** dans le **tableau**.
+- (29/11) **Presse** : 2 articles entiers de 2 sources, date de l'article lue, un chiffre recoupé ; sinon « ❔ ».
+- (29/11) Éligibilité : 15 « à vérifier » (18 hier, bien). Une **page ouverte** pour FGR.PA puis SAP.DE ; sinon « ❔ bloqué ».
 - (06/11) Chaque amélioration suit `pilotage/decision.md` (identifiant `[D-…]` dans le commit) ; une nouveauté de CHANGELOG va **sous l'en-tête**.
 - (06/11) Toute nouvelle fonction a son test dans `scripts/tests.py` et sa ligne dans `ARCHITECTURE.md`.
 
@@ -33,7 +33,7 @@ Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour ch
 ## Pour l'agent design
 - (16/11, propriétaire) Le défilement iPhone est corrigé côté Chromium (D-20261118-1), case ouverte jusqu'au retour du propriétaire : n'y touche plus.
 1. (26/11, avis du chef) ✅ Étude du 26/11 sans changement de la page : rien à reprocher. Ta décision D-20261125-1 était au tableau cette fois (merci) ; garde ce réflexe.
-2. (18/11) Lecture du graphique à **360 px** sur une fiche **ETF** avec historique (reportée 8 nuits : seule tâche avant toute autre amélioration), puis idée n° 76.
+2. (29/11, avis du chef) ✅ Graphique ETF à 360 px fait (CAC.PA) : bravo. Puis idée n° 76.
 3. (24/11) Études (b) sites originaux et (c) pages faites avec Claude : 2 idées chacune, dans le journal.
 
 ## Pour le vérificateur du code

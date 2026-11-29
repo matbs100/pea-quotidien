@@ -1160,15 +1160,17 @@ if (cartesTaux) {
   if (u) { const a = document.createElement("a"); a.href = u; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = "source : BCE"; n.appendChild(a); }
   // Prochaine réunion de la BCE : première dont le jour de décision n'est pas passé (dates lues par taux.py)
   const auj = new Date(); const ajd = auj.getFullYear() + "-" + String(auj.getMonth() + 1).padStart(2, "0") + "-" + String(auj.getDate()).padStart(2, "0");
+  // Compte à rebours en jours calendaires (UTC, sans effet de l'heure d'été) : « aujourd'hui », « demain » ou « dans N jours »
+  const dansJours = (iso) => { const d = Math.round((Date.parse(iso + "T00:00:00Z") - Date.parse(ajd + "T00:00:00Z")) / 86400000); return d <= 0 ? "aujourd'hui" : d === 1 ? "demain" : "dans " + d + " jours"; };
   const reu = (Array.isArray(TX.reunions) ? TX.reunions : []).find((r) => Array.isArray(r) && /^\d{4}-\d{2}-\d{2}$/.test(r[1] || "") && r[1] >= ajd);
   if (reu) {
-    n.appendChild(document.createTextNode(" · Prochaine réunion de la BCE : décision le " + jourCourt(reu[1]) + " "));
+    n.appendChild(document.createTextNode(" · Prochaine réunion de la BCE : décision le " + jourCourt(reu[1]) + " (" + dansJours(reu[1]) + ") "));
     const c = document.createElement("a"); c.href = "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"; c.target = "_blank"; c.rel = "noopener noreferrer"; c.textContent = "calendrier officiel"; n.appendChild(c);
   }
   // Prochaine réunion de la Fed (FOMC) : même règle, dates lues par taux.py sur federalreserve.gov
   const fed = (Array.isArray(TX.reunions_fed) ? TX.reunions_fed : []).find((r) => Array.isArray(r) && /^\d{4}-\d{2}-\d{2}$/.test(r[1] || "") && r[1] >= ajd);
   if (fed) {
-    n.appendChild(document.createTextNode(" · Prochaine réunion de la Fed (États-Unis) : décision le " + jourCourt(fed[1]) + " "));
+    n.appendChild(document.createTextNode(" · Prochaine réunion de la Fed (États-Unis) : décision le " + jourCourt(fed[1]) + " (" + dansJours(fed[1]) + ") "));
     const f = document.createElement("a"); f.href = "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"; f.target = "_blank"; f.rel = "noopener noreferrer"; f.textContent = "calendrier officiel"; n.appendChild(f);
   }
   // Prochains résultats annuels de sociétés du CAC 40 : dates publiées par les sociétés (taux.py, clé resultats)

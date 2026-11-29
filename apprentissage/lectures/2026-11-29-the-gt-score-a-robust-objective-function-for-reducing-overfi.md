@@ -6,7 +6,7 @@ url: https://arxiv.org/pdf/2602.00080
 publie_le: 2026-01-22
 lu_le: 2026-11-29
 lu_par: nuit
-statut: ⏳ à vérifier
+statut: ✅ relue le 2026-11-29 (chiffres ❔ en partie)
 ---
 # 📄 The GT-Score: A Robust Objective Function for Reducing Overfitting in Data-Driven Trading Strategies
 
@@ -26,4 +26,4 @@ Un chercheur propose une « note » unique pour choisir les réglages d'une stra
 - Renforce les idées n° 76 et n° 81 (phrases d'aide sur les limites des signaux : « plus on essaie de réglages, plus le meilleur est trompeur ») ; pas de nouvelle idée, aucun réglage de signal modifié.
 
 ## Vérification du chef
-- (le chef relit : le lien ouvre bien ce PDF, le résumé est fidèle, rien n'est copié)
+- Le 29/11 : la page arxiv.org/abs/2602.00080 confirme le titre, l'auteur et la date (22/01/2026). Le résumé de l'auteur annonce un gain relatif de 98 % du rapport validation/apprentissage ; les valeurs 0,12 et 0,18 citées ci-dessus (p. 4-6) n'y figurent pas et le chef n'a pas rouvert le PDF : ❔ non recoupées, à ne pas afficher sur la fiche. Le résumé est rédigé avec les mots de la nuit, rien n'est copié.

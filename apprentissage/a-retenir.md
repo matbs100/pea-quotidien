@@ -18,3 +18,4 @@ Ce que l'agent de nuit retient, une ligne par nuit (généré par `scripts/obsid
 - **26/11** : Une couleur ne doit jamais porter seule le sens d'un graphique : on la double d'un signe, d'un libellé ou d'un style de trait, pour que 1 lecteur sur 12 environ dans certaines populations ne perde rien. → [[Finance/PEA Quotidien/apprentissage/journal/2026-11-26|journal]]
 - **27/11** : Transférer un PEA entier vers une autre banque n'est pas un retrait : l'avantage fiscal est conservé. → [[Finance/PEA Quotidien/apprentissage/journal/2026-11-27|journal]]
 - **28/11** : Une date « projetée » par un site d'agrégation n'est pas une date publiée par la société : on n'affiche que la seconde. → [[Finance/PEA Quotidien/apprentissage/journal/2026-11-28|journal]]
+- **29/11** : Avant de réaliser une idée, chercher dans le code si elle existe déjà : une idée « proposée » depuis 2 jours était déjà faite depuis 12. → [[Finance/PEA Quotidien/apprentissage/journal/2026-11-29|journal]]

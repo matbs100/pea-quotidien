@@ -5,6 +5,10 @@ tags: [pea, agent, apprentissage]
 
 Du plus récent au plus ancien. Chaque entrée commence par `## AAAA-MM-JJ · titre` : la fiche du jour affiche la plus récente.
 
+## 2026-11-29 · Compte à rebours des réunions BCE et Fed (Chef, D-20261129-1)
+
+À côté de la date de décision de la prochaine réunion de la BCE et de la Fed, la page écrit maintenant « (dans N jours) », « demain » ou « aujourd'hui ». Calcul fait par la page avec la date du jour, sans conseil ; rien n'est retiré.
+
 ## 2026-11-28 · Sortir du PEA : rente viagère et titre devenu inéligible (Nuit, D-20261128-1)
 
 Dans le bloc « PEA : fiscalité en un coup d'œil », une nouvelle note explique deux situations que les débutants ignorent : la sortie en rente viagère (seuls les prélèvements sociaux après 5 ans) et le titre devenu inéligible (vendre, ou transférer sur un compte-titres, ce qui ferme un PEA de moins de 5 ans). Rien n'est retiré. Source : FAQ de l'AMF, page 2, relue le 27/11 (idée n° 88).

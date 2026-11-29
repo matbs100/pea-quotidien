@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-11-28T05:12+01:00",
+ "genere_le": "2026-11-29T05:13+01:00",
  "fiche": "2026-11-27 (cloture)",
  "lieu": "cloud",
- "etat": "rouge",
- "resume": "À corriger. 67/67 tests, 8/8 prix revérifiés, 35/35 liens valides, site à jour. Points à voir : design : aucune information retirée de la page, éligibilité au PEA (contrôle quotidien).",
+ "etat": "vert",
+ "resume": "Tout est en ordre. 67/67 tests, 8/8 prix revérifiés, 36/36 liens valides, site à jour.",
  "controles": [
   {
    "nom": "tests",
@@ -13,8 +13,7 @@
    "details": [
     "✗ i3 : titre en français manquant",
     "• nouvelles dépendances à justifier dans le journal : pypdf",
-    "• Playwright absent : glissement tactile non exécuté",
-    "• éligibilité : 1 titre(s) suivi(s) pas encore contrôlé(s) : USVE.PA"
+    "• Playwright absent : glissement tactile non exécuté"
    ]
   },
   {
@@ -59,7 +58,7 @@
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "35/35 liens valides sur 8 titres, 8 non ouverts (robots.txt), 1 injoignables d'ici",
+   "resume": "36/36 liens valides sur 8 titres, 7 non ouverts (robots.txt), 1 injoignables d'ici",
    "details": []
   },
   {
@@ -75,54 +74,38 @@
    "niveau": "ok",
    "resume": "tout est documenté et rangé",
    "details": [
-    "65 connaissance(s) en attente de vérification (⏳)",
-    "8 connaissance(s) non vérifiable(s) (❔)"
+    "68 connaissance(s) en attente de vérification (⏳)",
+    "9 connaissance(s) non vérifiable(s) (❔)"
    ]
   },
   {
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "23 commit(s), 0 problème(s), 0 alerte(s) ; 3 vérifiée(s) par le chef",
+   "resume": "13 commit(s), 0 problème(s), 0 alerte(s) ; 1 vérifiée(s) par le chef",
    "details": [
     "✔ vérifié par le chef le 2026-11-28 : d175756 « Amélioration : note « sortir du PEA » (rente viagè » : data/taux_bce.json : hors du rôle de l'agent « nuit » — git show d175756 -- data/taux_bce.json relu : seule la date « releve » passe de 2026-11-27 à 2026-11-28, écrite par scripts/taux.py au rendu ; le texte ajouté (note fisc-sortie) relu contre le PDF de la FAQ AMF page 2 : rente viagère et titre inéligible conformes.",
-    "✔ vérifié par le chef le 2026-11-27 : 73362a9 « Amélioration : prochains résultats annuels de 4 so » : data/taux_bce.json : hors du rôle de l'agent « nuit » — git show 73362a9 relu : data/taux_bce.json est le cache écrit par scripts/taux.py (clé resultats ajoutée), pilotage/etat.json est le contrôle de la nuit ; les 4 dates (Sanofi 28/01/2027, TotalEnergies 10/02/2027, L'Oréal 11/02/2027, Danone 24/02/2027) relues le 27/11 sur les pages des sociétés (WebFetch ; TotalEnergies : extrait de recherche du calendrier officiel) ; test prochains_resultats vert.",
-    "✔ vérifié par le chef le 2026-11-27 : 73362a9 « Amélioration : prochains résultats annuels de 4 so » : pilotage/etat.json : hors du rôle de l'agent « nuit » — git show 73362a9 relu : data/taux_bce.json est le cache écrit par scripts/taux.py (clé resultats ajoutée), pilotage/etat.json est le contrôle de la nuit ; les 4 dates (Sanofi 28/01/2027, TotalEnergies 10/02/2027, L'Oréal 11/02/2027, Danone 24/02/2027) relues le 27/11 sur les pages des sociétés (WebFetch ; TotalEnergies : extrait de recherche du calendrier officiel) ; test prochains_resultats vert.",
+    "f8eb2e3 [code] Code : gain de l'idée n° 95 recalculé (2,8) pour que le test passe [co",
+    "c66b04d [code] Code : rapport du 2026-11-29 (vert)",
+    "04d4aae [nuit] Veille : données, robustesse et bilan (éligibilité ALV.DE, IBE.MC, SAN",
+    "c4c098e [design] Design : étude du 2026-11-29",
+    "5fab138 [chef] Chef : vérification des journaux du 2026-11-28, 16 h 30 (12 confirmées",
+    "8ae5de8 [journaux] Journaux : collecte du 2026-11-28, 16 h (411 articles, 19 journaux)",
+    "96fccfc [chef] Chef : vérification des journaux du 2026-11-28, 8 h 30 (9 confirmées, ",
+    "75831ff [journaux] Journaux : collecte du 2026-11-28, 8 h (313 articles, 19 journaux)",
+    "e6b3dc0 [chef] Chef : rapport du 2026-11-28 (rouge, alerte design voulue par le propr",
     "0ce4903 [univers] Univers : mise à jour hebdomadaire du 2026-11-28 (1 ajout)",
     "02dff35 [code] Code : rapport du 2026-11-28 (vert)",
     "d175756 [nuit] Amélioration : note « sortir du PEA » (rente viagère, titre inéligible",
-    "1182924 [design] Design : étude du 2026-11-28",
-    "64ca321 [autre] souhaits de design mis à jour",
-    "8a173c8 [autre] cartes des marchés, courbe sous le texte et prix alignés sur grand écr",
-    "4831d4e [autre] souhaits de design mis à jour",
-    "55d8b26 [autre] failles corrigées (ajout depuis un autre onglet, seuil réel des petits",
-    "0e01fb0 [autre] suggestions, la fiabilité des signaux est dans l'onglet Marchés",
-    "3379750 [autre] souhaits de design mis à jour",
-    "5a42a52 [autre] 7 onglets à faire glisser (Marchés, Actualité, Top 30, Valeurs connues",
-    "112abae [autre] règle absolue pour tous les agents, sites web en lecture seule",
-    "8138665 [autre] agents Journaux et chef en lecture seule sur les sites [D-20261127-2]",
-    "97f0baa [autre] souhaits de design mis à jour",
-    "67af515 [autre] agent Journaux et vérification du chef, onglets Actualité/Globe/Petits",
-    "bde9de4 [fiche] Matin PEA 2026-11-27 (cloture)",
-    "42fd6cb [chef] Chef : passage de mi-journée du 2026-11-27 (orange)"
+    "1182924 [design] Design : étude du 2026-11-28"
    ]
   },
   {
    "nom": "design",
    "titre": "Design : aucune information retirée de la page",
-   "niveau": "probleme",
-   "resume": "7 changement(s) de la page, 1 retrait(s), 3 point(s) à revoir",
+   "niveau": "ok",
+   "resume": "1 changement(s) de la page, 0 retrait(s), 0 point(s) à revoir",
    "details": [
-    "67af515 « agent Journaux et vérification du chef, onglets Ac » : titre retiré : 10 petits prix (moins de 2 €)",
-    "67af515 « agent Journaux et vérification du chef, onglets Ac » : texte retiré ou reformulé : 10 petits prix (moins de 2 €)",
-    "67af515 « agent Journaux et vérification du chef, onglets Ac » : texte retiré ou reformulé : Les mieux classés parmi les titres liquides sous 2 €",
-    "55d8b26 « failles corrigées (ajout depuis un autre onglet, s » : texte retiré ou reformulé : 10 petits prix (moins de 10 €) · les mieux classés parmi les titres liquides éligibles au ",
-    "73362a9 « Amélioration : prochains résultats annuels de 4 so » : rien de retiré",
-    "67af515 « agent Journaux et vérification du chef, onglets Ac » : information retirée",
-    "5a42a52 « 7 onglets à faire glisser (Marchés, Actualité, Top » : rien de retiré",
-    "0e01fb0 « suggestions, la fiabilité des signaux est dans l'o » : rien de retiré",
-    "55d8b26 « failles corrigées (ajout depuis un autre onglet, s » : à revoir",
-    "8a173c8 « cartes des marchés, courbe sous le texte et prix a » : rien de retiré",
     "d175756 « Amélioration : note « sortir du PEA » (rente viagè » : rien de retiré"
    ]
   },
@@ -130,14 +113,14 @@
    "nom": "decisions",
    "titre": "Méthode de décision",
    "niveau": "ok",
-   "resume": "78 décisions, 5 à réaliser, 0 point(s) à voir",
+   "resume": "79 décisions, 5 à réaliser, 0 point(s) à voir",
    "details": []
   },
   {
    "nom": "lectures",
    "titre": "Lectures des agents (PDF de sources vérifiées)",
    "niveau": "ok",
-   "resume": "19 lecture(s), 0 à relire par le chef, 0 point(s) à voir",
+   "resume": "20 lecture(s), 0 à relire par le chef, 0 point(s) à voir",
    "details": []
   },
   {
@@ -152,11 +135,10 @@
   {
    "nom": "eligibilite",
    "titre": "Éligibilité au PEA (contrôle quotidien)",
-   "niveau": "alerte",
-   "resume": "236 oui, 18 à vérifier, 0 non ; contrôle du 2026-11-28 (231 pages Boursorama lues)",
+   "niveau": "ok",
+   "resume": "240 oui, 15 à vérifier, 0 non ; contrôle du 2026-11-29 (232 pages Boursorama lues)",
    "details": [
-    "1 titre(s) suivi(s) sans statut : USVE.PA",
-    "18 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : FGR.PA, SAP.DE, ALV.DE, DTE.DE, RHM.DE, IBE.MC, SAN.MC, NOKIA.HE, ALEO2.PA, ALNXT.PA"
+    "15 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : FGR.PA, SAP.DE, DTE.DE, RHM.DE, NOKIA.HE, ALEO2.PA, ALNXT.PA, ALTXC.PA, SAB.MC, ENR.DE"
    ]
   }
  ]

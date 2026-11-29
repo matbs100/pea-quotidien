@@ -1059,6 +1059,8 @@ def prochaine_reunion_fed():
     assert taux.PAGE_FED.startswith("https://www.federalreserve.gov/")
     modele = (SCRIPTS / "modele.html").read_text(encoding="utf-8")
     assert "TX.reunions_fed" in modele and "Prochaine réunion de la Fed" in modele and "2026-12-09" not in modele
+    # D-20261129-1 : compte à rebours en jours à côté des deux réunions, calculé en UTC par la page
+    assert "dansJours(reu[1])" in modele and "dansJours(fed[1])" in modele and 'Date.parse(iso + "T00:00:00Z")' in modele
 
 
 @test
