@@ -1109,6 +1109,22 @@ def taux_bce():
     assert taux.lire_inflation({"value": {}}) is None and taux.lire_inflation(None) is None
     assert taux.lire_inflation({"dimension": {"time": {"category": {"index": {}}}}, "value": {}}) is None
     assert "carteInflation(TX.inflation)" in modele and "inflation : Eurostat" in modele
+    # écart « réel » (D-20261130-1) : phrase factuelle calculée par la page, exécutée pour de vrai avec node
+    assert "phraseEcartReel(TX.depot, TX.inflation)" in modele and "Ce n'est pas le taux d'un livret" in modele
+    nd = shutil.which("node")
+    if nd:
+        m = re.search(r"function phraseEcartReel.*?\n}\n", modele, re.S)
+        js = ('const fr=(x,d=2)=>x.toLocaleString("fr-FR",{minimumFractionDigits:d,maximumFractionDigits:d});'
+              'const MOIS_LONGS=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];'
+              + m.group(0) + 'console.log(JSON.stringify([phraseEcartReel({taux:2.5},{taux:4,mois:"2026-10"}),'
+              'phraseEcartReel({taux:4},{taux:2.5,mois:"2026-10"}),phraseEcartReel({taux:3},{taux:3,mois:"2026-10"}),'
+              'phraseEcartReel({taux:2.5},{taux:4.5,mois:"2026-10"}),phraseEcartReel(null,{taux:4,mois:"2026-10"}),'
+              'phraseEcartReel({taux:2.5},{taux:4,mois:"x"})]))')
+        r = subprocess.run([nd, "-e", js], capture_output=True, text=True, timeout=60)
+        o = json.loads(r.stdout)
+        assert o[0] == "Le taux de dépôt de la BCE (2,50 %) est inférieur de 1,50 point à l'inflation sur un an (4,00 %, octobre 2026).", o[0]
+        assert "supérieur de 1,50 point" in o[1] and "égal à l'inflation" in o[2] and "inférieur de 2,00 points" in o[3]
+        assert o[4] == "" and o[5] == ""
 
 
 @test

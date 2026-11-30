@@ -5,6 +5,10 @@ tags: [pea, agent, apprentissage]
 
 Du plus récent au plus ancien. Chaque entrée commence par `## AAAA-MM-JJ · titre` : la fiche du jour affiche la plus récente.
 
+## 2026-11-30 · Écart entre le taux de dépôt et l'inflation (Nuit, D-20261130-1)
+
+Sous l'encadré « Le contexte des taux », une phrase factuelle donne l'écart en points entre le taux de dépôt de la BCE et l'inflation sur un an de la zone euro (aujourd'hui : « inférieur de 1,50 point »), calculée par la page à partir des deux chiffres déjà affichés, avec le rappel que ce n'est pas le taux d'un livret. Aucun conseil. Source d'inspiration : idée n° 94 (revue du code du 29/11), pas un projet extérieur.
+
 ## 2026-11-29 · Compte à rebours des réunions BCE et Fed (Chef, D-20261129-1)
 
 À côté de la date de décision de la prochaine réunion de la BCE et de la Fed, la page écrit maintenant « (dans N jours) », « demain » ou « aujourd'hui ». Calcul fait par la page avec la date du jour, sans conseil ; rien n'est retiré.

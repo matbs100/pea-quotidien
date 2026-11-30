@@ -1150,6 +1150,13 @@ function carteInflation(i) {  // inflation de la zone euro (Eurostat), pour situ
   const evol = typeof i.precedent === "number" ? ` (mois d'avant : ${fr(i.precedent)} %)` : "";
   return `<div class="card"><div class="val num">${fr(i.taux)} %</div><em>Inflation, zone euro · sur un an, ${MOIS_LONGS[+i.mois.slice(5) - 1]} ${i.mois.slice(0, 4)}${esc(evol)}${/^\d{4}-\d{2}-\d{2}$/.test(i.maj || "") ? esc(" · chiffre mis à jour par Eurostat le " + jourCourt(i.maj)) : ""}</em></div>`;
 }
+function phraseEcartReel(depot, i) {  // écart entre le taux de dépôt de la BCE et l'inflation sur un an : un constat, jamais un conseil
+  if (!depot || typeof depot.taux !== "number" || !i || typeof i.taux !== "number" || !/^\d{4}-\d{2}$/.test(i.mois || "")) return "";
+  const e = Math.round((depot.taux - i.taux) * 100) / 100;
+  const quand = MOIS_LONGS[+i.mois.slice(5) - 1] + " " + i.mois.slice(0, 4);
+  if (e === 0) return `Le taux de dépôt de la BCE (${fr(depot.taux)} %) est égal à l'inflation sur un an (${fr(i.taux)} %, ${quand}).`;
+  return `Le taux de dépôt de la BCE (${fr(depot.taux)} %) est ${e < 0 ? "inférieur" : "supérieur"} de ${fr(Math.abs(e))} point${Math.abs(e) >= 2 ? "s" : ""} à l'inflation sur un an (${fr(i.taux)} %, ${quand}).`;
+}
 const cartesTaux = [carteTaux("Taux de dépôt", TX.depot), carteTaux("Refinancement", TX.refinancement), carteTaux("Prêt marginal", TX.pret_marginal), carteInflation(TX.inflation)].join("");
 if (cartesTaux) {
   $("#sec-taux").hidden = false;
@@ -1184,6 +1191,8 @@ if (cartesTaux) {
       rn.appendChild(a); rn.appendChild(document.createTextNode(" " + jourCourt(r[1])));
     });
   }
+  const ecart = phraseEcartReel(TX.depot, TX.inflation);
+  if (ecart) n.appendChild(document.createTextNode(" · " + ecart + " Ce n'est pas le taux d'un livret ou d'un placement."));
   if (carteInflation(TX.inflation)) {
     n.appendChild(document.createTextNode(" · "));
     const b = document.createElement("a"); b.href = "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en"; b.target = "_blank"; b.rel = "noopener noreferrer"; b.textContent = "inflation : Eurostat"; n.appendChild(b);
