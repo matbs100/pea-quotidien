@@ -602,7 +602,9 @@
  "BNP.PA": {
   "boursorama": "1rPBNP",
   "ft": "BNP:PAR",
-  "echecs": {}
+  "echecs": {
+   "boursorama": 1
+  }
  },
  "ASML.AS": {
   "boursorama": "1rAASML",
@@ -794,6 +796,11 @@
  "BOL.PA": {
   "boursorama": "1rPBOL",
   "ft": "BOL:PAR",
+  "echecs": {}
+ },
+ "EKI.PA": {
+  "boursorama": "1rPEKI",
+  "ft": "EKI:PAR",
   "echecs": {}
  }
 }

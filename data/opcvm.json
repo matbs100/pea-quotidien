@@ -1,40 +1,40 @@
 {
  "vl": {
   "FR0010298596": {
-   "prix": 463.81,
-   "date_cours": "2026-11-26",
-   "var_1j": 1.82,
-   "source_vl": "Yahoo Finance"
+   "prix": 468.81,
+   "date_cours": "2026-11-27",
+   "var_1j": 1.08,
+   "source_vl": "Financial Times"
   },
   "FR0007076930": {
-   "prix": 562.14,
-   "date_cours": "2026-11-26",
-   "var_1j": 1.0,
-   "source_vl": "Yahoo Finance"
+   "prix": 564.97,
+   "date_cours": "2026-11-27",
+   "var_1j": 0.5,
+   "source_vl": "Financial Times"
   },
   "FR0011169341": {
-   "prix": 580.79,
-   "date_cours": "2026-11-26",
-   "var_1j": 1.82,
-   "source_vl": "Yahoo Finance"
+   "prix": 587.63,
+   "date_cours": "2026-11-27",
+   "var_1j": 1.18,
+   "source_vl": "Financial Times"
   },
   "FR0010546929": {
-   "prix": 40.25,
-   "date_cours": "2026-11-26",
-   "var_1j": 1.77,
-   "source_vl": "Yahoo Finance"
+   "prix": 40.69,
+   "date_cours": "2026-11-27",
+   "var_1j": 1.09,
+   "source_vl": "Financial Times"
   },
   "FR0010321810": {
-   "prix": 454.24,
-   "date_cours": "2026-11-26",
-   "var_1j": 0.0,
+   "prix": 460.5,
+   "date_cours": "2026-11-27",
+   "var_1j": 1.38,
    "source_vl": "Financial Times"
   },
   "FR0013532710": {
-   "prix": 167.49,
-   "date_cours": "2026-11-26",
-   "var_1j": 1.95,
-   "source_vl": "Yahoo Finance"
+   "prix": 169.03,
+   "date_cours": "2026-11-27",
+   "var_1j": 0.92,
+   "source_vl": "Financial Times"
   },
   "FR0010601971": {
    "prix": 337.71,
@@ -43,10 +43,10 @@
    "source_vl": "Yahoo Finance"
   },
   "FR0010286005": {
-   "prix": 1155.15,
-   "date_cours": "2026-11-26",
-   "var_1j": 2.21,
-   "source_vl": "Yahoo Finance"
+   "prix": 1168.68,
+   "date_cours": "2026-11-27",
+   "var_1j": 1.17,
+   "source_vl": "Financial Times"
   },
   "LU1832174962": {
    "prix": 237.7,
@@ -61,10 +61,10 @@
    "source_vl": "Yahoo Finance"
   },
   "FR0010354837": {
-   "prix": 203.83,
-   "date_cours": "2026-11-26",
-   "var_1j": 1.41,
-   "source_vl": "Yahoo Finance"
+   "prix": 205.76,
+   "date_cours": "2026-11-27",
+   "var_1j": 0.95,
+   "source_vl": "Financial Times"
   }
  },
  "maj": "2026-11-30"

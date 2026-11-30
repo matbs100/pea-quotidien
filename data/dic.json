@@ -481,6 +481,16 @@
    "frais_courants": 0.3,
    "couts_transaction": 0.0
   },
+  "USVE.PA": {
+   "isin": "FR001400KH45",
+   "source": "Amundi ETF",
+   "page": "https://www.amundietf.fr/pdfDocuments/kid-priips/FR001400KH45/FRA/FRA",
+   "lu_le": "2026-11-30",
+   "sri": 4,
+   "frais_courants": 0.5,
+   "couts_transaction": 0.0,
+   "date_doc": "05/06/2026"
+  },
   "UTI.PA": {
    "isin": "LU1834988864",
    "source": "Fundsquare",
