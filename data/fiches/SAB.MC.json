@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-06",
+ "maj": "2026-11-30",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/FF55-SAB/",
   "isin": "ES0113860A34",
@@ -7,8 +7,8 @@
   "secteur": "Banque",
   "indice": "IBEX 35",
   "valorisation": "14 935 MEUR",
-  "rendement": "18,94%",
-  "per": "11,88",
+  "rendement": "18,41%",
+  "per": "12,28",
   "dernier_dividende": "0,50 EUR (27/05/26)",
   "per_annee": "2026",
   "effectif": "18 736",

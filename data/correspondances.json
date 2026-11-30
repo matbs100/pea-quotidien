@@ -506,7 +506,7 @@
   "boursorama": "FF55-SAB",
   "ft": "SAB:MCE",
   "echecs": {
-   "boursorama": 1
+   "boursorama": 2
   }
  },
  "ALDBT.PA": {
@@ -572,9 +572,7 @@
  "SPM.MI": {
   "boursorama": "1gSPM",
   "ft": "SPM:MIL",
-  "echecs": {
-   "boursorama": 1
-  }
+  "echecs": {}
  },
  "MC.PA": {
   "boursorama": "1rPMC",
@@ -761,6 +759,41 @@
  "ALEUP.PA": {
   "boursorama": "1rPALEUP",
   "ft": "ALEUP:PAR",
+  "echecs": {}
+ },
+ "DG.PA": {
+  "boursorama": "1rPDG",
+  "ft": "DG:PAR",
+  "echecs": {}
+ },
+ "ENGI.PA": {
+  "boursorama": "1rPENGI",
+  "ft": "ENGI:PAR",
+  "echecs": {}
+ },
+ "RNO.PA": {
+  "boursorama": "1rPRNO",
+  "ft": "RNO:PAR",
+  "echecs": {}
+ },
+ "ENEL.MI": {
+  "boursorama": "1gENEL",
+  "ft": "ENEL:MIL",
+  "echecs": {}
+ },
+ "ANTIN.PA": {
+  "boursorama": "1rPANTIN",
+  "ft": "ANTIN:PAR",
+  "echecs": {}
+ },
+ "VLA.PA": {
+  "boursorama": "1rPVLA",
+  "ft": "VLA:PAR",
+  "echecs": {}
+ },
+ "BOL.PA": {
+  "boursorama": "1rPBOL",
+  "ft": "BOL:PAR",
   "echecs": {}
  }
 }
