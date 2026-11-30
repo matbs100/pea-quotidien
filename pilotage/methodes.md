@@ -71,3 +71,5 @@ d'orchestre : une règle par ligne, datée, avec l'agent concerné et l'exemple 
 - (28/11, nuit) **Un chiffre de presse non recoupé reste ❔** : le CAC 40 du 27/11 (8 156,09) vient de deux articles du même flux et n'a pas de confirmation indépendante ; note la source et écris « non recoupé ». Lis la date de l'article, pas celle du bandeau (leçon de la nuit du 28/11).
 
 - (29/11, chef) **Avant de donner une idée en priorité, le chef cherche son mot-clé dans `scripts/` et `ARCHITECTURE.md`** : l'idée n° 91 était déjà faite (carte d'inflation, D-20261117-2) et a coûté une nuit de revue. Un chiffre d'un PDF absent du résumé de l'auteur reste ❔ (GT-Score 0,12 / 0,18).
+
+- (30/11, nuit) **L'année se lit dans l'article** : deux articles « de clôture du 30 novembre » étaient de 2025 ; rien ne se reprend sans l'année lue. Exemple : la recherche « clôture du CAC 40 30 novembre » du 30/11.

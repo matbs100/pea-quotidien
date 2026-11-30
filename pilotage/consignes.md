@@ -9,9 +9,9 @@ Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour ch
 - Les commits « Propriétaire : » du 27/11 (67af515, 5a42a52, 0e01fb0 et suivants) sont **voulus par le propriétaire** : agent Journaux, 7 onglets, petits prix sous **10 €** au lieu de 2 €. Le 🔴 « titre retiré : 10 petits prix (moins de 2 €) » du contrôle design vient de ce choix : **ne pas annuler**, écrire « ✅ gardé, choix du propriétaire » dans le rapport. Il disparaît seul après 30 h.
 
 ## Priorités pour l'agent de nuit
-- (29/11) D-20261129-1 (compte à rebours BCE/Fed, idée n° 85) réalisée par le chef. Prends n° 94 (renoter) ou n° 87 si une date officielle est lisible ; **cherche le mot-clé dans `scripts/` avant** (n° 91 était un doublon). Ligne à **12 colonnes** dans le **tableau**.
-- (29/11) **Presse** : 2 articles entiers de 2 sources, date de l'article lue, un chiffre recoupé ; sinon « ❔ ».
-- (29/11) Éligibilité : 15 « à vérifier » (18 hier, bien). Une **page ouverte** pour FGR.PA puis SAP.DE ; sinon « ❔ bloqué ».
+- (30/11) D-20261130-1 (écart dépôt/inflation) confirmée par le chef. Prends n° 96 (contrôle des doublons d'idées) ou n° 87 si une date officielle est lisible ; **cherche le mot-clé dans `scripts/` avant**. Ligne à **12 colonnes** dans le **tableau**.
+- (30/11) **Presse** : 2 articles entiers de 2 sources de la séance de lundi, **année lue dans l'article**, un chiffre recoupé ; sinon « ❔ ».
+- (30/11) Éligibilité : 14 « à vérifier » (15 hier, bien). Une **page ouverte** pour DTE.DE puis RHM.DE ; sinon « ❔ bloqué ».
 - (06/11) Chaque amélioration suit `pilotage/decision.md` (identifiant `[D-…]` dans le commit) ; une nouveauté de CHANGELOG va **sous l'en-tête**.
 - (06/11) Toute nouvelle fonction a son test dans `scripts/tests.py` et sa ligne dans `ARCHITECTURE.md`.
 
@@ -22,10 +22,8 @@ Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour ch
 - (07/11) Ne modifie pas `scripts/collecte.py` (hors du rôle de la fiche) sauf correctif urgent expliqué dans le commit.
 
 ## Chantier interface
-1. (14/11) Bloc fiscalité du PEA fait (D-20261113-3) ; contrastes des deux thèmes faits (13/11).
 2. Sur téléphone : reste les lignes de tableau (`.ligne .c`, 13 px) et les étiquettes de 10-12 px, à tester à 360 px.
 3. (13/11) « Mois par mois » en 3 lettres fait (D-20261113-2). Bilans : D-20261106-6 (à mesurer avec une capture 360 px, reporté le 14/11) ; D-20261106-7 : 2 parties faites, bilan le 19/11 ; glisser pour fermer (D-20261113-1) le 17/11.
-4. (06/11) Bouton clair / sombre (n° 14) et graphique au clavier (n° 15) : rejetés (gain < 3).
 
 ## Interdits temporaires
 - Aucun.
