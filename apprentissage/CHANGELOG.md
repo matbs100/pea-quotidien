@@ -5,6 +5,10 @@ tags: [pea, agent, apprentissage]
 
 Du plus récent au plus ancien. Chaque entrée commence par `## AAAA-MM-JJ · titre` : la fiche du jour affiche la plus récente.
 
+## 2026-12-01 · Contrôle des idées en doublon (Nuit, D-20261201-1)
+
+Le contrôle du chef signale maintenant une idée « proposée » qui cite entre accents graves une fonction déjà présente dans le programme (doublon probable). Rien ne change sur la page. Source d'inspiration : idée n° 96 (revue du chef du 29/11), pas un projet extérieur.
+
 ## 2026-11-30 · Écart entre le taux de dépôt et l'inflation (Nuit, D-20261130-1)
 
 Sous l'encadré « Le contexte des taux », une phrase factuelle donne l'écart en points entre le taux de dépôt de la BCE et l'inflation sur un an de la zone euro (aujourd'hui : « inférieur de 1,50 point »), calculée par la page à partir des deux chiffres déjà affichés, avec le rappel que ce n'est pas le taux d'un livret. Aucun conseil. Source d'inspiration : idée n° 94 (revue du code du 29/11), pas un projet extérieur.

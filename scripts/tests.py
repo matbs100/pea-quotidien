@@ -154,6 +154,14 @@ def methode_de_decision():
     vrai = c.lire_decisions((RACINE / "pilotage" / "decisions.md").read_text(encoding="utf-8"))
     assert vrai and all(x.get("décision") for x in vrai.values()), "journal des décisions illisible"
     assert c.gains_incoherents((RACINE / "apprentissage" / "idees.md").read_text(encoding="utf-8")) == []
+    # doublon d'idée : un nom de code cité existe déjà dans le programme
+    base = ("| # | Idée | Source | Indicateur | U | R | V | N | F | Gain | C | Ri | Statut |\n|--:|---|---|---|---|---|---|---|---|---|---|---|---|\n"
+            "| 1 | Refaire `phraseEcartReel` | x | y | 3 | 3 | 3 | 3 | 3 | 3 | 1 | 1 | proposée |\n"
+            "| 2 | Refaire `phraseEcartReel` | x | y | 3 | 3 | 3 | 3 | 3 | 3 | 1 | 1 | fait |\n"
+            "| 3 | Mot `TAUX` ou `inconnuAilleurs` | x | y | 3 | 3 | 3 | 3 | 3 | 3 | 1 | 1 | proposée |\n")
+    dbl = c.idees_doublons(base, "function phraseEcartReel(){} const TAUX = 1")
+    assert len(dbl) == 1 and "n° 1" in dbl[0], dbl
+    assert c.idees_doublons(base, "") == [] and c.idees_doublons(base, "phraseEcartReel TAUX") == [], "seule une fonction compte"
 
 
 @test

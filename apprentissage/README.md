@@ -47,6 +47,7 @@ Ce dossier fait partie du dépôt GitHub, et il arrive dans Obsidian avec la fic
 - Il n'exécute jamais de code téléchargé.
 
 ## Journaux
+- [2026-12-01](journal/2026-12-01.md) : marchés (BCE, bulletin 6/2026), Rheinmetall tranché « oui », contrôle des idées en doublon
 - [2026-11-30](journal/2026-11-30.md) : veille open source, SAP tranché « oui », écart taux de dépôt − inflation (D-20261130-1)
 - [2026-11-29](journal/2026-11-29.md) : éligibilité (Allianz, Iberdrola, Santander), lecture GT-Score, idée n° 91 déjà faite
 - [2026-11-28](journal/2026-11-28.md) : presse du 27/11, éligibilité (Inditex), note « sortir du PEA » (D-20261128-1)

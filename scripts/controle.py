@@ -654,6 +654,30 @@ def gains_incoherents(texte_idees):
     return faux
 
 
+def idees_doublons(texte_idees, texte_code):
+    """Idées « proposée » dont un nom de code cité entre accents graves (`phraseEcartReel`, `taux_bce`…)
+    existe déjà dans le programme : doublon probable, à vérifier avant de la donner en priorité."""
+    entetes, out = None, []
+    for l in (texte_idees or "").splitlines():
+        if not l.strip().startswith("|"):
+            continue
+        c = _cellules(l)
+        if c and c[0] == "#":
+            entetes = c
+            continue
+        if not entetes or "Statut" not in entetes or not c[0].isdigit():
+            continue
+        v = dict(zip(entetes, c))
+        if not v.get("Statut", "").lower().startswith("proposée"):
+            continue
+        noms = {n for n in re.findall(r"`([A-Za-z_][A-Za-z0-9_]{5,})`", l)
+                if "_" in n or (n != n.lower() and n != n.upper())}
+        trouves = sorted(n for n in noms if re.search(rf"(?:def|function)\s+{n}\b", texte_code or ""))
+        if trouves:
+            out.append(f"idée n° {c[0]} : `{trouves[0]}` est déjà une fonction du programme (doublon ?)")
+    return out
+
+
 def jours_ouvres_entre(debut, fin):
     """Jours de semaine (lundi à vendredi) après debut, jusqu'à fin compris (dates AAAA-MM-JJ)."""
     d0, d1 = datetime.fromisoformat(debut).date(), datetime.fromisoformat(fin).date()
@@ -765,6 +789,8 @@ def c_decisions(d, heures=30):
     al += [f"{i} : écrite en puce seulement, ajoute sa ligne `| {i} |` au tableau de decisions.md"
            for i in decisions_en_puce(lire(RACINE / "pilotage" / "decisions.md"), decisions, d["date"])]
     al += gains_incoherents(lire(RACINE / "apprentissage" / "idees.md"))
+    code = "".join(lire(f) for f in sorted((RACINE / "scripts").glob("*")) if f.suffix in (".py", ".html", ".js") and f.name != "tests.py")
+    al += idees_doublons(lire(RACINE / "apprentissage" / "idees.md"), code + lire(RACINE / "ARCHITECTURE.md"))
     journal = git("log", f"--since={heures} hours ago", "--format=%H%x1f%aI%x1f%s")
     for ligne in filter(None, journal.splitlines()):
         sha, quand, message = ligne.split("\x1f", 2)
