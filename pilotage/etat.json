@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-01T05:12+01:00",
- "fiche": "2026-11-30 (cloture)",
+ "genere_le": "2026-12-01T12:36+01:00",
+ "fiche": "2026-12-01 (ouverture)",
  "lieu": "cloud",
- "etat": "vert",
- "resume": "Tout est en ordre. 67/67 tests, 8/8 prix revérifiés, 34/34 liens valides, site à jour.",
+ "etat": "orange",
+ "resume": "À surveiller. 67/67 tests, 40/40 liens valides, site à jour. Points à voir : cohérence des données, méthode de décision.",
  "controles": [
   {
    "nom": "tests",
@@ -22,50 +22,60 @@
    "niveau": "ok",
    "resume": "la dernière fiche est bien celle attendue",
    "details": [
-    "dernière fiche : 2026-11-30 (cloture), générée le 2026-11-30T17:59+01:00",
-    "fiche attendue à cette heure : 2026-11-30 (cloture)"
+    "dernière fiche : 2026-12-01 (ouverture), générée le 2026-12-01T09:20+01:00",
+    "fiche attendue à cette heure : 2026-12-01 (ouverture)"
    ]
   },
   {
    "nom": "donnees",
    "titre": "Cohérence des données",
-   "niveau": "ok",
-   "resume": "59 cours examinés, 0 problème(s), 0 alerte(s) ; entre sources : 75 confirmés, 0 écart(s)",
-   "details": []
+   "niveau": "alerte",
+   "resume": "59 cours examinés, 0 problème(s), 9 alerte(s) ; entre sources : 74 confirmés, 0 écart(s)",
+   "details": [
+    "HLT.PA : cours daté du 2026-11-27, pas du 2026-12-01",
+    "FOO.PA : cours daté du 2026-11-27, pas du 2026-12-01",
+    "UTI.PA : cours daté du 2026-11-27, pas du 2026-12-01",
+    "INS.PA : cours daté du 2026-11-27, pas du 2026-12-01",
+    "PINR.PA : cours daté du 2026-11-27, pas du 2026-12-01",
+    "CD8.PA : cours daté du 2026-11-27, pas du 2026-12-01",
+    "PMEH.PA : cours daté du 2026-11-27, pas du 2026-12-01",
+    "TRV.PA : cours daté du 2026-11-27, pas du 2026-12-01",
+    "GPEA.PA : cours daté du 2026-11-27, pas du 2026-12-01"
+   ]
   },
   {
    "nom": "analyse",
    "titre": "Analyse du jour",
    "niveau": "ok",
-   "resume": "462 mots, 0 remarque(s)",
+   "resume": "343 mots, 0 remarque(s)",
    "details": []
   },
   {
    "nom": "page",
    "titre": "Page du dépôt (docs/index.html)",
    "niveau": "ok",
-   "resume": "régénérée avec la fiche du 2026-11-30 (cloture)",
+   "resume": "régénérée avec la fiche du 2026-12-01 (ouverture)",
    "details": []
   },
   {
    "nom": "prix",
    "titre": "Prix revérifiés après coup",
-   "niveau": "ok",
-   "resume": "8/8 prix identiques sur Boursorama",
+   "niveau": "non_verifiable",
+   "resume": "une séance a eu lieu depuis la fiche : rien de comparable",
    "details": []
   },
   {
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "34/34 liens valides sur 8 titres, 8 non ouverts (robots.txt), 1 injoignables d'ici",
+   "resume": "40/40 liens valides sur 8 titres, 8 non ouverts (robots.txt)",
    "details": []
   },
   {
    "nom": "site",
    "titre": "Site en ligne",
    "niveau": "ok",
-   "resume": "le site affiche la fiche du 2026-11-30 (cloture)",
+   "resume": "le site affiche la fiche du 2026-12-01 (ouverture)",
    "details": []
   },
   {
@@ -82,9 +92,14 @@
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "15 commit(s), 0 problème(s), 0 alerte(s) ; 1 vérifiée(s) par le chef",
+   "resume": "16 commit(s), 0 problème(s), 0 alerte(s) ; 1 vérifiée(s) par le chef",
    "details": [
     "✔ vérifié par le chef le 2026-12-01 : f869c0c « Code : rapport du 2026-12-01 (vert) ; prénom retir » : pilotage/rapports/2026-11-30.md : hors du rôle de l'agent « code » — git show f869c0c -- pilotage/rapports/2026-11-30.md relu : une seule ligne change, un prénom remplacé par « le propriétaire » ; correction de confidentialité permise au vérificateur du code (🔴), rien d'autre touché.",
+    "8b88214 [fiche] Matin PEA 2026-12-01 (ouverture) : notification à renvoyer",
+    "1cf51f6 [fiche] Matin PEA 2026-12-01 (ouverture)",
+    "db40766 [chef] Chef : vérification des journaux du 2026-12-01, 8 h 30 (23 confirmées,",
+    "ada526f [journaux] Journaux : collecte du 2026-12-01, 8 h (358 articles, 21 journaux)",
+    "6bdc820 [chef] Chef : rapport du 2026-12-01 (vert)",
     "f869c0c [code] Code : rapport du 2026-12-01 (vert) ; prénom retiré d'un rapport [conf",
     "43eb0d4 [nuit] Amélioration : contrôle des idées en doublon [D-20261201-1]",
     "ef69988 [design] Design : étude du 2026-12-01",
@@ -95,28 +110,24 @@
     "900a229 [chef] Chef : passage de mi-journée du 2026-11-30 (orange)",
     "712b5c4 [fiche] Matin PEA 2026-11-30 (ouverture)",
     "40b6ac3 [chef] Chef : vérification des journaux du 2026-11-30, 8 h 30 (11 confirmées,",
-    "183770a [journaux] Journaux : collecte du 2026-11-30, 8 h (210 articles, 17 journaux ; sa",
-    "deae945 [chef] Chef : rapport du 2026-11-30 (vert)",
-    "60b1d29 [code] Code : rapport du 2026-11-30 (vert)",
-    "25197b7 [nuit] Amélioration : écart entre le taux de dépôt et l'inflation [D-20261130",
-    "c70a073 [design] Design : étude du 2026-11-30"
+    "183770a [journaux] Journaux : collecte du 2026-11-30, 8 h (210 articles, 17 journaux ; sa"
    ]
   },
   {
    "nom": "design",
    "titre": "Design : aucune information retirée de la page",
    "niveau": "ok",
-   "resume": "1 changement(s) de la page, 0 retrait(s), 0 point(s) à revoir",
-   "details": [
-    "25197b7 « Amélioration : écart entre le taux de dépôt et l'i » : rien de retiré"
-   ]
+   "resume": "page inchangée depuis 30 h",
+   "details": []
   },
   {
    "nom": "decisions",
    "titre": "Méthode de décision",
-   "niveau": "ok",
-   "resume": "81 décisions, 5 à réaliser, 0 point(s) à voir",
-   "details": []
+   "niveau": "alerte",
+   "resume": "81 décisions, 5 à réaliser, 1 point(s) à voir",
+   "details": [
+    "bilan à faire : D-20261126-1 (n° 77 (partie Fed) · Prochaine réunion de la Fed ()"
+   ]
   },
   {
    "nom": "lectures",
