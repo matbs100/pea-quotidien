@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "collecte_le": "2026-12-01T08:12+01:00",
+ "collecte_le": "2026-12-01T16:13+01:00",
  "regle": "confirmée = au moins 2 journaux différents ; sinon non confirmée",
  "journaux": {
   "wsj": {
@@ -8,7 +8,7 @@
    "pays": "États-Unis",
    "site": "https://www.wsj.com",
    "voie": "rss",
-   "articles": 10,
+   "articles": 20,
    "erreur": null
   },
   "nyt": {
@@ -16,7 +16,7 @@
    "pays": "États-Unis",
    "site": "https://www.nytimes.com",
    "voie": "rss",
-   "articles": 12,
+   "articles": 28,
    "erreur": null
   },
   "bloomberg": {
@@ -24,7 +24,7 @@
    "pays": "États-Unis",
    "site": "https://www.bloomberg.com",
    "voie": "rss",
-   "articles": 20,
+   "articles": 40,
    "erreur": null
   },
   "cnbc": {
@@ -32,7 +32,7 @@
    "pays": "États-Unis",
    "site": "https://www.cnbc.com",
    "voie": "google",
-   "articles": 40,
+   "articles": 80,
    "erreur": "search.cnbc.com : HTTPError"
   },
   "reuters": {
@@ -40,7 +40,7 @@
    "pays": "États-Unis",
    "site": "https://www.reuters.com",
    "voie": "google",
-   "articles": 21,
+   "articles": 40,
    "erreur": null
   },
   "ft": {
@@ -48,7 +48,7 @@
    "pays": "Royaume-Uni",
    "site": "https://www.ft.com",
    "voie": "rss",
-   "articles": 37,
+   "articles": 74,
    "erreur": null
   },
   "bbc": {
@@ -56,7 +56,7 @@
    "pays": "Royaume-Uni",
    "site": "https://www.bbc.co.uk",
    "voie": "rss",
-   "articles": 14,
+   "articles": 30,
    "erreur": null
   },
   "guardian": {
@@ -64,7 +64,7 @@
    "pays": "Royaume-Uni",
    "site": "https://www.theguardian.com",
    "voie": "rss",
-   "articles": 3,
+   "articles": 6,
    "erreur": null
   },
   "economist": {
@@ -72,7 +72,7 @@
    "pays": "Royaume-Uni",
    "site": "https://www.economist.com",
    "voie": "rss",
-   "articles": 2,
+   "articles": 3,
    "erreur": null
   },
   "figaro": {
@@ -80,7 +80,7 @@
    "pays": "France",
    "site": "https://www.lefigaro.fr",
    "voie": "rss",
-   "articles": 20,
+   "articles": 38,
    "erreur": null
   },
   "echos": {
@@ -88,7 +88,7 @@
    "pays": "France",
    "site": "https://www.lesechos.fr",
    "voie": "rss",
-   "articles": 12,
+   "articles": 23,
    "erreur": null
   },
   "monde": {
@@ -96,7 +96,7 @@
    "pays": "France",
    "site": "https://www.lemonde.fr",
    "voie": "rss",
-   "articles": 18,
+   "articles": 38,
    "erreur": null
   },
   "bfm": {
@@ -104,7 +104,7 @@
    "pays": "France",
    "site": "https://www.bfmtv.com/economie/",
    "voie": "rss",
-   "articles": 20,
+   "articles": 45,
    "erreur": null
   },
   "lessentiel": {
@@ -112,7 +112,7 @@
    "pays": "Luxembourg",
    "site": "https://www.lessentiel.lu",
    "voie": "google",
-   "articles": 2,
+   "articles": 4,
    "erreur": null
   },
   "wort": {
@@ -120,7 +120,7 @@
    "pays": "Luxembourg",
    "site": "https://www.wort.lu",
    "voie": "rss",
-   "articles": 3,
+   "articles": 5,
    "erreur": null
   },
   "paperjam": {
@@ -128,7 +128,7 @@
    "pays": "Luxembourg",
    "site": "https://paperjam.lu",
    "voie": "google",
-   "articles": 5,
+   "articles": 10,
    "erreur": null
   },
   "handelsblatt": {
@@ -136,7 +136,7 @@
    "pays": "Allemagne",
    "site": "https://www.handelsblatt.com",
    "voie": "rss",
-   "articles": 40,
+   "articles": 79,
    "erreur": null
   },
   "sole": {
@@ -144,7 +144,7 @@
    "pays": "Italie",
    "site": "https://www.ilsole24ore.com",
    "voie": "rss",
-   "articles": 2,
+   "articles": 4,
    "erreur": null
   },
   "expansion": {
@@ -152,7 +152,7 @@
    "pays": "Espagne",
    "site": "https://www.expansion.com",
    "voie": "rss",
-   "articles": 31,
+   "articles": 71,
    "erreur": null
   },
   "lecho": {
@@ -160,7 +160,7 @@
    "pays": "Belgique",
    "site": "https://www.lecho.be",
    "voie": "google",
-   "articles": 18,
+   "articles": 34,
    "erreur": null
   },
   "fd": {
@@ -168,7 +168,7 @@
    "pays": "Pays-Bas",
    "site": "https://fd.nl",
    "voie": "rss",
-   "articles": 28,
+   "articles": 56,
    "erreur": null
   }
  },
@@ -2680,6 +2680,1686 @@
    "publie": "2026-11-30T01:00+01:00",
    "id": "a358",
    "ajoute_a_la_main": true
+  },
+  {
+   "journal": "bbc",
+   "titre": "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "lien": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+   "publie": "2026-12-01T16:11+01:00",
+   "id": "a359"
+  },
+  {
+   "journal": "figaro",
+   "titre": "EN DIRECT - Grève du 1er décembre : le cortège s’est élancé à Paris, Sophie Binet appelle les parlementaires à «corriger la copie» budgétaire",
+   "lien": "https://www.lefigaro.fr/social/en-direct-greve-du-1er-decembre-les-syndicats-descendent-a-nouveau-dans-la-rue-pour-les-salaires-dans-le-public-et-le-prive-20261201",
+   "publie": "2026-12-01T16:11+01:00",
+   "id": "a360"
+  },
+  {
+   "journal": "wsj",
+   "titre": "Trump reportedly wants a U.S. stake in Nvidia. Here’s how past bets have paid off.",
+   "lien": "https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677?mod=mw_rss_topstories",
+   "publie": "2026-12-01T16:10+01:00",
+   "id": "a361"
+  },
+  {
+   "journal": "wsj",
+   "titre": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
+   "lien": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories",
+   "publie": "2026-12-01T16:06+01:00",
+   "id": "a362"
+  },
+  {
+   "journal": "bfm",
+   "titre": "L'intégrale d'USA Today du mardi 1er décembre",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/usa-today/l-integrale-d-usa-today-du-mardi-1er-decembre_EN-202612010619.html",
+   "publie": "2026-12-01T16:05+01:00",
+   "id": "a363"
+  },
+  {
+   "journal": "bbc",
+   "titre": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+   "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "publie": "2026-12-01T16:03+01:00",
+   "id": "a364"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "JPM’s Michele Sees Bond Market ‘As Good As It Gets’",
+   "lien": "https://www.bloomberg.com/news/videos/2026-12-01/jpm-s-michele-sees-bond-market-as-good-as-it-gets-video",
+   "publie": "2026-12-01T16:01+01:00",
+   "id": "a365"
+  },
+  {
+   "journal": "monde",
+   "titre": "Voiture électrique : derrière les promesses des constructeurs, des dépenses quotidiennes pas si avantageuses",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/voiture-electrique-derriere-les-promesses-des-constructeurs-des-depenses-quotidiennes-pas-si-avantageuses_6817232_3234.html",
+   "publie": "2026-12-01T16:00+01:00",
+   "id": "a366"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "US Factory Activity Holds Strong on Pickup in New Orders, Hiring",
+   "lien": "https://www.bloomberg.com/news/articles/2026-12-01/us-factory-activity-holds-strong-on-pickup-in-new-orders-hiring",
+   "publie": "2026-12-01T16:00+01:00",
+   "id": "a367"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Zukunftsgestalter: Trumpf auf dem Weg zum Maschinen-Menschen",
+   "lien": "https://www.handelsblatt.com/unternehmen/industrie/industrie-wie-ki-trumpfs-roboter-intelligenter-und-wettbewerbsfaehiger-macht/100248242.html",
+   "publie": "2026-12-01T16:00+01:00",
+   "id": "a368"
+  },
+  {
+   "journal": "fd",
+   "titre": "ASN Bank laat ons rekenen",
+   "lien": "https://fd.nl/financiele-markten/1621063/asn-bank-laat-ons-rekenen",
+   "publie": "2026-12-01T16:00+01:00",
+   "id": "a369"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "LA Storm Packing a Month’s Worth of Rain Threatens Deadly Floods",
+   "lien": "https://www.bloomberg.com/news/articles/2026-12-01/la-storm-packing-a-month-s-worth-of-rain-threatens-deadly-floods",
+   "publie": "2026-12-01T15:58+01:00",
+   "id": "a370"
+  },
+  {
+   "journal": "monde",
+   "titre": "Nvidia : Jensen Huang se défend sur sa liaison avec Alice Huang et sur les ventes de puces",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/nvidia-jensen-huang-se-defend-sur-sa-liaison-avec-alice-huang-et-sur-les-ventes-de-puces_6817230_3234.html",
+   "publie": "2026-12-01T15:57+01:00",
+   "id": "a371"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "US 10-Year Yield Rises Past 5% as Risk Assets Recover, Oil Gains",
+   "lien": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
+   "publie": "2026-12-01T15:54+01:00",
+   "id": "a372"
+  },
+  {
+   "journal": "ft",
+   "titre": "Huang says he did not give sensitive information to suspected Chinese spy",
+   "lien": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+   "publie": "2026-12-01T15:52+01:00",
+   "id": "a373"
+  },
+  {
+   "journal": "wsj",
+   "titre": "How I’m saving $1,300 on my health insurance next year",
+   "lien": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories",
+   "publie": "2026-12-01T15:52+01:00",
+   "id": "a374"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Bob Michele Sees ‘Good-as-It-Gets’ Bond Market Before Fed Hike",
+   "lien": "https://www.bloomberg.com/news/articles/2026-12-01/jpmorgan-s-michele-sees-good-as-it-gets-market-before-fed-hike",
+   "publie": "2026-12-01T15:51+01:00",
+   "id": "a375"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Alternative Kapitalanlagen: Bafin sieht Warnsignale bei Private-Credit-Investments von Versicherern",
+   "lien": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-bafin-benennt-warnsignale-bei-private-credit-investments/100271973.html",
+   "publie": "2026-12-01T15:51+01:00",
+   "id": "a376"
+  },
+  {
+   "journal": "wsj",
+   "titre": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+   "lien": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+   "publie": "2026-12-01T15:49+01:00",
+   "id": "a377"
+  },
+  {
+   "journal": "reuters",
+   "titre": "S&P 500, Nasdaq open higher as AI stocks continue to recover",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1NSa1RqZS13R240YVRnWWlXQzVtdDVnVmh0dU5IZ3hfWnpNdk1WdThCU0Y5U0JaY3JxS0xLdl9ZX09oY0tqY0dhb0oxNURPd3B5S2N2c3F0bHg4dWVIZTFUZ29ZRVhQb3I2cXVfMXhSTHNPbWFSZXpqRjRuRXNHWm9TaFZiUnh2UjliS3NKSFVlRW04Umc?oc=5",
+   "publie": "2026-12-01T15:48+01:00",
+   "id": "a378"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Batteriehersteller: Käufer für Teil von Varta-Tochter gefunden",
+   "lien": "https://www.handelsblatt.com/unternehmen/industrie/batteriehersteller-kaeufer-fuer-teil-von-varta-tochter-gefunden/100274192.html",
+   "publie": "2026-12-01T15:47+01:00",
+   "id": "a379"
+  },
+  {
+   "journal": "figaro",
+   "titre": "Jensen Huang dit n’avoir pas donné d’informations sensibles sur Nvidia à son amante soupçonnée d’espionnage",
+   "lien": "https://www.lefigaro.fr/secteur/high-tech/jensen-huang-dit-n-avoir-pas-donne-d-informations-sensibles-sur-nvidia-a-son-amante-soupconnee-d-espionnage-20261201",
+   "publie": "2026-12-01T15:40+01:00",
+   "id": "a380"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "USA: Milliardenverluste nach Absturz von Trumps Kryptowährung",
+   "lien": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/usa-hohe-milliardenverluste-nach-kursverfall-von-trumps-kryptowaehrung/100273932.html",
+   "publie": "2026-12-01T15:37+01:00",
+   "id": "a381"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Jensen Huang Arrives for Closed House Hearing",
+   "lien": "https://www.bloomberg.com/news/videos/2026-12-01/jensen-huang-arrives-for-closed-house-hearing-video",
+   "publie": "2026-12-01T15:31+01:00",
+   "id": "a382"
+  },
+  {
+   "journal": "figaro",
+   "titre": "Automobile : en novembre, l’électrique a dominé les ventes de voitures neuves pour la première fois en France",
+   "lien": "https://www.lefigaro.fr/societes/automobile-en-novembre-l-electrique-a-domine-les-ventes-de-voitures-neuves-pour-la-premiere-fois-en-france-20261201",
+   "publie": "2026-12-01T15:30+01:00",
+   "id": "a383"
+  },
+  {
+   "journal": "bbc",
+   "titre": "What in the World",
+   "lien": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss",
+   "publie": "2026-12-01T15:30+01:00",
+   "id": "a384"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Ibercaja Gestión identifica sus apuestas en Bolsa para 2027: tecnología, industria y banca europea",
+   "lien": "https://www.expansion.com/inversion/2026/12/01/ibercaja-gestion-identifica-apuestas-bolsa-2027-tecnologia-industria-banca-europea.html",
+   "publie": "2026-12-01T15:29+01:00",
+   "id": "a385"
+  },
+  {
+   "journal": "nyt",
+   "titre": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
+   "lien": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
+   "publie": "2026-12-01T15:28+01:00",
+   "id": "a386"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Nvidia CEO Jensen Huang: I believe Nvidia has complied with all national security laws",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQVY1R2h0QzNPM3BaSjFpRVVaLWFXOF9ycnU1YVd6SGRyWUdrOHNmQmxzNGZoUUk3dnNBN3pkZmdDMUJwTDZ6R0FjeUY2OHZJdUFSVkp6NzJucjQ0eFdDNk5IdnNMalNIMmE4TzBkQ0lZZDdDQmhMcmN4b1ZsWWh0QzJ4dUUxT3Jrd0l4S3hfR0tJa2RrSXBKb2dQWU85eTE2N0NPS05YSHlzbFhCaml1c3hOVVBmQWtrbUw4RFM2VHJRTU5pUDFr?oc=5",
+   "publie": "2026-12-01T15:28+01:00",
+   "id": "a387"
+  },
+  {
+   "journal": "monde",
+   "titre": "Le succès inattendu de plusieurs films en salle offre un ballon d’oxygène bienvenu à leurs distributeurs",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/le-succes-inattendu-de-plusieurs-films-en-salle-offre-un-ballon-d-oxygene-bienvenu-a-leurs-distributeurs_6817223_3234.html",
+   "publie": "2026-12-01T15:26+01:00",
+   "id": "a388"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Huang declara ante el Congreso de EEUU: \"No creí que fuera una espía. Nvidia cumplió la ley\"",
+   "lien": "https://www.expansion.com/empresas/2026/12/01/huang-declara-congreso-eeuu-crei-fuera-espia-nvidia-cumplio-ley.html",
+   "publie": "2026-12-01T15:22+01:00",
+   "id": "a389"
+  },
+  {
+   "journal": "echos",
+   "titre": "Prima, la pépite technologique italienne qui inspire AXA",
+   "lien": "https://www.lesechos.fr/finance-marches/banque-assurances/prima-la-pepite-technologique-italienne-qui-inspire-axa-2265507",
+   "publie": "2026-12-01T15:19+01:00",
+   "id": "a390"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Ford dejará de producir coches en Alemania después de 100 años",
+   "lien": "https://www.expansion.com/empresas/motor/2026/12/01/ford-dejara-producir-coches-alemania-despues-100-anos.html",
+   "publie": "2026-12-01T15:18+01:00",
+   "id": "a391"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Dax aktuell: Dax eröffnet den Dezember im Plus – Windkraft-Aktien gefragt",
+   "lien": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-eroeffnet-den-dezember-im-plus-windkraft-aktien-gefragt/100273989.html",
+   "publie": "2026-12-01T15:17+01:00",
+   "id": "a392"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Robotik: Diese Firma will die Automatisierung des deutschen Mittelstands vorantreiben",
+   "lien": "https://www.handelsblatt.com/unternehmen/start-ups/robotik-cenotian-will-die-automatisierung-im-mittelstand-vorantreiben/100273870.html",
+   "publie": "2026-12-01T15:15+01:00",
+   "id": "a393"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Dangote: Power Shortages Holding Back African Mining",
+   "lien": "https://www.bloomberg.com/news/videos/2026-12-01/dangote-power-shortages-holding-back-african-mining-video",
+   "publie": "2026-12-01T15:13+01:00",
+   "id": "a394"
+  },
+  {
+   "journal": "fd",
+   "titre": "‘Leer ermee leven’, is het advies bij tinnitus. Een app moet daarbij helpen",
+   "lien": "https://fd.nl/tech-en-innovatie/1620960/leer-ermee-leven-is-het-advies-bij-tinnitus-met-freequency-leer-je-hoe",
+   "publie": "2026-12-01T15:13+01:00",
+   "id": "a395"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Ford: Taunus, Fiesta und wilder Streik – Bilder aus fast 100 Jahren Ford-Produktion in Köln",
+   "lien": "https://www.handelsblatt.com/unternehmen/industrie/autowerk-ford-in-koeln-ende-nach-fast-100-jahren/100274100.html",
+   "publie": "2026-12-01T15:11+01:00",
+   "id": "a396"
+  },
+  {
+   "journal": "bfm",
+   "titre": "Alstom se réorganise avec pour objectif de \"tenir les plannings de livraison\", ce qui lui arrive rarement",
+   "lien": "https://www.bfmtv.com/economie/entreprises/industries/alstom-se-reorganise-avec-pour-objectif-de-tenir-les-plannings-de-livraison-ce-qui-lui-arrive-rarement_AV-202612010585.html",
+   "publie": "2026-12-01T15:07+01:00",
+   "id": "a397"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXzlMeE5pMEhEdlRHdy1qSm1YNjhNeHpCRnZqS21QMmhzdEU4NE9LcUZQaWxKVkNpY21xcE9wV0dXclRuR1FrS0tLdGJwSy1scFBSZEV4V3BLdGxxdXl1ZUF2T2Y1WWh6eFlxbjRCX3lEX2plNVNCYkZLNWZOZFlSMlMtc05yWWpuVm1QczdLUThSUUxXVFFNQmpkZjc2cnRzbDVJTmtUSFoydExGMzIzMk5WUQ?oc=5",
+   "publie": "2026-12-01T15:04+01:00",
+   "id": "a398"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Autobauer: Ford beendet Fahrzeugbau in Köln: 2300 Jobs fallen weg",
+   "lien": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-ford-beendet-fahrzeugbau-in-koeln/100273982.html",
+   "publie": "2026-12-01T15:02+01:00",
+   "id": "a399"
+  },
+  {
+   "journal": "monde",
+   "titre": "Au Bangladesh, un fragile accord entre syndicats et patrons du textile sur l’augmentation du salaire minimum après des semaines de contestation",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/au-bangladesh-un-fragile-accord-entre-syndicats-et-patrons-du-textile-sur-l-augmentation-du-salaire-minimum-apres-des-semaines-de-contestation_6817219_3234.html",
+   "publie": "2026-12-01T15:00+01:00",
+   "id": "a400"
+  },
+  {
+   "journal": "ft",
+   "titre": "Huang to be grilled by Congress over affair with suspected spy",
+   "lien": "https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343?syn-25a6b1a6=1",
+   "publie": "2026-12-01T15:00+01:00",
+   "id": "a401"
+  },
+  {
+   "journal": "wsj",
+   "titre": "I’ve been married for 58 years and we’ve shared every penny. Why do so many couples keep their finances separate?",
+   "lien": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+   "publie": "2026-12-01T15:00+01:00",
+   "id": "a402"
+  },
+  {
+   "journal": "monde",
+   "titre": "EN DIRECT, mobilisation du 1ᵉʳ décembre | « Les raisons de la colère restent intactes », assurent les syndicats de la fonction publique : suivez les manifestations avec nos envoyés spéciaux",
+   "lien": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-mobilisation-du-1-decembre-ce-n-est-pas-parce-qu-on-est-moins-que-la-colere-a-disparu-suivez-les-manifestations-avec-nos-envoyes-speciaux_6816914_3224.html",
+   "publie": "2026-12-01T14:59+01:00",
+   "id": "a403"
+  },
+  {
+   "journal": "figaro",
+   "titre": "Un vote prévu ce mardi en Californie pour débaptiser l'aéroport John Wayne, accusé d’avoir tenu des propos racistes",
+   "lien": "https://www.lefigaro.fr/conjoncture/un-vote-prevu-ce-mardi-en-californie-pour-debaptiser-l-aeroport-john-wayne-accuse-d-avoir-tenu-des-propos-racistes-20261201",
+   "publie": "2026-12-01T14:57+01:00",
+   "id": "a404"
+  },
+  {
+   "journal": "bbc",
+   "titre": "Ford to end car production in Germany after more than 100 years",
+   "lien": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+   "publie": "2026-12-01T14:54+01:00",
+   "id": "a405"
+  },
+  {
+   "journal": "wsj",
+   "titre": "Expensive artificial-intelligence stocks alone won’t pop this market bubble — history shows what actually triggers a bust",
+   "lien": "https://www.marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585?mod=mw_rss_topstories",
+   "publie": "2026-12-01T14:54+01:00",
+   "id": "a406"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Indexa Capital recibe luz verde para cotizar mañana en el Mercado Continuo",
+   "lien": "https://www.expansion.com/inversion/2026/12/01/indexa-capital-recibe-luz-verde-cotizar-manana-mercado-continuo.html",
+   "publie": "2026-12-01T14:53+01:00",
+   "id": "a407"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Köln-Aus: „Es rächt sich jetzt“ – SPD und Grüne kritisieren die Ford-Spitze",
+   "lien": "https://www.handelsblatt.com/unternehmen/industrie/koeln-aus-es-raecht-sich-jetzt-spd-politiker-kritisieren-ford-spitze/100274051.html",
+   "publie": "2026-12-01T14:50+01:00",
+   "id": "a408"
+  },
+  {
+   "journal": "wsj",
+   "titre": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
+   "lien": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories",
+   "publie": "2026-12-01T14:47+01:00",
+   "id": "a409"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Tech Chaos Gives Hot Wall Street Options Bet Best Run Since 2022",
+   "lien": "https://www.bloomberg.com/news/articles/2026-12-01/tech-chaos-gives-hot-wall-street-options-bet-best-run-since-2022",
+   "publie": "2026-12-01T14:42+01:00",
+   "id": "a410"
+  },
+  {
+   "journal": "bfm",
+   "titre": "Le PDG de Carrefour s'attend à une augmentation de 3 à 4% des prix dans les supermarchés début 2027",
+   "lien": "https://www.bfmtv.com/economie/consommation/video-le-pdg-de-carrefour-s-attend-a-une-augmentation-de-3-a-4-des-prix-dans-les-supermarches-debut-2027_VN-202612010569.html",
+   "publie": "2026-12-01T14:41+01:00",
+   "id": "a411"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Nvidia CEO Jensen Huang arrives on Capitol Hill to testify",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSFByazhGZVZ3VWNPVndXSzJpR0ZGSEdCSXVLcmNsYTJSWDI5aFhiTHR2bENrU2hlS0Q2OTF4eFlYNllWS1BUWHo2MGdNQURCUWdDQmY5N2Y3TFlCZjZqaDNiVWFxNHVIdVF2LUZPeHhPZWEyd25zZUkxVGxWMXRNTzJZV2ZGblAwY203bHpoVjBDWW1ud2ZGVVR5dE1BUHAtQnVV?oc=5",
+   "publie": "2026-12-01T14:39+01:00",
+   "id": "a412"
+  },
+  {
+   "journal": "expansion",
+   "titre": "El salto de Onitsuka Tiger de las zapatillas a los zapatos con talón descubierto",
+   "lien": "https://www.expansion.com/economia/financial-times/2026/12/01/salto-onitsuka-tiger-zapatillas-zapatos-talon-descubierto.html",
+   "publie": "2026-12-01T14:36+01:00",
+   "id": "a413"
+  },
+  {
+   "journal": "reuters",
+   "titre": "Israel's Eisenkot closer to ousting Netanyahu after clinching key coalition deal",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUQ3QkVoZ1lRa2FEOVV5MHBkaUJaWGZYUFB5TkVqdVA4VUNQQ2lJZzBtckFGSklFeUVmbFpFdGc5TnBFaGk4YXhyeF9SX0tFdE83azBQUjQzYlFfdkZ5LWNCOHkyU01FdUlxTHZaTzZ0WFZlVVFvLVNzZldnWkJJZkNSMml1cU9yNnN2aFliOWxEQS1GVnExWmVBaUJPbDNIdmt4ZVFELVBuWS1LcjdqeEQ4VTlYU1pYRHZMNA?oc=5",
+   "publie": "2026-12-01T14:34+01:00",
+   "id": "a414"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Estonia Closes Bridge to Russia as Europe Tightens Border",
+   "lien": "https://www.bloomberg.com/news/videos/2026-12-01/estonia-shuts-bridge-to-russia-as-europe-tightens-border-video",
+   "publie": "2026-12-01T14:32+01:00",
+   "id": "a415"
+  },
+  {
+   "journal": "reuters",
+   "titre": "Cerebras shares jump on Nvidia tie-up to speed up AI agents",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWhTVndmN2t5SnRKeUtxTjd5SlVfbDFBMUZ6ejYyVjlYcUpZMnBqMnJzM0EwbF9fa2dCamt2NTY3ZXgxNFJHMk1HMjVlclBLeDR1MEhEMFlSSmFMSDdQVG5IYnN4eWs3aUNFQ3NlcVlJRng5U2hzZVVLMFVmcE9qc3BnRC04MndTNzlQRl9xdDR1Sm5qYjZfMi04bmdsTVU?oc=5",
+   "publie": "2026-12-01T14:31+01:00",
+   "id": "a416"
+  },
+  {
+   "journal": "figaro",
+   "titre": "Le géant automobile américain Ford arrêtera la production de voitures en Allemagne en 2028",
+   "lien": "https://www.lefigaro.fr/societes/automobile-l-americain-ford-arretera-la-production-de-voitures-en-allemagne-en-2028-20261201",
+   "publie": "2026-12-01T14:30+01:00",
+   "id": "a417"
+  },
+  {
+   "journal": "wsj",
+   "titre": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "lien": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "publie": "2026-12-01T14:30+01:00",
+   "id": "a418"
+  },
+  {
+   "journal": "fd",
+   "titre": "Jensen Huang is terug als ceo van Nvidia, maar nog lang niet uit de problemen",
+   "lien": "https://fd.nl/tech-en-innovatie/1621230/jensen-huang-is-terug-als-ceo-van-nvidia-maar-nog-lang-niet-uit-de-problemen",
+   "publie": "2026-12-01T14:29+01:00",
+   "id": "a419"
+  },
+  {
+   "journal": "bfm",
+   "titre": "Avec son patrimoine évalué à plus d'un milliard de dollars, Lionel Messi s'offre un huitième hôtel de luxe",
+   "lien": "https://www.bfmtv.com/economie/entreprises/avec-son-patrimoine-evalue-a-plus-d-un-milliard-de-dollars-lionel-messi-s-offre-un-huitieme-hotel-de-luxe_AV-202612010551.html",
+   "publie": "2026-12-01T14:27+01:00",
+   "id": "a420"
+  },
+  {
+   "journal": "bfm",
+   "titre": "Elle veut tellement ses avions américains qu'elle va se débarrasser de ses missiles russes: la Turquie croit en un accord avec Washington cette année pour ses 100 F-35",
+   "lien": "https://www.bfmtv.com/economie/entreprises/defense/elle-veut-tellement-ses-avions-americains-qu-elle-va-se-debarrasser-de-ses-missiles-russes-la-turquie-croit-en-un-accord-avec-washington-cette-annee-pour-ses-100-f-35_AD-202612010549.html",
+   "publie": "2026-12-01T14:24+01:00",
+   "id": "a421"
+  },
+  {
+   "journal": "figaro",
+   "titre": "Le français Quandela lève 130 millions d’euros pour s’armer dans la bataille de l’ordinateur quantique",
+   "lien": "https://www.lefigaro.fr/secteur/high-tech/le-francais-quandela-leve-130-millions-d-euros-pour-s-armer-dans-la-bataille-de-l-ordinateur-quantique-20261201",
+   "publie": "2026-12-01T14:23+01:00",
+   "id": "a422"
+  },
+  {
+   "journal": "fd",
+   "titre": "Lobbyregister mag geen databank van alle gesprekken zijn",
+   "lien": "https://fd.nl/opinie/1621219/lobbyregister-mag-geen-databank-van-alle-gesprekken-zijn",
+   "publie": "2026-12-01T14:22+01:00",
+   "id": "a423"
+  },
+  {
+   "journal": "fd",
+   "titre": "Verschil in premies zorgverzekering naar recordhoogte",
+   "lien": "https://fd.nl/economie/1621226/verschil-in-premies-zorgverzekering-naar-recordhoogte",
+   "publie": "2026-12-01T14:19+01:00",
+   "id": "a424"
+  },
+  {
+   "journal": "figaro",
+   "titre": "« L’IA est en train de changer l’économie de cette industrie » : la désinformation a coûté 688 milliards de dollars au monde en 2025",
+   "lien": "https://www.lefigaro.fr/medias/l-ia-est-en-train-de-changer-l-economie-de-cette-industrie-la-desinformation-a-coute-688-milliards-de-dollars-au-monde-en-2025-20261201",
+   "publie": "2026-12-01T14:19+01:00",
+   "id": "a425"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN1l3Z0ZXR1ViNk9ZbjdfQ2M3U0NmLWlxN1NtSUotcUVJeGdzWGZFaFdnbTE1eEFWUWRkTzlXZHM2eUdDeExsQzh4amp6WHlER0U0S1M2N0dMR1Vzeld4SEJtVnBZMW9NSUc4czIxenk2ZTlMWXV0MDZ5anJwUmlRQmNWSHdLcUROZmVNZ08tdXE5Y0J1bUotc0ZrdXkzbm5hUmozZE9DYTV0a2RDSFF1MNIBtgFBVV95cUxQV3Q5QldOMTBfZEIwcGFtaXowMFpabmFXdW5xOGpJQ2x4bVRoOUsyaFJUaGRraXh2eHEzbmFpZDhhY055MVVLUUlrc3U1SkFtQ3cxTTlSVkl3RkZoLXpTQ3hMc1VIWXBhbUNKUTJERXBtc0hNb1RJY09IZEh6dEp3R21RREJta0dhMzQwdnF4NGJrSlR2N182WlozVkt0STl4TmpMZVQ5UDA3bXdiNFYyMFU2OUtrZw?oc=5",
+   "publie": "2026-12-01T14:19+01:00",
+   "id": "a426"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Luftfahrt: Lufthansa-Kernmarke laut Airline-Chef „nicht wettbewerbsfähig“",
+   "lien": "https://www.handelsblatt.com/unternehmen/industrie/luftfahrt-lufthansa-kernmarke-laut-airline-chef-nicht-wettbewerbsfaehig/100274148.html",
+   "publie": "2026-12-01T14:18+01:00",
+   "id": "a427"
+  },
+  {
+   "journal": "monde",
+   "titre": "Raphaël Languillon, géographe : « Dans la mise en place du zéro artificialisation nette, l’Etat a un rôle à jouer en termes d’aides et de fiscalité »",
+   "lien": "https://www.lemonde.fr/le-monde-evenements/article/2026/12/01/raphael-languillon-geographe-dans-la-mise-en-place-du-zero-artificialisation-nette-l-etat-a-un-role-a-jouer-en-termes-d-aides-et-de-fiscalite_6817203_4333359.html",
+   "publie": "2026-12-01T14:16+01:00",
+   "id": "a428"
+  },
+  {
+   "journal": "wsj",
+   "titre": "Why the housing slump hasn’t broken the U.S. economy: the stock market has replaced the American dream",
+   "lien": "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d?mod=mw_rss_topstories",
+   "publie": "2026-12-01T14:16+01:00",
+   "id": "a429"
+  },
+  {
+   "journal": "fd",
+   "titre": "Bruna-moeder Audax steeds verder richting afgrond door slangenkuil aan de top",
+   "lien": "https://fd.nl/bedrijfsleven/1621085/slangenkuil-aan-de-top-duwt-bruna-moeder-audax-steeds-verder-richting-afgrond",
+   "publie": "2026-12-01T14:14+01:00",
+   "id": "a430"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Volkswagen: Betriebsratschefin droht bei VW mit hartem Arbeitskampf",
+   "lien": "https://www.handelsblatt.com/unternehmen/industrie/volkswagen-betriebsratschefin-droht-mit-hartem-arbeitskampf/100274138.html",
+   "publie": "2026-12-01T14:13+01:00",
+   "id": "a431"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Dangote’s Fortune Soars to $68.3 Billion on Giant Refinery IPO",
+   "lien": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-s-fortune-soars-to-68-3-billion-on-giant-refinery-ipo",
+   "publie": "2026-12-01T14:13+01:00",
+   "id": "a432"
+  },
+  {
+   "journal": "lecho",
+   "titre": "L'inflation en zone euro a ralenti plus que prévu en novembre",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWHRNZDlYZjd4RE5sMnFTUnp3T2UtdVpjdUZ1RnNNaEkzekRjVzNmRms2azg3NUVJNVg5bHFJSHZpV1R6M093eFRaZlJvZmJYX0NGV2dOVlF6azlsc2FXa1JRM3BrZHVVWDBteXpXNXJVTkkyLUJqTlpZMXFlb2tZdmtNWHdEdHB6M0J6RWVDUFRvMHpacFJYMGY0NWFQLWg3LVlFclNra0p4NGlKb1lTd3J2RkI5LWpIV2ZTenl3?oc=5",
+   "publie": "2026-12-01T14:13+01:00",
+   "id": "a433"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "The World’s Top Oil Route Became A War Zone. Here’s The Way Around",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdGpmcjNWd2FKeW1uOU00UUNJWlhjTU5HX0NfcGtIc1EwVUQwcmxrNHYwTDVnRU14RmZUdlp3VnpYQ0FYaktoeHQ4alZqdS1NUWxOem9vNkhNcXdBeWNMRVFtaExTTFB5ODUxOU1ZLUJkOS1uVFNTbkI4R3Riek55cjZrRW42YWpUQVBTNEl2aXphM01vZ3BpRVhvbC11OWE4eGlwUHNmMlZBUQ?oc=5",
+   "publie": "2026-12-01T14:11+01:00",
+   "id": "a434"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Geldanlage: Auf welche Strategie setzt Blackrock 2027, Frau Petersen?",
+   "lien": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-auf-welche-strategie-setzt-blackrock-2027-frau-petersen/100272525.html",
+   "publie": "2026-12-01T14:08+01:00",
+   "id": "a435"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Wechselkurs: Analysten rechnen mit ausgedehnter Schwächephase für den Euro",
+   "lien": "https://www.handelsblatt.com/finanzen/geldpolitik/wechselkurs-analysten-rechnen-bis-ins-fruehjahr-mit-einem-schwachen-euro/100271254.html",
+   "publie": "2026-12-01T14:06+01:00",
+   "id": "a436"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Prada rebrands as 1913 Group after Versace acquisition",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81YUZxaDI2TzhHUHZ1SVB0YW03VzBoWVBKZ255bUVGcEVsWlFla1hISHRESHNkaWRBclVfdjBYRm5ONVBPdDV2MmhXMHo1TG9jTWFYV2V6dk5qVm9CX2N4Yy11dWNicnZZMVhGWXNsc1E1dEnSAXhBVV95cUxQNW1yVVNEcTR5ZS1LbGpFb01nMk9hY01MN1Q3UVRNY0pEcERlQVJ3MFc5cmFVbEg0YTZLRHIyV2dGVVk1WkJuMUtyaDlMQW01VVYxazBFUzVKQ2N1M09LQzFsak5uOVYwVTNncEZKT1Z5RldaYVM0NXc?oc=5",
+   "publie": "2026-12-01T14:03+01:00",
+   "id": "a437"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Israel's Gadi Eisenkot's First Phone Call With President Trump",
+   "lien": "https://www.bloomberg.com/news/videos/2026-12-01/maia-digi-dan-williams-on-eisenkot-trump",
+   "publie": "2026-12-01T14:00+01:00",
+   "id": "a438"
+  },
+  {
+   "journal": "monde",
+   "titre": "Aéroports de Roissy et d’Orly : les opposants à l’extension espèrent bloquer le projet, malgré le feu vert du régulateur",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/aeroports-de-roissy-et-d-orly-les-opposants-a-l-extension-esperent-bloquer-le-projet-malgre-le-feu-vert-du-regulateur_6817202_3234.html",
+   "publie": "2026-12-01T14:00+01:00",
+   "id": "a439"
+  },
+  {
+   "journal": "nyt",
+   "titre": "Colorado Starts an Effort to Provide Health Care Cost Transparency",
+   "lien": "https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html",
+   "publie": "2026-12-01T14:00+01:00",
+   "id": "a440"
+  },
+  {
+   "journal": "monde",
+   "titre": "Géopolitique des data centers : « Les pays nordiques pourraient constituer une sorte d’“OPEP de la puissance de calcul” »",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/01/geopolitique-des-data-centers-les-pays-nordiques-pourraient-constituer-une-sorte-d-opep-de-la-puissance-de-calcul_6817204_3210.html",
+   "publie": "2026-12-01T14:00+01:00",
+   "id": "a441"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Stocks Rise on Trump Nvidia Stake Report; Huang Heads to Capitol Hill",
+   "lien": "https://www.bloomberg.com/news/videos/2026-12-01/bloomberg-brief-12-01-2026-video",
+   "publie": "2026-12-01T13:56+01:00",
+   "id": "a442"
+  },
+  {
+   "journal": "monde",
+   "titre": "L’américain Ford arrêtera la production de voitures en Allemagne en 2028",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/l-americain-ford-arretera-la-production-de-voitures-en-allemagne-en-2028_6817201_3234.html",
+   "publie": "2026-12-01T13:55+01:00",
+   "id": "a443"
+  },
+  {
+   "journal": "ft",
+   "titre": "Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax",
+   "lien": "https://www.ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8?syn-25a6b1a6=1",
+   "publie": "2026-12-01T13:54+01:00",
+   "id": "a444"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Sparcheck: Trade Republic bietet fünf Prozent Zinsen auf Tagesgeld – doch wie gut ist das Angebot?",
+   "lien": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/tagesgeld-fuenf-prozent-zinsen-wie-gut-ist-das-angebot-von-trade-republic/100274054.html",
+   "publie": "2026-12-01T13:53+01:00",
+   "id": "a445"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Euríbor hoy, 1 de diciembre: el mes que decide tu cuota de enero empieza en el 3,324%",
+   "lien": "https://www.expansion.com/mercados/euribor/2026/12/01/euribor-hoy-1-diciembre-mes-decide-cuota-enero-empieza-3-324.html",
+   "publie": "2026-12-01T13:53+01:00",
+   "id": "a446"
+  },
+  {
+   "journal": "guardian",
+   "titre": "Ford to end German car production after nearly a century",
+   "lien": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+   "publie": "2026-12-01T13:52+01:00",
+   "id": "a447"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "LNG Growth Quickens as Buyers Look Beyond Middle East",
+   "lien": "https://www.bloomberg.com/news/newsletters/2026-12-01/lng-growth-quickens-as-buyers-look-beyond-middle-east",
+   "publie": "2026-12-01T13:51+01:00",
+   "id": "a448"
+  },
+  {
+   "journal": "nyt",
+   "titre": "Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.",
+   "lien": "https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
+   "publie": "2026-12-01T13:48+01:00",
+   "id": "a449"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Whoop CEO Will Ahmed on Motra acquisition, wearable competition and IPO plans",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSVpFUjNreUY2UDgzdHlZTEhzckllM0NYdE9PekR0SENSZVdmTVJDbWpTY1dqMzJsb3hWanFURXdOUnM5d1laQ2xSVHVJbEw5bDBBZGd3ZHVsc0dwazJGQnc3NnM1MWdubTZGSHZtb0JCaDN4SVpoUktTSGM5VzZ0ZTgyZE1oRklFWFZIZTZpaHhDRm95Q2FRV1NWSmVXQjdlTVk1UGprOExKUS1Mb2RhYWtlMjZMWFYyNGVB?oc=5",
+   "publie": "2026-12-01T13:47+01:00",
+   "id": "a450"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Centros de datos: el daño ya está hecho",
+   "lien": "https://www.expansion.com/empresas/2026/12/01/centros-datos-dano-hecho.html",
+   "publie": "2026-12-01T13:45+01:00",
+   "id": "a451"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zbFg1R2tWTmlUZ2tSZUM5YmtMQ3FESHY3ZkZWVGR2akhxa0ZXUUtxNHpVaV9XbjB6ZWdnZDBBZnVfSDJ3Y1Q0UFFfUjV3UU9sRmJvV1BJY0RtM1MwcHF1RXdFRGVDOC1xRHJTMXJTRFl0Wmlyclhr0gF8QVVfeXFMT2Z6MHpjVzVfYUl4dzVEVGJ6YzZJR09HRWNIb0ZyUlRsUlQzWV9vVE96VFVKcUJtVzVfX2JlOFdQMHdtS1FnNjlrS2RONnE2aVp2UGZrN2xPT2JmY1pHbUpOWVR4UFZCVDN6WlJmT2lQdjJESW1hcWNsVVNaTQ?oc=5",
+   "publie": "2026-12-01T13:45+01:00",
+   "id": "a452"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Stocks Rally as Nvidia’s Climb Ripples Across the AI Complex",
+   "lien": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex",
+   "publie": "2026-12-01T13:38+01:00",
+   "id": "a453"
+  },
+  {
+   "journal": "ft",
+   "titre": "ECB warns Giorgia Meloni’s government over bank tax plans",
+   "lien": "https://www.ft.com/content/b2a3df64-4d18-4838-b6c2-ab3b36787892?syn-25a6b1a6=1",
+   "publie": "2026-12-01T13:36+01:00",
+   "id": "a454"
+  },
+  {
+   "journal": "bfm",
+   "titre": "\"La collaboration la plus importante entre la Défense et la finance privée depuis la Deuxième guerre mondiale\": le Royaume-Uni veut mobiliser la City pour financer son industrie militaire",
+   "lien": "https://www.bfmtv.com/economie/entreprises/defense/la-collaboration-la-plus-importante-entre-la-defense-et-la-finance-privee-depuis-la-deuxieme-guerre-mondiale-le-royaume-uni-veut-mobiliser-la-city-pour-financer-son-industrie-militaire_AD-202612010513.html",
+   "publie": "2026-12-01T13:34+01:00",
+   "id": "a455"
+  },
+  {
+   "journal": "ft",
+   "titre": "The real challenge for Hernández de Cos at ECB",
+   "lien": "https://www.ft.com/content/4bcde274-1bca-4e47-b74e-8f04d9646d9b?syn-25a6b1a6=1",
+   "publie": "2026-12-01T13:30+01:00",
+   "id": "a456"
+  },
+  {
+   "journal": "monde",
+   "titre": "France : Meta, Telegram et X sommés de bloquer les comptes de médias russes sous sanctions européennes",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/france-meta-telegram-et-x-sommes-de-bloquer-les-comptes-de-medias-russes-sous-sanctions-europeennes_6817198_3234.html",
+   "publie": "2026-12-01T13:27+01:00",
+   "id": "a457"
+  },
+  {
+   "journal": "monde",
+   "titre": "République démocratique du Congo : 15 Français travaillant dans le secteur minier sont détenus depuis trois semaines",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/republique-democratique-du-congo-15-francais-travaillant-dans-le-secteur-minier-sont-detenus-depuis-trois-semaines_6817197_3234.html",
+   "publie": "2026-12-01T13:24+01:00",
+   "id": "a458"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Investors await Huang's hearing with stock futures cautiously higher",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYzZmMEVPbnZkSzBvZVRYeTJiME5tbkFHNTBVeVFua1RFNnRuTnBXTWEwcTBqWS1wR2xCOEhYLVp3blhmS0Y0U0FGbDFid2ZVUFc2dlpadlZ5T1M1Zk1CMTBpZEdtXzZodmh3QlJhbDlfaTNFNG9iaEkwLU9OUTQtWUhQaGhoWk4wRW5SdTdVc1J0Szh6b0YtQ0VRdkRJT0NBVGNkcGl3Y9IBrAFBVV95cUxOTDNzX3YyZ1dYZ21VOUFuU1VNOGFWMlF5Ui1qSFVEdXNiRGR0QVoyYV82QlNpMzlQRjhfRUhDTkFpTkFoZUlTdC1vcjBkUS1xalpFNzNYM2dVX0JwT0lsQkNuVkM4MXgtc3pqRmlXMFhwYk1ILUZZR2k3azE0bUZha1hsMzFQZnhBSHJyZGI0WkgxTFZab3dSLTZEX1B4eGg0VkJjSlpxTWhnNW9v?oc=5",
+   "publie": "2026-12-01T13:22+01:00",
+   "id": "a459"
+  },
+  {
+   "journal": "figaro",
+   "titre": "Un an après le rachat de Versace, Prada se renomme 1913 Group",
+   "lien": "https://www.lefigaro.fr/flash-eco/un-an-apres-le-rachat-de-versace-prada-se-renomme-1913-group-20261201",
+   "publie": "2026-12-01T13:21+01:00",
+   "id": "a460"
+  },
+  {
+   "journal": "ft",
+   "titre": "Indonesian sovereign wealth fund’s investment boss steps down suddenly",
+   "lien": "https://www.ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1",
+   "publie": "2026-12-01T13:07+01:00",
+   "id": "a461"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Los coches más vendidos en España en noviembre: un chino y un eléctrico en lo más alto del ránking",
+   "lien": "https://www.expansion.com/empresas/motor/2026/12/01/coches-vendidos-espana-noviembre-chino-electrico-alto-ranking.html",
+   "publie": "2026-12-01T13:05+01:00",
+   "id": "a462"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Morning Call Sheet: AI rebound, consumer resilience and Fed rate outlook",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZW05R05WUk9OYkItUzkzWkd3QWdXTG52MHNVa2ljb1hrWlZPSXU2c216Y1dKSWlPaG1Wd0ZTSGpvYWpjbnhrbm5mSXdhWUp6cEdhZmlzV2kyZjJKN0FVRTJNT1A3RXVTMlZvc29qcWp0RlFPay1WYkl1cHRwVVZ1bDdZa0xiRW8za18tTVItODFjOTVXdFBEcUJZc3BGS0UtaFR5NWFMSzVFcWhNc1hOSnhnQQ?oc=5",
+   "publie": "2026-12-01T13:05+01:00",
+   "id": "a463"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Norwegen: Norwegische Wettbewerbsbehörde durchsucht Büros der Airlines von SAS und Norwegian Air",
+   "lien": "https://www.handelsblatt.com/unternehmen/norwegen-wettbewerbsbehoerde-durchsucht-bueros-von-sas-und-norwegian-air/100274117.html",
+   "publie": "2026-12-01T13:04+01:00",
+   "id": "a464"
+  },
+  {
+   "journal": "paperjam",
+   "titre": "Le risque politique se fait sentir sur les marchés obligataires européens",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUW15Mld4MFVWSm9XYkxiRXpUNDZPMk5VMGJqZklQMEx2N0REeXZGWmNYSDlpQ2dwUWNQWVRDaUhTOVpzYThUSFZxTWctakhzWktRdFUtUkZsa3R2QVFNYW1GS2RDYldPUG9MQ2dmTlZBTmxKbmlrR2NPX09sUUtPNHhYNEdCbExxU3dJNEFTY1hEOE9CZ2EyQUVnMXp6Rmh4aVBF?oc=5",
+   "publie": "2026-12-01T13:03+01:00",
+   "id": "a465"
+  },
+  {
+   "journal": "ft",
+   "titre": "Colombia’s oil and gas revival faces stiff competition",
+   "lien": "https://www.ft.com/content/14402232-9c86-42ca-af72-3d43186eafda?syn-25a6b1a6=1",
+   "publie": "2026-12-01T13:00+01:00",
+   "id": "a466"
+  },
+  {
+   "journal": "ft",
+   "titre": "Ford to end German car production after 100-year history",
+   "lien": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
+   "publie": "2026-12-01T12:58+01:00",
+   "id": "a467"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Iata investiga a Willie Walsh, ex-CEO de IAG, por su relación con una empleada",
+   "lien": "https://www.expansion.com/empresas/transporte/2026/12/01/iata-investiga-willie-walsh-ex-ceo-iag-relacion-empleada.html",
+   "publie": "2026-12-01T12:55+01:00",
+   "id": "a468"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Energie: Netzbetreiber vergeben Dutzende neue Stromzugänge – und lösen eine Debatte aus",
+   "lien": "https://www.handelsblatt.com/unternehmen/energie/energie-netzbetreiber-vergeben-dutzende-neue-stromzugaenge/100273255.html",
+   "publie": "2026-12-01T12:55+01:00",
+   "id": "a469"
+  },
+  {
+   "journal": "monde",
+   "titre": "« Dubaï Papers » : le Parquet national financier requiert six ans de prison ferme avec mandat de dépôt différé contre Henri de Croÿ",
+   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/dubai-papers-le-parquet-national-financier-requiert-six-ans-de-prison-ferme-avec-mandat-de-depot-differe-contre-henri-de-croy_6817191_4355770.html",
+   "publie": "2026-12-01T12:50+01:00",
+   "id": "a470"
+  },
+  {
+   "journal": "ft",
+   "titre": "Africa’s richest man Dangote raises $2bn for refinery in bumper Nigeria IPO",
+   "lien": "https://www.ft.com/content/399ba199-23f6-4b47-91cf-365ca8e0f923?syn-25a6b1a6=1",
+   "publie": "2026-12-01T12:49+01:00",
+   "id": "a471"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Stock futures rise after S&P 500 posts third straight monthly loss",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmp6ZEluYXhvVHU3VVU4RVRLSmhyQXdITlBBTUY0Rkt4LTJ5MFNDLTh1OW80amMwUlFwN3hKLW5HZVFWOXh3Qk81S3psMW1LTDdod2lzeUU0bDlrUk1ZdkE2ejRKVU12V1ZsRnJoQXBITTd6YjNUelBKbjFhaXI3TjFTb3FWazNuQ205VUZoN2VFRUhrb2NiN01sWGVLdHZfZHptcnNCNjlSOEVF?oc=5",
+   "publie": "2026-12-01T12:44+01:00",
+   "id": "a472"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Staatsschulden: Griechenland will 5,1 Milliarden Euro vorzeitig zurückzahlen",
+   "lien": "https://www.handelsblatt.com/finanzen/staatsschulden-griechenland-will-51-milliarden-euro-vorzeitig-zurueckzahlen/100274110.html",
+   "publie": "2026-12-01T12:43+01:00",
+   "id": "a473"
+  },
+  {
+   "journal": "bfm",
+   "titre": "MIDI ÉCO - La voiture électrique réalise une percée à grande vitesse",
+   "lien": "https://www.bfmtv.com/economie/video-midi-eco-la-voiture-electrique-realise-une-percee-a-grande-vitesse_VN-202612010465.html",
+   "publie": "2026-12-01T12:38+01:00",
+   "id": "a474"
+  },
+  {
+   "journal": "figaro",
+   "titre": "Chercheur, ingénieur… Quels salaires touchent les professionnels de l’intelligence artificielle en France ?",
+   "lien": "https://www.lefigaro.fr/secteur/high-tech/chercheur-ingenieur-quels-salaires-touchent-les-professionnels-de-l-intelligence-artificielle-en-france-20261201",
+   "publie": "2026-12-01T12:31+01:00",
+   "id": "a475"
+  },
+  {
+   "journal": "bfm",
+   "titre": "Émission du 1er décembre 2026",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-entreprise/video-emission-du-1er-decembre-2026_VN-202612010521.html",
+   "publie": "2026-12-01T12:30+01:00",
+   "id": "a476"
+  },
+  {
+   "journal": "bfm",
+   "titre": "L'Europe impose des quotas d'importations sur les hybrides",
+   "lien": "https://www.bfmtv.com/economie/video-l-europe-impose-des-quotas-d-importations-sur-les-hybrides_VN-202612010460.html",
+   "publie": "2026-12-01T12:28+01:00",
+   "id": "a477"
+  },
+  {
+   "journal": "reuters",
+   "titre": "Major brokerages see S&P 500 index extending gains in 2027",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX1JSWWZZRjMzTlNkU2R4T3VYZ2o5YlRKT3dqdmVfX3daS2NJLUd5Y09oS2R0a3h3Q2FWbnRJMlh0WnlNaDA0d0dpMG9id042dXZFMnRpUTBTV3VCdDZJb1A3R2tjeDdYTzVrVWoxQnpjWHVISDZyQ1JBdTA1TkdFN1hELTVxN0FONnI2aWx1MnQ3VFRGUElMSDFEMXFvZVN1bWVObmNqSmFmdE0?oc=5",
+   "publie": "2026-12-01T12:28+01:00",
+   "id": "a478"
+  },
+  {
+   "journal": "nyt",
+   "titre": "Binance Executive Tied to Drug Traffickers",
+   "lien": "https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html",
+   "publie": "2026-12-01T12:27+01:00",
+   "id": "a479"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Konzernumbau: Porsche lagert seine Risikokapital-Einheit aus",
+   "lien": "https://www.handelsblatt.com/unternehmen/industrie/konzernumbau-porsche-lagert-seine-risikokapital-einheit-aus/100273819.html",
+   "publie": "2026-12-01T12:25+01:00",
+   "id": "a480"
+  },
+  {
+   "journal": "fd",
+   "titre": "Gashandelaren zetten zich schrap voor de winter",
+   "lien": "https://fd.nl/economie/1621114/gashandelaren-zetten-zich-schrap-voor-de-winter",
+   "publie": "2026-12-01T12:22+01:00",
+   "id": "a481"
+  },
+  {
+   "journal": "reuters",
+   "titre": "How soaring diesel prices have raised costs across the US oil patch",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSU5zWDExOHd1cFJ1N3luUTR3ZnV5NjFvdjgxVFNUbkxYQTZKeDlEcnBaeGxiVWlsdmNQVU9aWG5Xck1OU3RiUVZYQXFhMGZaRjBETkxQaTNUZUJkQm40VWQ5bXdmTnNtMUxYUXR2YndweFFCVElSd19KUGhZOW5CVDdqU2xkN2RuUVdkYmk5dFozaDVuZVlweHc5SHBST0xYazRlUTYtWWdMd1puVEdOZTlSOUdnZw?oc=5",
+   "publie": "2026-12-01T12:21+01:00",
+   "id": "a482"
+  },
+  {
+   "journal": "figaro",
+   "titre": "Il refuse de servir de l’eau gratuitement à ses clients : le restaurant d’altitude La Folie Douce sanctionné de 10.000 euros d’amende",
+   "lien": "https://www.lefigaro.fr/conso/il-refuse-de-servir-de-l-eau-gratuitement-a-ses-clients-le-restaurant-d-altitude-la-folie-douce-sanctionne-de-10-000-euros-d-amende-20261201",
+   "publie": "2026-12-01T12:21+01:00",
+   "id": "a483"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Eurozone: Stimmung in der Industrie steigt auf Mehrjahreshoch",
+   "lien": "https://www.handelsblatt.com/unternehmen/industrie/eurozone-stimmung-in-der-industrie-steigt-auf-mehrjahreshoch/100274104.html",
+   "publie": "2026-12-01T12:18+01:00",
+   "id": "a484"
+  },
+  {
+   "journal": "nyt",
+   "titre": "Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says",
+   "lien": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
+   "publie": "2026-12-01T12:14+01:00",
+   "id": "a485"
+  },
+  {
+   "journal": "fd",
+   "titre": "UniCredit-ceo Orcel wist ‘Coba’ te schaken, velen zijn uiteindelijk blij met de overname",
+   "lien": "https://fd.nl/bedrijfsleven/1620309/hoe-unicredit-ceo-orcel-coba-wist-te-schaken-en-uiteindelijk-toch-velen-blij-zijn-met-de-overname",
+   "publie": "2026-12-01T12:12+01:00",
+   "id": "a486"
+  },
+  {
+   "journal": "reuters",
+   "titre": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5",
+   "publie": "2026-12-01T12:11+01:00",
+   "id": "a487"
+  },
+  {
+   "journal": "ft",
+   "titre": "Banks must speed up efforts to protect encryption against quantum threat, says Lloyds boss",
+   "lien": "https://www.ft.com/content/7cc65862-fb6b-4a59-9339-d8f97303ce74?syn-25a6b1a6=1",
+   "publie": "2026-12-01T12:09+01:00",
+   "id": "a488"
+  },
+  {
+   "journal": "ft",
+   "titre": "Prada Group changes its name to 1913",
+   "lien": "https://www.ft.com/content/af8b2803-bfaf-45e4-90ba-2f45fe721c4f?syn-25a6b1a6=1",
+   "publie": "2026-12-01T12:07+01:00",
+   "id": "a489"
+  },
+  {
+   "journal": "fd",
+   "titre": "Ford staakt autoproductie in Keulen, zeker 2300 banen op de tocht",
+   "lien": "https://fd.nl/bedrijfsleven/1621224/ford-staakt-autoproductie-in-keulen-zeker-2300-banen-op-de-tocht",
+   "publie": "2026-12-01T12:06+01:00",
+   "id": "a490"
+  },
+  {
+   "journal": "figaro",
+   "titre": "Allocations familiales, APL, RSA, AAH… Le calendrier 2027 des versements de la CAF",
+   "lien": "https://www.lefigaro.fr/social/allocations-familiales-apl-rsa-aah-le-calendrier-2027-des-versements-de-la-caf-20261201",
+   "publie": "2026-12-01T12:06+01:00",
+   "id": "a491"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Puig frena el ritmo de compras tras Parfums de Marly e Isidn y mantiene el dividendo",
+   "lien": "https://www.expansion.com/empresas/2026/12/01/puig-frena-ritmo-compras-parfums-marly-e-isidn-mantiene-dividendo.html",
+   "publie": "2026-12-01T12:03+01:00",
+   "id": "a492"
+  },
+  {
+   "journal": "guardian",
+   "titre": "Christine Lagarde set to be named as chair of Davos organiser WEF",
+   "lien": "https://www.theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb",
+   "publie": "2026-12-01T12:01+01:00",
+   "id": "a493"
+  },
+  {
+   "journal": "monde",
+   "titre": "S’il fait des économies sur la restauration du personnel, l’employeur ne doit rien au CSE",
+   "lien": "https://www.lemonde.fr/vie-au-travail/article/2026/12/01/s-il-fait-des-economies-sur-la-restauration-du-personnel-l-employeur-ne-doit-rien-au-cse_6817187_6768900.html",
+   "publie": "2026-12-01T12:00+01:00",
+   "id": "a494"
+  },
+  {
+   "journal": "fd",
+   "titre": "Chips en cola",
+   "lien": "https://fd.nl/financiele-markten/1621107/chips-en-cola",
+   "publie": "2026-12-01T12:00+01:00",
+   "id": "a495"
+  },
+  {
+   "journal": "bfm",
+   "titre": "BFM Entreprise - Outils RH - Du public au privé, quelles difficultés ? - Mardi 1er décembre",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-entreprise/bfm-entreprise-outils-rh-du-public-au-prive-quelles-difficultes-mardi-1er-decembre_EN-202612010444.html",
+   "publie": "2026-12-01T11:58+01:00",
+   "id": "a496"
+  },
+  {
+   "journal": "lecho",
+   "titre": "L’action Elia fait des étincelles après une augmentation de capital express",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3hnNHNWR0prdndCWVI4c2lUNVBKcFpNeWY2V3FGb21WN0YyNGRmdmpPYnRZYW00NS1CazlsZElON1BNbHJIQ1lmRGlrcjVLVUtoMHNSeXU1aWVnNi1ObWtTY2Q4WmQxSXFGRkcxaVcwMHU0blRUUm9lTnBzeEt1Y1NrckFOWGJPUi1OZG4wMktXVHNrSUtRVmQtSVFiOTZOb1E0elE3SzY1UEVFZXNoc1VYR1dmbkIzUDEzU3piV09hOWVKQi16MUFUYjBsX1hWTHkzbGR2QXhDLTNlUFE?oc=5",
+   "publie": "2026-12-01T11:56+01:00",
+   "id": "a497"
+  },
+  {
+   "journal": "figaro",
+   "titre": "Une juge américaine interdit l'IA aux avocats dans son tribunal",
+   "lien": "https://www.lefigaro.fr/secteur/high-tech/une-juge-americaine-interdit-l-ia-aux-avocats-dans-son-tribunal-20261201",
+   "publie": "2026-12-01T11:55+01:00",
+   "id": "a498"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Santander facilitará la financiación a las empresas de Defensa en Reino Unido",
+   "lien": "https://www.expansion.com/empresas/banca/2026/12/01/santander-facilitara-financiacion-empresas-defensa-reino-unido.html",
+   "publie": "2026-12-01T11:54+01:00",
+   "id": "a499"
+  },
+  {
+   "journal": "reuters",
+   "titre": "US investors seek protection from market falls as tech risks multiply​",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmttVnNDcHh5cFV1Um1jVng0Zl9QbUFwandlMzdZNldZQTdveDljQjExOGhodFp0RHhWT0FOS2V6NEJwYmY3RFJ0YkhQcklhUC1XVmVIX293Vnh3dlRtdC00bklub0JlUzdmLVhMQnpOUXRGNUk4MTZSeFdMZUpYNk40NVZkWGtJOW84ZUtsRElMN2NEVWpGSFlqLU5Rb1RWQlQ5THBXaWJ3bWRlb3E5a0JZLUMwaXg2?oc=5",
+   "publie": "2026-12-01T11:53+01:00",
+   "id": "a500"
+  },
+  {
+   "journal": "bfm",
+   "titre": "La France est en récession, l'agence S&P a lancé un avertissement... et pourtant la fièvre retombe un peu pour les taux d'emprunts français qui continuent de baisser",
+   "lien": "https://www.bfmtv.com/economie/economie-social/finances-publiques/la-france-est-en-recession-l-agence-s-p-a-lance-un-avertissement-et-pourtant-la-fievre-retombe-un-peu-pour-les-taux-d-emprunts-francais-qui-continuent-de-baisser_AV-202612010441.html",
+   "publie": "2026-12-01T11:53+01:00",
+   "id": "a501"
+  },
+  {
+   "journal": "reuters",
+   "titre": "Euro zone inflation eases but December rate hike still likely",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1ZBSUxIak1DQWlUZGowbHVrM0dsQXJFLXoxLVY4Q0JXeS1UTFBjaC1tN1o2dmU1RUdVTWRmV3hKVTdKOVR5MFRqaDNud2p1SHFyOFE1V2p2cWtxREpRd01mZWdfN0plU0pfVFpLX1dWYW9oblpoRFlkM1FhaERfZUVSc3RmMWJPM2xvbFhERDVsdFdfR3BwSVV3RjB5UzF3ZDJHNlFwTDh2MG8z?oc=5",
+   "publie": "2026-12-01T11:50+01:00",
+   "id": "a502"
+  },
+  {
+   "journal": "bbc",
+   "titre": "Thames Water's lenders submit last ditch rescue plan",
+   "lien": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+   "publie": "2026-12-01T11:46+01:00",
+   "id": "a503"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Mercadona confirma de dónde vienen los turrones que vende esta Navidad",
+   "lien": "https://www.expansion.com/empresas/distribucion/2026/12/01/mercadona-confirma-vienen-turrones-vende-navidad.html",
+   "publie": "2026-12-01T11:45+01:00",
+   "id": "a504"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Künstliche Intelligenz: So verschaffen sich Führungskräfte im mittleren Management einen Wettbewerbsvorteil",
+   "lien": "https://www.handelsblatt.com/unternehmen/management/fuehrungskraefte-so-punkten-sie-mit-ihrem-ki-wissen-bei-headhuntern/100240522.html",
+   "publie": "2026-12-01T11:44+01:00",
+   "id": "a505"
+  },
+  {
+   "journal": "ft",
+   "titre": "France threatens to oppose ‘Made in Europe’ deal over inclusion of Japan and South Korea",
+   "lien": "https://www.ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f?syn-25a6b1a6=1",
+   "publie": "2026-12-01T11:43+01:00",
+   "id": "a506"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Karriere: „Es ist in Ordnung, kein Karriereziel zu haben“",
+   "lien": "https://www.handelsblatt.com/unternehmen/management/management-grosse-entscheidungen-sind-kein-winziges-experiment/100248072.html",
+   "publie": "2026-12-01T11:43+01:00",
+   "id": "a507"
+  },
+  {
+   "journal": "figaro",
+   "titre": "Moins d’avion, moins d’hôtel : les Européens revoient leurs vacances face à la hausse des prix",
+   "lien": "https://www.lefigaro.fr/voyages/moins-d-avion-moins-d-hotel-les-europeens-revoient-leurs-vacances-face-a-la-hausse-des-prix-20261201",
+   "publie": "2026-12-01T11:42+01:00",
+   "id": "a508"
+  },
+  {
+   "journal": "reuters",
+   "titre": "WEF board aims to elect Lagarde chair on Friday, source says",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeWxKek5MMjlTd0Zwb0l2eEE5a0d3bGdPUWRmWkRhQTdZdUtRdHlpXy1zNDgwU0FwcU01SVJXOF9xMmZYd3RJcFhqbXd1akRWR3BSRU9SSTE3RnJTUnlTMkc5NXlJNjhWWWxHRThvV2sxTFppeDYxMDFTTFplY243Y1JNS3BGbWd5OTQtaklEUUgxRnlvUGVISi1ZYUdLaGhVZGtqZnpTNEM5LS1yZkNVdlpPNjBpeUQ0clpYX09JamFqUQ?oc=5",
+   "publie": "2026-12-01T11:41+01:00",
+   "id": "a509"
+  },
+  {
+   "journal": "bfm",
+   "titre": "Blackline Safety : la sécurité connectée au service de la protection des travailleurs isolés",
+   "lien": "https://www.bfmtv.com/economie/video-blackline-safety-la-securite-connectee-au-service-de-la-protection-des-travailleurs-isoles_VN-202612010429.html",
+   "publie": "2026-12-01T11:41+01:00",
+   "id": "a510"
+  },
+  {
+   "journal": "monde",
+   "titre": "« Sur le médicament, l’Europe risque de se retrouver prise en otage entre les Etats-Unis et la Chine, comme c’est le cas sur les puces électroniques »",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/sur-le-medicament-l-europe-risque-de-se-retrouver-prise-en-otage-entre-les-etats-unis-et-la-chine-comme-c-est-le-cas-sur-les-puces-electroniques_6817181_3234.html",
+   "publie": "2026-12-01T11:39+01:00",
+   "id": "a511"
+  },
+  {
+   "journal": "bfm",
+   "titre": "L'inflation ralentit à 3,7% dans la zone euro: les prix de l'énergie s'adoucissent, avant une hausse attendue de ceux de l'alimentation en 2027",
+   "lien": "https://www.bfmtv.com/economie/economie-social/union-europeenne/l-inflation-ralentit-a-3-7-dans-la-zone-euro-les-prix-de-l-energie-s-adoucissent-avant-une-hausse-attendue-de-ceux-de-l-alimentation-en-2027_AV-202612010425.html",
+   "publie": "2026-12-01T11:35+01:00",
+   "id": "a512"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Los ETF de bitcoin registran las mayores salidas mensuales de su historia",
+   "lien": "https://www.expansion.com/mercados/criptomonedas/2026/12/01/etf-bitcoin-registran-mayores-salidas-mensuales-historia.html",
+   "publie": "2026-12-01T11:33+01:00",
+   "id": "a513"
+  },
+  {
+   "journal": "bfm",
+   "titre": "L'intégrale de Tout pour investir du mardi 1er décembre",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/l-integrale-de-tout-pour-investir-du-mardi-1er-decembre_EN-202612010424.html",
+   "publie": "2026-12-01T11:33+01:00",
+   "id": "a514"
+  },
+  {
+   "journal": "bfm",
+   "titre": "Le coffre-fort : Matéis Mouflet - Point sur l'or, à la croisée des chemins ? - 01/12",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-coffre-fort-mateis-mouflet-point-sur-l-or-a-la-croisee-des-chemins-01-12_VN-202612010426.html",
+   "publie": "2026-12-01T11:33+01:00",
+   "id": "a515"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Veolia se alía con Schneider en servicios para centro de datos",
+   "lien": "https://www.expansion.com/catalunya/2026/12/01/veolia-alia-schneider-servicios-centro-datos.html",
+   "publie": "2026-12-01T11:32+01:00",
+   "id": "a516"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Zyon Helmets capta 2,2 millones para llevar al mercado su casco de moto que filtra el aire",
+   "lien": "https://www.expansion.com/empresas/motor/2026/12/01/zyon-helmets-capta-2-2-millones-llevar-mercado-casco-moto-filtra-aire.html",
+   "publie": "2026-12-01T11:27+01:00",
+   "id": "a517"
+  },
+  {
+   "journal": "bfm",
+   "titre": "2 milliards de dollars investis il y a 3 ans et puis plus rien: après presque un siècle en Allemagne, Ford va fermer sa dernière usine de production de voitures",
+   "lien": "https://www.bfmtv.com/economie/entreprises/industries/2-milliards-de-dollars-investis-il-y-a-3-ans-et-puis-plus-rien-apres-pres-d-un-siecle-en-allemagne-ford-va-fermer-sa-derniere-usine-de-production-de-voitures_AV-202612010411.html",
+   "publie": "2026-12-01T11:26+01:00",
+   "id": "a518"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Luftfahrt: Lufthansa und Flugbegleiter einigen sich im Tarifstreit",
+   "lien": "https://www.handelsblatt.com/unternehmen/dienstleister/lufthansa-ufo-flugbegleiter-einigen-sich-auf-tarifvertrag-bis-2029/100274083.html",
+   "publie": "2026-12-01T11:25+01:00",
+   "id": "a519"
+  },
+  {
+   "journal": "bfm",
+   "titre": "Le placement à suivre : Julien Nebenzahl - Réagir face à l'anéantissement d'un actif - 01/12",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/le-placement-a-suivre-julien-nebenzahl-reagir-face-a-l-aneantissement-d-un-actif-01-12_EN-202612010409.html",
+   "publie": "2026-12-01T11:25+01:00",
+   "id": "a520"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Check out Spin Master Corp's stock price (TOY-CA) in real time",
+   "lien": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBeTVPMDlZVjVhZHFqTWhBVHhVYmFtZW8wTFg2bUVCY0lPZmc5LUc1aXhtdGx5dFI5WVlycjZyY0lxV0UwRGoyRW13?oc=5",
+   "publie": "2026-12-01T11:22+01:00",
+   "id": "a521"
+  },
+  {
+   "journal": "expansion",
+   "titre": "El precio del Bitcoin hoy, 1 de diciembre: el Bitcoin asciende de los 61.000 dólares",
+   "lien": "https://www.expansion.com/mercados/bitcoin/2026/12/01/precio-bitcoin-hoy-1-diciembre-bitcoin-asciende-61-000-dolares.html",
+   "publie": "2026-12-01T11:16+01:00",
+   "id": "a522"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QbzZ6SUdaWHlhUjdLelpkMmNXdXhKZS01X054cHNhNF85aFdYSW5wSF8tN3JkdG00ZHNUa09CdFRnR3hqUnY4T015OVZ0TUEzcjNrS0hTd1p5QmFuMnd0S25EbmVVMGp0djRIcnI2cGdWRzkwX3RCUtIBfkFVX3lxTE5sUXZQbmZZelZ1UkxuVnlaNDdxUkR5RS0yR0V6TWkzcElPOGZqZXRYaFdZaTJUaGQ1SVRHWHhDaXI3aDJZN1djRm1EbUl6ZTl2V2pMaUNZejJER2ZzNDlDTE9iOFZZSlFPd1FUUnNDeFk4Q3E0VDZuZEktRUJwQQ?oc=5",
+   "publie": "2026-12-01T11:15+01:00",
+   "id": "a523"
+  },
+  {
+   "journal": "fd",
+   "titre": "Een rijksmonument met tuin aan een onvermoed rustig pleintje achter het Vondelpark",
+   "lien": "https://fd.nl/samenleving/1621070/een-rijksmonument-met-tuin-aan-een-onvermoed-rustig-pleintje-achter-het-vondelpark",
+   "publie": "2026-12-01T11:15+01:00",
+   "id": "a524"
+  },
+  {
+   "journal": "bfm",
+   "titre": "Il refusait de servir des carafes et obligeait ses clients à acheter des bouteilles d'eau pour le repas: le restaurant La Folie Douce de Méribel écope de 10.000 euros d'amende",
+   "lien": "https://www.bfmtv.com/economie/consommation/elle-refusait-de-servir-des-carafes-et-obligeait-ses-clients-a-acheter-des-bouteilles-d-eau-pour-le-repas-le-restaurant-la-folie-douce-de-meribel-ecope-de-10-000-euros-d-amende_AN-202612010402.html",
+   "publie": "2026-12-01T11:14+01:00",
+   "id": "a525"
+  },
+  {
+   "journal": "bfm",
+   "titre": "La boîte à outils : Vincent Roger - Private equity, investir dans la nouvelle ère - 01/12",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/la-boite-a-outils-vincent-roger-private-equity-investir-dans-la-nouvelle-ere-01-12_EN-202612010401.html",
+   "publie": "2026-12-01T11:13+01:00",
+   "id": "a526"
+  },
+  {
+   "journal": "monde",
+   "titre": "Manifestation du 1ᵉʳ décembre à Paris : le parcours du cortège entre place d’Italie et place de la République qui débute à 14 heures",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/01/le-parcours-de-la-manifestation-du-1-decembre-a-paris-entre-place-d-italie-et-republique_6817176_823448.html",
+   "publie": "2026-12-01T11:13+01:00",
+   "id": "a527"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "+++ Geschäftszahlen +++: Ikea verzeichnet steigenden Umsatz in Deutschland",
+   "lien": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-ikea-verzeichnet-steigenden-umsatz-in-deutschland/24098412.html",
+   "publie": "2026-12-01T11:13+01:00",
+   "id": "a528"
+  },
+  {
+   "journal": "bfm",
+   "titre": "Un point de chute à Davos plutôt qu'à l'Élysée: après la BCE, Christine Lagarde va prendre la tête du Forum économique mondial",
+   "lien": "https://www.bfmtv.com/economie/international/un-point-de-chute-a-davos-plutot-qu-a-l-elysee-apres-la-bce-christine-lagarde-va-prendre-la-tete-du-forum-economique-mondial_AD-202612010400.html",
+   "publie": "2026-12-01T11:12+01:00",
+   "id": "a529"
+  },
+  {
+   "journal": "monde",
+   "titre": "Jean-Pierre Farandou, un ministre du travail qui revendique son rôle de facilitateur au sein d’un gouvernement percuté par les mobilisations sociales",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/01/jean-pierre-farandou-un-ministre-du-travail-qui-revendique-son-role-de-facilitateur-au-sein-d-un-gouvernement-percute-par-les-mobilisations-sociales_6817175_823448.html",
+   "publie": "2026-12-01T11:11+01:00",
+   "id": "a530"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84d1hIVXNDN2MwUDVJWkc0bGdyZFlxT0doc3M2Q1RVRVo5aVhwdFdHVFZQTFJveVBGSUxIdnRDMWhETXlkaUpLYWNiN3JSMjdGRFJHWWlLbWVtVTVjdTUtcDN4dFY0QzFreDB3TTVPSExSM29sY1FvbWlZQdIBgAFBVV95cUxNNnVmaTlRTW5hR0tac01zNFA5VXN6dFl1VmotR0FFNzNJNWRMVjBMMXRCQjd6Y3NhaTJ0SFRXcWp4N3gyekp5RzFUM3VlWlFlTkUwNFZlTS1UWkFhLW9NSlp3THA2Q3V2dl9hbXBUMjQtaFRiRHNGU2RZeGpaVjU1aQ?oc=5",
+   "publie": "2026-12-01T11:08+01:00",
+   "id": "a531"
+  },
+  {
+   "journal": "lecho",
+   "titre": "KBC Select Immo - À l'attention des actionnaires",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPektFaXlCdjVRSnR1ak1zcmFlb2doZWktMWNjemY0TVl5UmlIWTdJajZHNlcybDVsM3dOVGJoNUJMcnBHV3phNEFrcnpJZkxPcUhDdDlDLV81aVNKNTJsOFEwYllFWU1sNnZMZXRzNGh5YzBqdFZnZlAwLTZGN1pOckJ3YTd5Q2p5WjBHV3RDS0wzbjhkblZmSkh6RkNLQVdTQkdhVVRtZUQ?oc=5",
+   "publie": "2026-12-01T11:05+01:00",
+   "id": "a532"
+  },
+  {
+   "journal": "lecho",
+   "titre": "Optimum Fund - À l'attention des actionnaires",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2VvYU5oLXJ0UGN4QXdVelNiUHFMSThiM3pGZkplYXdWUmQ3aFNfS3V6djR4azNWdDQxYjVac0FCU0daQl9WZUJrZzZzNFlBNG1FM0p4WFFpUWJhSG53dy1IZ192V25EeFF4SWlBV1czbUhKa0xpdUZHbklUMFdOODNuTjh3RlZJZkl5THRaVVFVOHNTRGNaNlZkT3R5bkV2eWxuMg?oc=5",
+   "publie": "2026-12-01T11:05+01:00",
+   "id": "a533"
+  },
+  {
+   "journal": "lecho",
+   "titre": "Optimum Fund - Avis aux actionnaires",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT1JzOUpQOHBCdzFDRkFGcUhLWG1RZDlsRngxeTJMUGE4XzFnbmEwb3VCRWx1TzBxYWZ4X2VpNWFLcDZLZmR2azZVUEo2Ym1FVFVTaDRKbThBcEFHa0w0cktmQU1zTzhjTld4Q3ZJUkYwM0hscTZpRTl6STI3UXRPcGtWcGdpUjRXQ2JYaFRVWmdkWjVhMmV5aw?oc=5",
+   "publie": "2026-12-01T11:05+01:00",
+   "id": "a534"
+  },
+  {
+   "journal": "nyt",
+   "titre": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+   "lien": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+   "publie": "2026-12-01T11:04+01:00",
+   "id": "a535"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
+   "lien": "https://www.bloomberg.com/news/articles/2026-12-01/memory-selloff-gives-investors-a-shot-at-market-s-high-flyers",
+   "publie": "2026-12-01T11:04+01:00",
+   "id": "a536"
+  },
+  {
+   "journal": "figaro",
+   "titre": "Fièvre, maux de tête, courbatures : un fromage Salers vendu dans les supermarchés Carrefour rappelé",
+   "lien": "https://www.lefigaro.fr/conso/fievre-maux-de-tete-courbatures-un-fromage-salers-vendu-dans-les-supermarches-carrefour-rappele-20261201",
+   "publie": "2026-12-01T11:02+01:00",
+   "id": "a537"
+  },
+  {
+   "journal": "bfm",
+   "titre": "Elle va être élargie aux radiateurs, aux machines à laver, aux vis ou encore aux boulons: les Vingt-Sept se mettent d'accord pour étendre la taxe carbone aux frontières à 400 produits transformés",
+   "lien": "https://www.bfmtv.com/economie/economie-social/union-europeenne/elle-va-etre-elargie-aux-radiateurs-aux-machines-a-laver-aux-vis-ou-encore-aux-boulons-les-vingt-sept-se-mettent-d-accord-pour-etendre-la-taxe-carbone-aux-frontieres-a-400-produits-transformes_AD-202612010391.html",
+   "publie": "2026-12-01T11:02+01:00",
+   "id": "a538"
+  },
+  {
+   "journal": "bfm",
+   "titre": "Les Experts de l'immo : Rénovation, faut-il opter pour les brasseurs d'air ? - 01/12",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/les-experts-de-l-immo/les-experts-de-l-immo-renovation-faut-il-opter-pour-les-brasseurs-d-air-01-12_EN-202612010392.html",
+   "publie": "2026-12-01T11:02+01:00",
+   "id": "a539"
+  },
+  {
+   "journal": "guardian",
+   "titre": "Jensen Huang faces questioning by House leaders over affair with alleged Chinese spy",
+   "lien": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+   "publie": "2026-12-01T11:00+01:00",
+   "id": "a540"
+  },
+  {
+   "journal": "fd",
+   "titre": "Sybrand Buma moet zorgen dat de partijen in Den Haag hem niet weer nodig hebben",
+   "lien": "https://fd.nl/opinie/1620961/buma-moet-zorgen-dat-de-partijen-in-den-haag-hem-niet-weer-nodig-hebben",
+   "publie": "2026-12-01T11:00+01:00",
+   "id": "a541"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Finanzdienstleister: Chef von Finanz Informatik erwartet Neueinstellungen vor möglichem KI-Knick",
+   "lien": "https://www.handelsblatt.com/unternehmen/dienstleister/sparkassen-finanz-informatik-erwartet-neueinstellungen-vor-ki-knick/100274053.html",
+   "publie": "2026-12-01T10:55+01:00",
+   "id": "a542"
+  },
+  {
+   "journal": "monde",
+   "titre": "Lutte contre les drones : la France veut protéger ses sites sensibles d’ici à 2030",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/lutte-contre-les-drones-la-france-veut-proteger-ses-sites-sensibles-d-ici-a-2030_6817172_3234.html",
+   "publie": "2026-12-01T10:54+01:00",
+   "id": "a543"
+  },
+  {
+   "journal": "bfm",
+   "titre": "LES ÉCLAIREURS - Marine Le Pen, Jean-Luc Mélenchon, David Lisnard...leurs propositions pour le pouvoir d'achat",
+   "lien": "https://www.bfmtv.com/economie/video-les-eclaireurs-marine-le-pen-jean-luc-melenchon-david-lisnard-leurs-propositions-pour-le-pouvoir-d-achat_VN-202612010382.html",
+   "publie": "2026-12-01T10:52+01:00",
+   "id": "a544"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Tata Steel Overhauls APL Apollo Deal After Investor Backlash",
+   "lien": "https://www.bloomberg.com/news/articles/2026-12-01/tata-steel-to-rework-apl-deal-to-ease-debt-burden-after-backlash",
+   "publie": "2026-12-01T10:50+01:00",
+   "id": "a545"
+  },
+  {
+   "journal": "bfm",
+   "titre": "\"On est prêt à mettre l'argent\": LFI rencontre ce jeudi la direction d'ArianeGroup, le fabricant des fusées et des missiles de la dissuasion nucléaire que Mélenchon veut nationaliser",
+   "lien": "https://www.bfmtv.com/economie/entreprises/defense/on-est-pret-a-mettre-l-argent-lfi-rencontre-ce-jeudi-la-direction-d-ariane-group-le-fabricant-des-fusees-et-des-missiles-de-la-dissuasion-nucleaire-que-melenchon-veut-nationaliser_AN-202612010377.html",
+   "publie": "2026-12-01T10:45+01:00",
+   "id": "a546"
+  },
+  {
+   "journal": "bfm",
+   "titre": "Pour défendre ses sites ultrasensibles, la France a labellisé une vingtaine de systèmes de lutte antidrones d'entreprises privées",
+   "lien": "https://www.bfmtv.com/economie/entreprises/defense/pour-defendre-ses-sites-ultrasensibles-la-france-a-labellise-une-vingtaine-de-systemes-de-lutte-antidrones-d-entreprises-privees_AD-202612010376.html",
+   "publie": "2026-12-01T10:44+01:00",
+   "id": "a547"
+  },
+  {
+   "journal": "bbc",
+   "titre": "Below-inflation public sector pay would be a 'disgrace', union says",
+   "lien": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+   "publie": "2026-12-01T10:43+01:00",
+   "id": "a548"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Geldanlage: Drei Ideen, wie sich jetzt 100.000 Euro anlegen lassen",
+   "lien": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-so-koennen-sie-100.000-euro-auf-fuenf-jahre-anlegen/100261817.html",
+   "publie": "2026-12-01T10:38+01:00",
+   "id": "a549"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Tres razones por las que Vanguard cree que invertir en ETF es más rentable que elegir acciones",
+   "lien": "https://www.expansion.com/inversion/2026/12/01/tres-razones-vanguard-cree-invertir-etf-rentable-elegir-acciones.html",
+   "publie": "2026-12-01T10:33+01:00",
+   "id": "a550"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Autobauer: Lieferzeit 14 bis 21 Monate: Der E-Auto-Boom überfordert deutsche Hersteller",
+   "lien": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-wie-der-elektro-boom-deutsche-hersteller-ueberfordert/100268727.html",
+   "publie": "2026-12-01T10:33+01:00",
+   "id": "a551"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Options Traders Doubt Dollar’s Rally Will Last Much Longer",
+   "lien": "https://www.bloomberg.com/news/articles/2026-12-01/currency-traders-doubt-dollar-s-rally-will-last-much-longer",
+   "publie": "2026-12-01T10:32+01:00",
+   "id": "a552"
+  },
+  {
+   "journal": "figaro",
+   "titre": "« Personne n’est à l’abri » : les fondateurs de start-up face au spectre du « grand remplacement » par l’IA",
+   "lien": "https://www.lefigaro.fr/secteur/high-tech/start-up/personne-n-est-a-l-abri-les-fondateurs-de-start-up-face-au-spectre-du-grand-remplacement-par-l-ia-20261201",
+   "publie": "2026-12-01T10:31+01:00",
+   "id": "a553"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Familienunternehmen: „Das Internet hat das Feierabendbier verdrängt“",
+   "lien": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/familienunternehmen-das-internet-hat-das-feierabendbier-verdraengt/100270540.html",
+   "publie": "2026-12-01T10:31+01:00",
+   "id": "a554"
+  },
+  {
+   "journal": "fd",
+   "titre": "Kandidaat uit Emiraten ziet kans op VN-topfunctie stijgen",
+   "lien": "https://fd.nl/politiek/1621113/kandidaat-uit-emiraten-ziet-kans-op-vn-topfunctie-stijgen",
+   "publie": "2026-12-01T10:16+01:00",
+   "id": "a555"
+  },
+  {
+   "journal": "fd",
+   "titre": "Mijn recht om thuis te werken",
+   "lien": "https://fd.nl/samenleving/1620959/mijn-recht-om-thuis-te-werken",
+   "publie": "2026-12-01T10:15+01:00",
+   "id": "a556"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Möbelhandel: Ikea steigert Umsatz in Deutschland",
+   "lien": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/moebelhandel-ikea-steigert-umsatz-in-deutschland/100274040.html",
+   "publie": "2026-12-01T10:11+01:00",
+   "id": "a557"
+  },
+  {
+   "journal": "reuters",
+   "titre": "Euro zone manufacturing growth at 4-1/2-year high in November but supply strains push up prices, PMI shows",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXpwNGhuSV9ZM3M0Y2piOWVQblA2enVjclVRall3dE5uLV9TbUV0SThZcW9Za3VSaHRBblJ5WXNqU3UxdUZNaVp2UDRyQWNYeGtZNjFnTWxKd2RwYjhTWE50NGp1N2ZhMjhMb0YzVjdHMVZXRmxTdzVYN29KNUZHb1RnTDIwMjRDUUxkeTFkZ2ZPcVh5Rmw4N0ZpZEZ6ZFpVb052NVYwTmdyRzlzcFpZMzUzejhCX3l5STN1ZE1nVjJ4RTg5?oc=5",
+   "publie": "2026-12-01T10:11+01:00",
+   "id": "a558"
+  },
+  {
+   "journal": "figaro",
+   "titre": "La Cour des comptes s'inquiète d'une «surchauffe» des dépenses de défense dans une note",
+   "lien": "https://www.lefigaro.fr/conjoncture/la-cour-des-comptes-s-inquiete-d-une-surchauffe-des-depenses-de-defense-dans-une-note-20261201",
+   "publie": "2026-12-01T10:07+01:00",
+   "id": "a559"
+  },
+  {
+   "journal": "echos",
+   "titre": "Gestion d'actifs : les frais des fonds toujours sous pression",
+   "lien": "https://www.lesechos.fr/finance-marches/gestion-actifs/gestion-dactifs-les-frais-des-fonds-toujours-sous-pression-2265430",
+   "publie": "2026-12-01T10:00+01:00",
+   "id": "a560"
+  },
+  {
+   "journal": "sole",
+   "titre": "Juventus, azioni in caduta: Champions più lontana e nodo ricapitalizzazioni",
+   "lien": "https://www.ilsole24ore.com/art/juventus-azioni-caduta-champions-piu-lontana-e-nodo-ricapitalizzazioni-AJ2Wa9XC",
+   "publie": "2026-12-01T09:57+01:00",
+   "id": "a561"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Treasury yields inch higher as investors await jobs data",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhelhFdjlXa1NFVEY5Z0tMRXVHQVljVlBQVm95TDFtTzAtWExwS3pSMkc0Q3NueDRyNTV0RWV6WUhmcllKd00zNWx3alIxbFlaRjlkSmVZTjZuSi1aNzNuYUtzWnRFWGdCbjBVdWMxY9IBdEFVX3lxTE1VdkZTeVpqdzByNjZrcVJSVWozUHF6WDZOUF9MeDFGd0tSczJOaFZMeFlxell2UUNfYVIyY0N5b0hJSlk0WUhEb1hQVUdwdEV3TnFTV1FPUnRfZVJTem9NaWhoeTVTSjRaVzl0dm11TS1VSHBi?oc=5",
+   "publie": "2026-12-01T09:56+01:00",
+   "id": "a562"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Geldanlage: Die häufigsten Fehler beim Sparen mit ETFs – und wie Sie sie vermeiden",
+   "lien": "https://www.handelsblatt.com/finanzen/anlagestrategie/fonds-etf/geldanlage-diese-fehler-koennen-etf-sparern-viel-geld-kosten/100154021.html",
+   "publie": "2026-12-01T09:53+01:00",
+   "id": "a563"
+  },
+  {
+   "journal": "expansion",
+   "titre": "Airtificial sufre su mayor desplome desde la pandemia",
+   "lien": "https://www.expansion.com/mercados/2026/12/01/airtificial-sufre-mayor-desplome-pandemia.html",
+   "publie": "2026-12-01T09:49+01:00",
+   "id": "a564"
+  },
+  {
+   "journal": "bbc",
+   "titre": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "lien": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+   "publie": "2026-12-01T09:40+01:00",
+   "id": "a565"
+  },
+  {
+   "journal": "wort",
+   "titre": "Neue Verteidigungsbank: Wichtige Verbündete fehlen bei Zeremonie in Luxemburg",
+   "lien": "https://www.wort.lu/politik/neue-verteidigungsbank-wichtige-verbuendete-fehlen-bei-zeremonie-in-luxemburg/165353489.html",
+   "publie": "2026-12-01T09:40+01:00",
+   "id": "a566"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwWVBwVTl4UkpoR3VLTTVFcDVaSkViMzdlT0VBUGdUY000TEpZeVdkeE55OFhwNVB1bGtOOFp4cjB5c0tod1huNFoxMzUtenZoRFJkYl93VUxCMGNrRDBPbXZEV2NEZzdCVWtxLXVmZU5VNmg5b2ExdNIBfkFVX3lxTE92RXR0SFlBR19rZmVCenV5U2cyaUZZblU0UkxEQXpsTUZhYzhMZW1qd0FXYi1WTE5aN2tSUXR6aUdIT1cwNmI5Ynk1TjFsdUdxLU5LeGROdlIyd2t3cThxbDBOLUNfUGJvNnB2WVlkNjZNWF9wcERDeVVDbG9Odw?oc=5",
+   "publie": "2026-12-01T09:27+01:00",
+   "id": "a567"
+  },
+  {
+   "journal": "monde",
+   "titre": "Emmanuel Macron choisit le député Eric Bothorel pour prendre la présidence de l’Arcep, le régulateur des télécoms",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/emmanuel-macron-choisit-le-depute-eric-bothorel-pour-prendre-la-presidence-de-l-arcep-le-regulateur-des-telecoms_6817160_3234.html",
+   "publie": "2026-12-01T09:26+01:00",
+   "id": "a568"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Devisen: Eurokurs verharrt nahe dem Tiefstand seit anderthalb Jahren",
+   "lien": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/devisen-eurokurs-verharrt-nahe-dem-tiefstand-seit-anderthalb-jahren/100273999.html",
+   "publie": "2026-12-01T09:24+01:00",
+   "id": "a569"
+  },
+  {
+   "journal": "expansion",
+   "titre": "CaixaBank reorganiza su negocio de tarjetas",
+   "lien": "https://www.expansion.com/empresas/banca/2026/12/01/caixabank-reorganiza-negocio-tarjetas.html",
+   "publie": "2026-12-01T09:24+01:00",
+   "id": "a570"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Oil markets face a ‘dangerous gray zone’: Kpler",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORGwyWUp2aFpZdGhzMzRXUWJuWFB5LVFFdHRDdnByZHIwRDRCY2JzTXhkZm5XT1laTFYwQURCUU5vaE1DTXhrRzVrR2RJU1gtV3JPT3owc0lNZU5aUmxWaHBjVTlDbGc3anRaRFppUVpuNmZFOUtrbkRIZlIxWGYxSVUtb1RydVV6WTZBZHZsRmM?oc=5",
+   "publie": "2026-12-01T09:16+01:00",
+   "id": "a571"
+  },
+  {
+   "journal": "ft",
+   "titre": "Struggling housebuilder Crest Nicholson secures extension to debt deadline",
+   "lien": "https://www.ft.com/content/43e7ed1e-3d3b-4370-a773-ab90142488a1?syn-25a6b1a6=1",
+   "publie": "2026-12-01T09:16+01:00",
+   "id": "a572"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Geldanlage: „Rotation hat sich umgekehrt“: Auf diese Aktien abseits von KI setzen Profi-Investoren jetzt",
+   "lien": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-auf-diese-aktien-abseits-von-ki-setzen-profi-investoren-jetzt/100271999.html",
+   "publie": "2026-12-01T09:15+01:00",
+   "id": "a573"
+  },
+  {
+   "journal": "lecho",
+   "titre": "Donald Trump démissionne, Lamine Yamal entre en bourse ou la Chine gagne la course à la Lune... Voici les \"prévisions chocs\" de Saxo pour 2027",
+   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPLVgzQzl5MTg5bDM4VDdqSGcyYnY1Z1BtVmNMTklGaEVOckF0bUpleXZZdkp1aGhfUVUzdm5TSDluLUxIUmJyR1dRcjBrQmZHLW11cnlxZjdGZHRVY0VlOUVzY3dncGdzMGx1QTVHUC1CODNOZkQ4NWNEcUxOVlR3Qm50ZlpmNC03Z2xrTDl0T0Zodm1xVER3VzlYZkhEbjZsNUZRRWpQRlZmc2hpcnIxR244dVc0NWhvQk4yNy1kZTFWRjV4ZXZCSjhzNlVINzNfUkdkWE9nY3lKdEFBNzFLZGxNMDF0SUZ3clh2SFNkN0Q3UHhHcVB0N2hjWlJFV3JnbnlMTWJMcWREaGJidnEtMWhLaDBoMVVTYlFF?oc=5",
+   "publie": "2026-12-01T09:05+01:00",
+   "id": "a574"
+  },
+  {
+   "journal": "figaro",
+   "titre": "Comment l'IA peut faire gagner un temps précieux aux agents et usagers des services publics",
+   "lien": "https://www.lefigaro.fr/conjoncture/comment-l-ia-peut-faire-gagner-un-temps-precieux-aux-agents-et-usagers-des-services-publics-20261201",
+   "publie": "2026-12-01T09:00+01:00",
+   "id": "a575"
+  },
+  {
+   "journal": "lessentiel",
+   "titre": "Mode: Le marché du luxe ralentit, changement à la tête de Louis Vuitton",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZlQtLXVqbUl3d3lucE5PWVNIbHVkQ1R6MDRUTjFEdFJMdXp3MWJXOXZmYWNxUUJUZXJ3S0EzNV8xM2xId3daUzBjR1NBU3Nod2NYLS1tZUs1ZExRR3ViYWFiUlkwd0JabTZlbmVJalNJb3F0TnJKZVd4MERpRmRpZ1pZUFJ2XzBuOUlwYzFzOWt0aEEweVRVOVI2Q0pRUkZIY2dRcXAwdWNMaldiOUM3ajdkVXY?oc=5",
+   "publie": "2026-12-01T08:57+01:00",
+   "id": "a576"
+  },
+  {
+   "journal": "ft",
+   "titre": "Thames Water creditors offer government ‘golden share’ in rescue plan",
+   "lien": "https://www.ft.com/content/a42ed141-9fc3-44f7-872e-3c4b523540f5?syn-25a6b1a6=1",
+   "publie": "2026-12-01T08:55+01:00",
+   "id": "a577"
+  },
+  {
+   "journal": "ft",
+   "titre": "UK house prices fall for third consecutive month, Nationwide says",
+   "lien": "https://www.ft.com/content/1b412371-02e1-4f68-a216-9b327cb11b06?syn-25a6b1a6=1",
+   "publie": "2026-12-01T08:54+01:00",
+   "id": "a578"
+  },
+  {
+   "journal": "expansion",
+   "titre": "JPMorgan elige a IAG como su favorito del sector para 2027",
+   "lien": "https://www.expansion.com/mercados/2026/12/01/jpmorgan-elige-iag-favorito-sector-2027.html",
+   "publie": "2026-12-01T08:51+01:00",
+   "id": "a579"
+  },
+  {
+   "journal": "handelsblatt",
+   "titre": "Geldanlage: Aktien, Anleihen, ETFs, Optionen: So klappt es mit dem Nebenverdienst ohne Arbeit",
+   "lien": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-wie-sie-schritt-fuer-schritt-ihr-passives-einkommen-aufbauen-koennen/100188789.html",
+   "publie": "2026-12-01T08:48+01:00",
+   "id": "a580"
+  },
+  {
+   "journal": "lecho",
+   "titre": "En Belgique, seul un des Big Four parvient à relancer le moteur de sa croissance",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUnVlaFI5VkRjSzFiSG5qS3lvRktyMEFOeEt6S05XLTByaEtaOG5sUlVJYzBrLUhrZFR5UnNvVG5VMTJkN0RLbkJLc240WEFmQmpVSjhJWDU0SnVBZHU5TjE0OXZ1MzJtOWdTVXFYMEY5VHlzZlcyZHFEeEZtQkxpMGJxRTRTNDNGU2pLT2I0YUE2NVZBc0JxckxDNUpGNl96TFJZZmV2ZUtZeVdVWWlfZnd0X0FxOTdCTmpjZXdGZjZXYnZyV2loX1NhZDM2ZHNo?oc=5",
+   "publie": "2026-12-01T08:45+01:00",
+   "id": "a581"
+  },
+  {
+   "journal": "expansion",
+   "titre": "MG, primera marca que sube el precio de sus coches por el cupo de la UE a los híbridos chinos",
+   "lien": "https://www.expansion.com/empresas/motor/2026/12/01/mg-primera-marca-sube-precio-coches-cupo-ue-hibridos-chinos.html",
+   "publie": "2026-12-01T08:42+01:00",
+   "id": "a582"
+  },
+  {
+   "journal": "fd",
+   "titre": "Saxo ‘voorspelt’: Amerikaanse tech tot 70% lager, maar bullmarkt voor bulkaandelen",
+   "lien": "https://fd.nl/financiele-markten/1620981/saxo-voorspelt-amerikaanse-tech-tot-70-lager-maar-bullmarkt-voor-bulkaandelen",
+   "publie": "2026-12-01T08:30+01:00",
+   "id": "a583"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Thames Water Creditors Sweeten Rescue Bid to Avoid State Control",
+   "lien": "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown",
+   "publie": "2026-12-01T08:25+01:00",
+   "id": "a584"
+  },
+  {
+   "journal": "reuters",
+   "titre": "Israeli settlers attack Catholic churches, Orthodox monastery in West Bank",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1E0d0dJNW56aVhfWFRKRkpLU0RmUTA2dFR4cm41TnRZZVJkcnk3TkF5cmNXcVlaNlRBRHVVUVY3c2dEWU9jNVJpNzM1RGgzel9hci1pUEZRMnBVbWVndHFzWEpaby1hRVY0ZklsRklGbGtWaENfS1J1dHY5eXY0X1hlWjgtbzhsei1iaTdDZE5qSEN5dC1xY2FMak0xNEphN3BzUmZTalAyakpYVGg0ZlhRVGxQVFE?oc=5",
+   "publie": "2026-12-01T08:02+01:00",
+   "id": "a585"
+  },
+  {
+   "journal": "sole",
+   "titre": "Borse, sale Nvidia nel giorno di Huang al congresso. Milano verso i 50mila punti",
+   "lien": "https://www.ilsole24ore.com/art/borse-asia-contrastata-i-guadagni-titoli-tech-wall-street-il-petrolio-AJ5TS3XC",
+   "publie": "2026-12-01T07:31+01:00",
+   "id": "a586"
+  },
+  {
+   "journal": "ft",
+   "titre": "FTAV’s further reading",
+   "lien": "https://www.ft.com/content/15168183-adbc-4a6f-b661-c6ac4ff90e76",
+   "publie": "2026-12-01T07:30+01:00",
+   "id": "a587"
+  },
+  {
+   "journal": "lecho",
+   "titre": "Les bourses en direct | Vers une ouverture en hausse avant l'inflation en zone euro, Avh et Elia à suivre, Jensen Huang auditionné",
+   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNb3I0T2RVY3dDbmJUeUJKdnR3Z2Q0ejRkTDQ5enVsenZqbFlSZ1dRdWJsZUREdTZxNkM4VHZFUjE4V0lYNzhGY3lhaDJZSGh4cTdjTXJoNlBVaGFleG90aHF6WWtGQzdGUUF2Z0dueUlxdXdyQkJoUDhvS2NxcGFmcmVMRm5DeGlVRHJmNzBhNnRRa0RXSlRHbEN4QnFJYkViMUdpRUY4Mk9vVm5XNjZHWS10SmhlSWJIakFoQXRXRmQyT240VF9BZXJnc0h0cThEdGlPcVYxSVZ2SllZVEp3SWxHZnhGWmlISm1MMjFua05uRHVsakRwTWFlNDIwcGtDM2swZExvNVhhU0tBTGljSmRlVUV2YzBrZU1pb1FuMA?oc=5",
+   "publie": "2026-12-01T07:21+01:00",
+   "id": "a588"
+  },
+  {
+   "journal": "paperjam",
+   "titre": "CGI publie ses résultats pour T4 et exercice 2026",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcXhwODRScElySV9TLThTUVJwWWpKdnZxWlJ6YnAtQ3J0Y3dFOWF3akJBMHVWdm5hMU5Kczl1ZHhxWkdBYW0wcFZLQWRhR285OU12NklNemZCNFhDNEpvTTA3TGdDVzE5a0NBUDd4N1VyQmZtMzlkTEFlVUp4VGNxbW9xVQ?oc=5",
+   "publie": "2026-12-01T06:35+01:00",
+   "id": "a589"
+  },
+  {
+   "journal": "reuters",
+   "titre": "Nigeria's Dangote refinery shares jump 30% in record Africa IPO debut",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUkFBS3pJNkpjY3ZvNnR1eE4wbncyOFp0cV85bnVhdWdaNlJkclMtUzJMSkstdjZkOXM3cFcwQURsMjFLUUhzdDVoWUpOVEZzR3FIVUx2U1NNTVl0WG9VVV9VQnRMVGZuMkl6Z1h6cVdLWFJ5bjUyUFd5NURSWkRnRElOWE1qOUpQVkRQdm9PcFJjeW4xWjc3NE1qSnYwV2VlQ2ZZRlNQRE9iWk5HaUJVR3JTV29XQzN0QXg2WUJjVWVqZw?oc=5",
+   "publie": "2026-12-01T06:05+01:00",
+   "id": "a590"
+  },
+  {
+   "journal": "reuters",
+   "titre": "Indian rupee slips after RBI asks oil firms to partly tap market for dollars",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeThOb3Zsdm5OWXVsdVhNVXBnUVlFSGQ5MHVOdzN5ck0tY3NtSG9rQTNQTlVsN1pLSWJaUEpWTXR4Z0d0NVJRSWxreE5qRVJPRGlwTU0tUW9renZrNVB1THA3akx4OFdJVWdJVUZfczBlUWZBb3B6a3NQTzFkS3gxdzJtRnEtQ3hzb0RHcWtrUlVRaFVZLW1PVElzRnc2WDRZSmRpY1VQSDdsdkxNa3VyOXRXWE14Q0k?oc=5",
+   "publie": "2026-12-01T04:35+01:00",
+   "id": "a591"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Success of the Anthropic deal changes the AI thesis for the better, says Jim Cramer",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTVpdzFMbDF0bVg4UGIxSXFkem1GMU9pY2JNV1J4TXZRQTJwTUY0Ynp1bkdHMURZM3ZMbVpMREpXSW04MWVIRUFlUm5NUzVZeUNZNmtzODVhUUV1TnNpRExwY3VvcksyNWExZEc0RUJranBxbmpKd2kzSkpCeVhOckVQVlVQTkxJMlNUTHd1R1lfWl9VbWJMbU1EUFlFczJLZzZrYWotam9NRjdlTFE?oc=5",
+   "publie": "2026-12-01T01:54+01:00",
+   "id": "a592"
+  },
+  {
+   "journal": "paperjam",
+   "titre": "Beelex Avocats (Entreprise Individuelle)",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WNkd3NnZCMkZSV0xZckNsQWRicWp3NnpaMUhHZ3BlQUFWNEp4YlEzUndSVjl0T2FRM0ZhV2kyTkdzbTkySWc4cGRMNTlJVEtsZDI1YWJBS09hQzJwcTZmQV9XNWh1QmkwblVMd0JtODBQX2NtMm9v?oc=5",
+   "publie": "2026-12-01T01:22+01:00",
+   "id": "a593"
+  },
+  {
+   "journal": "bloomberg",
+   "titre": "Latest Oil Market News and Analysis for Dec. 1",
+   "lien": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
+   "publie": "2026-12-01T00:01+01:00",
+   "id": "a594"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "CNBC Markets Now: November 30, 2026",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX243ZzExVVdIMXNCSTN1UXNwUEpuRVhfeGdLQUpGcURCUlpTUGpXS2FHNXJGZW04aXZwWndWNnpLUVFjM1l5VTV6WEZudEpWbHdmd2ZHS1dJNW1DaXBpOElWcUJ1X2h4Mjlnc1pQTUFvczRmWWdtc3l3UHdrdDBzY3JB?oc=5",
+   "publie": "2026-11-30T23:26+01:00",
+   "id": "a595"
+  },
+  {
+   "journal": "fd",
+   "titre": "Anthropic kraakt beveiliging tegen kwantumcomputers",
+   "lien": "https://fd.nl/bedrijfsleven/1621087/grote-nervositeit-cyberexperts-over-q-day",
+   "publie": "2026-11-30T21:21+01:00",
+   "id": "a596"
+  },
+  {
+   "journal": "lessentiel",
+   "titre": "Une personne perdant son emploi peut se retrouver sans indemnités",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWFYbktLTXplN2lING8wdzk3UkdRTmhRZWQ2ZUtpc2ViMG9BVFRURDdHeWl2bEdDQm8zV1JRalhkeG5oWkRtc1A2WXUzQ0ZIOHZkalk5RU5aaENBZjU1UzYxS3REbzctWF91YzBScFd5Q0FMVzR5cFhSU1ZRUElNMjBIWW0yUFRRc3dKSndhVFY3aHFqN080WVY3UnpUUkZxejQyOHJ3WmJFalpoVjVkZEYyZnREN1RGeWE1WnQ5VHlwajJnRHM3eHZ0YzQ?oc=5",
+   "publie": "2026-11-30T21:04+01:00",
+   "id": "a597"
+  },
+  {
+   "journal": "cnbc",
+   "titre": "Check out Ubtech Robotics Corp Ltd's stock price (9880-HK) in real time",
+   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uU1FjcTVhWWJJa0tYU0xVVnA3bFJxbEJHem5WY3QyNFBQZmhfZEpNSGEycFY2YXBmSk4yVDJmdkl4QXRRSDhNNFYzOA?oc=5",
+   "publie": "2026-11-30T18:28+01:00",
+   "id": "a598"
   }
  ],
  "infos": [
@@ -3164,9 +4844,2206 @@
    "statut": "non_confirmee",
    "nb_journaux": 1,
    "verifie": true
+  },
+  {
+   "id": "i313",
+   "articles": [
+    "a588",
+    "a540",
+    "a419",
+    "a412",
+    "a382",
+    "a380",
+    "a377",
+    "a371",
+    "a364"
+   ],
+   "titre": "",
+   "titre_origine": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+   "statut": "confirmee",
+   "nb_journaux": 9
+  },
+  {
+   "id": "i314",
+   "articles": [
+    "a586",
+    "a442",
+    "a389",
+    "a387"
+   ],
+   "titre": "",
+   "titre_origine": "Nvidia CEO Jensen Huang: I believe Nvidia has complied with all national security laws",
+   "statut": "confirmee",
+   "nb_journaux": 4
+  },
+  {
+   "id": "i315",
+   "articles": [
+    "a467",
+    "a447",
+    "a405"
+   ],
+   "titre": "",
+   "titre_origine": "Ford to end car production in Germany after more than 100 years",
+   "statut": "confirmee",
+   "nb_journaux": 3
+  },
+  {
+   "id": "i316",
+   "articles": [
+    "a518",
+    "a443",
+    "a417"
+   ],
+   "titre": "",
+   "titre_origine": "Le géant automobile américain Ford arrêtera la production de voitures en Allemagne en 2028",
+   "statut": "confirmee",
+   "nb_journaux": 3
+  },
+  {
+   "id": "i317",
+   "articles": [
+    "a590",
+    "a471",
+    "a432"
+   ],
+   "titre": "",
+   "titre_origine": "Dangote’s Fortune Soars to $68.3 Billion on Giant Refinery IPO",
+   "statut": "confirmee",
+   "nb_journaux": 3
+  },
+  {
+   "id": "i318",
+   "articles": [
+    "a489",
+    "a460",
+    "a437"
+   ],
+   "titre": "",
+   "titre_origine": "Prada rebrands as 1913 Group after Versace acquisition",
+   "statut": "confirmee",
+   "nb_journaux": 3
+  },
+  {
+   "id": "i319",
+   "articles": [
+    "a584",
+    "a577",
+    "a503"
+   ],
+   "titre": "",
+   "titre_origine": "Thames Water's lenders submit last ditch rescue plan",
+   "statut": "confirmee",
+   "nb_journaux": 3
+  },
+  {
+   "id": "i320",
+   "articles": [
+    "a525",
+    "a483"
+   ],
+   "titre": "",
+   "titre_origine": "Il refuse de servir de l’eau gratuitement à ses clients : le restaurant d’altitude La Folie Douce sanctionné de 10.000 euros d’amende",
+   "statut": "confirmee",
+   "nb_journaux": 2
+  },
+  {
+   "id": "i321",
+   "articles": [
+    "a529",
+    "a493"
+   ],
+   "titre": "",
+   "titre_origine": "Christine Lagarde set to be named as chair of Davos organiser WEF",
+   "statut": "confirmee",
+   "nb_journaux": 2
+  },
+  {
+   "id": "i322",
+   "articles": [
+    "a359"
+   ],
+   "titre": "",
+   "titre_origine": "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i323",
+   "articles": [
+    "a360"
+   ],
+   "titre": "",
+   "titre_origine": "EN DIRECT - Grève du 1er décembre : le cortège s’est élancé à Paris, Sophie Binet appelle les parlementaires à «corriger la copie» budgétaire",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i324",
+   "articles": [
+    "a361"
+   ],
+   "titre": "",
+   "titre_origine": "Trump reportedly wants a U.S. stake in Nvidia. Here’s how past bets have paid off.",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i325",
+   "articles": [
+    "a362"
+   ],
+   "titre": "",
+   "titre_origine": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i326",
+   "articles": [
+    "a363"
+   ],
+   "titre": "",
+   "titre_origine": "L'intégrale d'USA Today du mardi 1er décembre",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i327",
+   "articles": [
+    "a365"
+   ],
+   "titre": "",
+   "titre_origine": "JPM’s Michele Sees Bond Market ‘As Good As It Gets’",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i328",
+   "articles": [
+    "a366"
+   ],
+   "titre": "",
+   "titre_origine": "Voiture électrique : derrière les promesses des constructeurs, des dépenses quotidiennes pas si avantageuses",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i329",
+   "articles": [
+    "a367"
+   ],
+   "titre": "",
+   "titre_origine": "US Factory Activity Holds Strong on Pickup in New Orders, Hiring",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i330",
+   "articles": [
+    "a368"
+   ],
+   "titre": "",
+   "titre_origine": "Zukunftsgestalter: Trumpf auf dem Weg zum Maschinen-Menschen",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i331",
+   "articles": [
+    "a369"
+   ],
+   "titre": "",
+   "titre_origine": "ASN Bank laat ons rekenen",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i332",
+   "articles": [
+    "a370"
+   ],
+   "titre": "",
+   "titre_origine": "LA Storm Packing a Month’s Worth of Rain Threatens Deadly Floods",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i333",
+   "articles": [
+    "a372"
+   ],
+   "titre": "",
+   "titre_origine": "US 10-Year Yield Rises Past 5% as Risk Assets Recover, Oil Gains",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i334",
+   "articles": [
+    "a373"
+   ],
+   "titre": "",
+   "titre_origine": "Huang says he did not give sensitive information to suspected Chinese spy",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i335",
+   "articles": [
+    "a374"
+   ],
+   "titre": "",
+   "titre_origine": "How I’m saving $1,300 on my health insurance next year",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i336",
+   "articles": [
+    "a375"
+   ],
+   "titre": "",
+   "titre_origine": "Bob Michele Sees ‘Good-as-It-Gets’ Bond Market Before Fed Hike",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i337",
+   "articles": [
+    "a376"
+   ],
+   "titre": "",
+   "titre_origine": "Alternative Kapitalanlagen: Bafin sieht Warnsignale bei Private-Credit-Investments von Versicherern",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i338",
+   "articles": [
+    "a378"
+   ],
+   "titre": "",
+   "titre_origine": "S&P 500, Nasdaq open higher as AI stocks continue to recover",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i339",
+   "articles": [
+    "a379"
+   ],
+   "titre": "",
+   "titre_origine": "Batteriehersteller: Käufer für Teil von Varta-Tochter gefunden",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i340",
+   "articles": [
+    "a381"
+   ],
+   "titre": "",
+   "titre_origine": "USA: Milliardenverluste nach Absturz von Trumps Kryptowährung",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i341",
+   "articles": [
+    "a383"
+   ],
+   "titre": "",
+   "titre_origine": "Automobile : en novembre, l’électrique a dominé les ventes de voitures neuves pour la première fois en France",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i342",
+   "articles": [
+    "a384"
+   ],
+   "titre": "",
+   "titre_origine": "What in the World",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i343",
+   "articles": [
+    "a385"
+   ],
+   "titre": "",
+   "titre_origine": "Ibercaja Gestión identifica sus apuestas en Bolsa para 2027: tecnología, industria y banca europea",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i344",
+   "articles": [
+    "a386"
+   ],
+   "titre": "",
+   "titre_origine": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i345",
+   "articles": [
+    "a388"
+   ],
+   "titre": "",
+   "titre_origine": "Le succès inattendu de plusieurs films en salle offre un ballon d’oxygène bienvenu à leurs distributeurs",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i346",
+   "articles": [
+    "a390"
+   ],
+   "titre": "",
+   "titre_origine": "Prima, la pépite technologique italienne qui inspire AXA",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i347",
+   "articles": [
+    "a391"
+   ],
+   "titre": "",
+   "titre_origine": "Ford dejará de producir coches en Alemania después de 100 años",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i348",
+   "articles": [
+    "a392"
+   ],
+   "titre": "",
+   "titre_origine": "Dax aktuell: Dax eröffnet den Dezember im Plus – Windkraft-Aktien gefragt",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i349",
+   "articles": [
+    "a393"
+   ],
+   "titre": "",
+   "titre_origine": "Robotik: Diese Firma will die Automatisierung des deutschen Mittelstands vorantreiben",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i350",
+   "articles": [
+    "a394"
+   ],
+   "titre": "",
+   "titre_origine": "Dangote: Power Shortages Holding Back African Mining",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i351",
+   "articles": [
+    "a395"
+   ],
+   "titre": "",
+   "titre_origine": "‘Leer ermee leven’, is het advies bij tinnitus. Een app moet daarbij helpen",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i352",
+   "articles": [
+    "a396"
+   ],
+   "titre": "",
+   "titre_origine": "Ford: Taunus, Fiesta und wilder Streik – Bilder aus fast 100 Jahren Ford-Produktion in Köln",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i353",
+   "articles": [
+    "a397"
+   ],
+   "titre": "",
+   "titre_origine": "Alstom se réorganise avec pour objectif de \"tenir les plannings de livraison\", ce qui lui arrive rarement",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i354",
+   "articles": [
+    "a398"
+   ],
+   "titre": "",
+   "titre_origine": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i355",
+   "articles": [
+    "a399"
+   ],
+   "titre": "",
+   "titre_origine": "Autobauer: Ford beendet Fahrzeugbau in Köln: 2300 Jobs fallen weg",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i356",
+   "articles": [
+    "a400"
+   ],
+   "titre": "",
+   "titre_origine": "Au Bangladesh, un fragile accord entre syndicats et patrons du textile sur l’augmentation du salaire minimum après des semaines de contestation",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i357",
+   "articles": [
+    "a401"
+   ],
+   "titre": "",
+   "titre_origine": "Huang to be grilled by Congress over affair with suspected spy",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i358",
+   "articles": [
+    "a402"
+   ],
+   "titre": "",
+   "titre_origine": "I’ve been married for 58 years and we’ve shared every penny. Why do so many couples keep their finances separate?",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i359",
+   "articles": [
+    "a403"
+   ],
+   "titre": "",
+   "titre_origine": "EN DIRECT, mobilisation du 1ᵉʳ décembre | « Les raisons de la colère restent intactes », assurent les syndicats de la fonction publique : suivez les manifestations avec nos envoyés spéciaux",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i360",
+   "articles": [
+    "a404"
+   ],
+   "titre": "",
+   "titre_origine": "Un vote prévu ce mardi en Californie pour débaptiser l'aéroport John Wayne, accusé d’avoir tenu des propos racistes",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i361",
+   "articles": [
+    "a406"
+   ],
+   "titre": "",
+   "titre_origine": "Expensive artificial-intelligence stocks alone won’t pop this market bubble — history shows what actually triggers a bust",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i362",
+   "articles": [
+    "a407"
+   ],
+   "titre": "",
+   "titre_origine": "Indexa Capital recibe luz verde para cotizar mañana en el Mercado Continuo",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i363",
+   "articles": [
+    "a408"
+   ],
+   "titre": "",
+   "titre_origine": "Köln-Aus: „Es rächt sich jetzt“ – SPD und Grüne kritisieren die Ford-Spitze",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i364",
+   "articles": [
+    "a409"
+   ],
+   "titre": "",
+   "titre_origine": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i365",
+   "articles": [
+    "a410"
+   ],
+   "titre": "",
+   "titre_origine": "Tech Chaos Gives Hot Wall Street Options Bet Best Run Since 2022",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i366",
+   "articles": [
+    "a411"
+   ],
+   "titre": "",
+   "titre_origine": "Le PDG de Carrefour s'attend à une augmentation de 3 à 4% des prix dans les supermarchés début 2027",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i367",
+   "articles": [
+    "a413"
+   ],
+   "titre": "",
+   "titre_origine": "El salto de Onitsuka Tiger de las zapatillas a los zapatos con talón descubierto",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i368",
+   "articles": [
+    "a414"
+   ],
+   "titre": "",
+   "titre_origine": "Israel's Eisenkot closer to ousting Netanyahu after clinching key coalition deal",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i369",
+   "articles": [
+    "a415"
+   ],
+   "titre": "",
+   "titre_origine": "Estonia Closes Bridge to Russia as Europe Tightens Border",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i370",
+   "articles": [
+    "a416"
+   ],
+   "titre": "",
+   "titre_origine": "Cerebras shares jump on Nvidia tie-up to speed up AI agents",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i371",
+   "articles": [
+    "a418"
+   ],
+   "titre": "",
+   "titre_origine": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i372",
+   "articles": [
+    "a420"
+   ],
+   "titre": "",
+   "titre_origine": "Avec son patrimoine évalué à plus d'un milliard de dollars, Lionel Messi s'offre un huitième hôtel de luxe",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i373",
+   "articles": [
+    "a421"
+   ],
+   "titre": "",
+   "titre_origine": "Elle veut tellement ses avions américains qu'elle va se débarrasser de ses missiles russes: la Turquie croit en un accord avec Washington cette année pour ses 100 F-35",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i374",
+   "articles": [
+    "a422"
+   ],
+   "titre": "",
+   "titre_origine": "Le français Quandela lève 130 millions d’euros pour s’armer dans la bataille de l’ordinateur quantique",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i375",
+   "articles": [
+    "a423"
+   ],
+   "titre": "",
+   "titre_origine": "Lobbyregister mag geen databank van alle gesprekken zijn",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i376",
+   "articles": [
+    "a424"
+   ],
+   "titre": "",
+   "titre_origine": "Verschil in premies zorgverzekering naar recordhoogte",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i377",
+   "articles": [
+    "a425"
+   ],
+   "titre": "",
+   "titre_origine": "« L’IA est en train de changer l’économie de cette industrie » : la désinformation a coûté 688 milliards de dollars au monde en 2025",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i378",
+   "articles": [
+    "a426"
+   ],
+   "titre": "",
+   "titre_origine": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i379",
+   "articles": [
+    "a427"
+   ],
+   "titre": "",
+   "titre_origine": "Luftfahrt: Lufthansa-Kernmarke laut Airline-Chef „nicht wettbewerbsfähig“",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i380",
+   "articles": [
+    "a428"
+   ],
+   "titre": "",
+   "titre_origine": "Raphaël Languillon, géographe : « Dans la mise en place du zéro artificialisation nette, l’Etat a un rôle à jouer en termes d’aides et de fiscalité »",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i381",
+   "articles": [
+    "a429"
+   ],
+   "titre": "",
+   "titre_origine": "Why the housing slump hasn’t broken the U.S. economy: the stock market has replaced the American dream",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i382",
+   "articles": [
+    "a430"
+   ],
+   "titre": "",
+   "titre_origine": "Bruna-moeder Audax steeds verder richting afgrond door slangenkuil aan de top",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i383",
+   "articles": [
+    "a431"
+   ],
+   "titre": "",
+   "titre_origine": "Volkswagen: Betriebsratschefin droht bei VW mit hartem Arbeitskampf",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i384",
+   "articles": [
+    "a433"
+   ],
+   "titre": "",
+   "titre_origine": "L'inflation en zone euro a ralenti plus que prévu en novembre",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i385",
+   "articles": [
+    "a434"
+   ],
+   "titre": "",
+   "titre_origine": "The World’s Top Oil Route Became A War Zone. Here’s The Way Around",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i386",
+   "articles": [
+    "a435"
+   ],
+   "titre": "",
+   "titre_origine": "Geldanlage: Auf welche Strategie setzt Blackrock 2027, Frau Petersen?",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i387",
+   "articles": [
+    "a436"
+   ],
+   "titre": "",
+   "titre_origine": "Wechselkurs: Analysten rechnen mit ausgedehnter Schwächephase für den Euro",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i388",
+   "articles": [
+    "a438"
+   ],
+   "titre": "",
+   "titre_origine": "Israel's Gadi Eisenkot's First Phone Call With President Trump",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i389",
+   "articles": [
+    "a439"
+   ],
+   "titre": "",
+   "titre_origine": "Aéroports de Roissy et d’Orly : les opposants à l’extension espèrent bloquer le projet, malgré le feu vert du régulateur",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i390",
+   "articles": [
+    "a440"
+   ],
+   "titre": "",
+   "titre_origine": "Colorado Starts an Effort to Provide Health Care Cost Transparency",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i391",
+   "articles": [
+    "a441"
+   ],
+   "titre": "",
+   "titre_origine": "Géopolitique des data centers : « Les pays nordiques pourraient constituer une sorte d’“OPEP de la puissance de calcul” »",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i392",
+   "articles": [
+    "a444"
+   ],
+   "titre": "",
+   "titre_origine": "Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i393",
+   "articles": [
+    "a445"
+   ],
+   "titre": "",
+   "titre_origine": "Sparcheck: Trade Republic bietet fünf Prozent Zinsen auf Tagesgeld – doch wie gut ist das Angebot?",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i394",
+   "articles": [
+    "a446"
+   ],
+   "titre": "",
+   "titre_origine": "Euríbor hoy, 1 de diciembre: el mes que decide tu cuota de enero empieza en el 3,324%",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i395",
+   "articles": [
+    "a448"
+   ],
+   "titre": "",
+   "titre_origine": "LNG Growth Quickens as Buyers Look Beyond Middle East",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i396",
+   "articles": [
+    "a449"
+   ],
+   "titre": "",
+   "titre_origine": "Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i397",
+   "articles": [
+    "a450"
+   ],
+   "titre": "",
+   "titre_origine": "Whoop CEO Will Ahmed on Motra acquisition, wearable competition and IPO plans",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i398",
+   "articles": [
+    "a451"
+   ],
+   "titre": "",
+   "titre_origine": "Centros de datos: el daño ya está hecho",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i399",
+   "articles": [
+    "a452"
+   ],
+   "titre": "",
+   "titre_origine": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i400",
+   "articles": [
+    "a453"
+   ],
+   "titre": "",
+   "titre_origine": "Stocks Rally as Nvidia’s Climb Ripples Across the AI Complex",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i401",
+   "articles": [
+    "a454"
+   ],
+   "titre": "",
+   "titre_origine": "ECB warns Giorgia Meloni’s government over bank tax plans",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i402",
+   "articles": [
+    "a455"
+   ],
+   "titre": "",
+   "titre_origine": "\"La collaboration la plus importante entre la Défense et la finance privée depuis la Deuxième guerre mondiale\": le Royaume-Uni veut mobiliser la City pour financer son industrie militaire",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i403",
+   "articles": [
+    "a456"
+   ],
+   "titre": "",
+   "titre_origine": "The real challenge for Hernández de Cos at ECB",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i404",
+   "articles": [
+    "a457"
+   ],
+   "titre": "",
+   "titre_origine": "France : Meta, Telegram et X sommés de bloquer les comptes de médias russes sous sanctions européennes",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i405",
+   "articles": [
+    "a458"
+   ],
+   "titre": "",
+   "titre_origine": "République démocratique du Congo : 15 Français travaillant dans le secteur minier sont détenus depuis trois semaines",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i406",
+   "articles": [
+    "a459"
+   ],
+   "titre": "",
+   "titre_origine": "Investors await Huang's hearing with stock futures cautiously higher",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i407",
+   "articles": [
+    "a461"
+   ],
+   "titre": "",
+   "titre_origine": "Indonesian sovereign wealth fund’s investment boss steps down suddenly",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i408",
+   "articles": [
+    "a462"
+   ],
+   "titre": "",
+   "titre_origine": "Los coches más vendidos en España en noviembre: un chino y un eléctrico en lo más alto del ránking",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i409",
+   "articles": [
+    "a463"
+   ],
+   "titre": "",
+   "titre_origine": "Morning Call Sheet: AI rebound, consumer resilience and Fed rate outlook",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i410",
+   "articles": [
+    "a464"
+   ],
+   "titre": "",
+   "titre_origine": "Norwegen: Norwegische Wettbewerbsbehörde durchsucht Büros der Airlines von SAS und Norwegian Air",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i411",
+   "articles": [
+    "a465"
+   ],
+   "titre": "",
+   "titre_origine": "Le risque politique se fait sentir sur les marchés obligataires européens",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i412",
+   "articles": [
+    "a466"
+   ],
+   "titre": "",
+   "titre_origine": "Colombia’s oil and gas revival faces stiff competition",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i413",
+   "articles": [
+    "a468"
+   ],
+   "titre": "",
+   "titre_origine": "Iata investiga a Willie Walsh, ex-CEO de IAG, por su relación con una empleada",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i414",
+   "articles": [
+    "a469"
+   ],
+   "titre": "",
+   "titre_origine": "Energie: Netzbetreiber vergeben Dutzende neue Stromzugänge – und lösen eine Debatte aus",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i415",
+   "articles": [
+    "a470"
+   ],
+   "titre": "",
+   "titre_origine": "« Dubaï Papers » : le Parquet national financier requiert six ans de prison ferme avec mandat de dépôt différé contre Henri de Croÿ",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i416",
+   "articles": [
+    "a472"
+   ],
+   "titre": "",
+   "titre_origine": "Stock futures rise after S&P 500 posts third straight monthly loss",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i417",
+   "articles": [
+    "a473"
+   ],
+   "titre": "",
+   "titre_origine": "Staatsschulden: Griechenland will 5,1 Milliarden Euro vorzeitig zurückzahlen",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i418",
+   "articles": [
+    "a474"
+   ],
+   "titre": "",
+   "titre_origine": "MIDI ÉCO - La voiture électrique réalise une percée à grande vitesse",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i419",
+   "articles": [
+    "a475"
+   ],
+   "titre": "",
+   "titre_origine": "Chercheur, ingénieur… Quels salaires touchent les professionnels de l’intelligence artificielle en France ?",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i420",
+   "articles": [
+    "a476"
+   ],
+   "titre": "",
+   "titre_origine": "Émission du 1er décembre 2026",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i421",
+   "articles": [
+    "a477"
+   ],
+   "titre": "",
+   "titre_origine": "L'Europe impose des quotas d'importations sur les hybrides",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i422",
+   "articles": [
+    "a478"
+   ],
+   "titre": "",
+   "titre_origine": "Major brokerages see S&P 500 index extending gains in 2027",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i423",
+   "articles": [
+    "a479"
+   ],
+   "titre": "",
+   "titre_origine": "Binance Executive Tied to Drug Traffickers",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i424",
+   "articles": [
+    "a480"
+   ],
+   "titre": "",
+   "titre_origine": "Konzernumbau: Porsche lagert seine Risikokapital-Einheit aus",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i425",
+   "articles": [
+    "a481"
+   ],
+   "titre": "",
+   "titre_origine": "Gashandelaren zetten zich schrap voor de winter",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i426",
+   "articles": [
+    "a482"
+   ],
+   "titre": "",
+   "titre_origine": "How soaring diesel prices have raised costs across the US oil patch",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i427",
+   "articles": [
+    "a484"
+   ],
+   "titre": "",
+   "titre_origine": "Eurozone: Stimmung in der Industrie steigt auf Mehrjahreshoch",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i428",
+   "articles": [
+    "a485"
+   ],
+   "titre": "",
+   "titre_origine": "Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i429",
+   "articles": [
+    "a486"
+   ],
+   "titre": "",
+   "titre_origine": "UniCredit-ceo Orcel wist ‘Coba’ te schaken, velen zijn uiteindelijk blij met de overname",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i430",
+   "articles": [
+    "a487"
+   ],
+   "titre": "",
+   "titre_origine": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i431",
+   "articles": [
+    "a488"
+   ],
+   "titre": "",
+   "titre_origine": "Banks must speed up efforts to protect encryption against quantum threat, says Lloyds boss",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i432",
+   "articles": [
+    "a490"
+   ],
+   "titre": "",
+   "titre_origine": "Ford staakt autoproductie in Keulen, zeker 2300 banen op de tocht",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i433",
+   "articles": [
+    "a491"
+   ],
+   "titre": "",
+   "titre_origine": "Allocations familiales, APL, RSA, AAH… Le calendrier 2027 des versements de la CAF",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i434",
+   "articles": [
+    "a492"
+   ],
+   "titre": "",
+   "titre_origine": "Puig frena el ritmo de compras tras Parfums de Marly e Isidn y mantiene el dividendo",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i435",
+   "articles": [
+    "a494"
+   ],
+   "titre": "",
+   "titre_origine": "S’il fait des économies sur la restauration du personnel, l’employeur ne doit rien au CSE",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i436",
+   "articles": [
+    "a495"
+   ],
+   "titre": "",
+   "titre_origine": "Chips en cola",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i437",
+   "articles": [
+    "a496"
+   ],
+   "titre": "",
+   "titre_origine": "BFM Entreprise - Outils RH - Du public au privé, quelles difficultés ? - Mardi 1er décembre",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i438",
+   "articles": [
+    "a497"
+   ],
+   "titre": "",
+   "titre_origine": "L’action Elia fait des étincelles après une augmentation de capital express",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i439",
+   "articles": [
+    "a498"
+   ],
+   "titre": "",
+   "titre_origine": "Une juge américaine interdit l'IA aux avocats dans son tribunal",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i440",
+   "articles": [
+    "a499"
+   ],
+   "titre": "",
+   "titre_origine": "Santander facilitará la financiación a las empresas de Defensa en Reino Unido",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i441",
+   "articles": [
+    "a500"
+   ],
+   "titre": "",
+   "titre_origine": "US investors seek protection from market falls as tech risks multiply​",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i442",
+   "articles": [
+    "a501"
+   ],
+   "titre": "",
+   "titre_origine": "La France est en récession, l'agence S&P a lancé un avertissement... et pourtant la fièvre retombe un peu pour les taux d'emprunts français qui continuent de baisser",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i443",
+   "articles": [
+    "a502"
+   ],
+   "titre": "",
+   "titre_origine": "Euro zone inflation eases but December rate hike still likely",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i444",
+   "articles": [
+    "a504"
+   ],
+   "titre": "",
+   "titre_origine": "Mercadona confirma de dónde vienen los turrones que vende esta Navidad",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i445",
+   "articles": [
+    "a505"
+   ],
+   "titre": "",
+   "titre_origine": "Künstliche Intelligenz: So verschaffen sich Führungskräfte im mittleren Management einen Wettbewerbsvorteil",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i446",
+   "articles": [
+    "a506"
+   ],
+   "titre": "",
+   "titre_origine": "France threatens to oppose ‘Made in Europe’ deal over inclusion of Japan and South Korea",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i447",
+   "articles": [
+    "a507"
+   ],
+   "titre": "",
+   "titre_origine": "Karriere: „Es ist in Ordnung, kein Karriereziel zu haben“",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i448",
+   "articles": [
+    "a508"
+   ],
+   "titre": "",
+   "titre_origine": "Moins d’avion, moins d’hôtel : les Européens revoient leurs vacances face à la hausse des prix",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i449",
+   "articles": [
+    "a509"
+   ],
+   "titre": "",
+   "titre_origine": "WEF board aims to elect Lagarde chair on Friday, source says",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i450",
+   "articles": [
+    "a510"
+   ],
+   "titre": "",
+   "titre_origine": "Blackline Safety : la sécurité connectée au service de la protection des travailleurs isolés",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i451",
+   "articles": [
+    "a511"
+   ],
+   "titre": "",
+   "titre_origine": "« Sur le médicament, l’Europe risque de se retrouver prise en otage entre les Etats-Unis et la Chine, comme c’est le cas sur les puces électroniques »",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i452",
+   "articles": [
+    "a512"
+   ],
+   "titre": "",
+   "titre_origine": "L'inflation ralentit à 3,7% dans la zone euro: les prix de l'énergie s'adoucissent, avant une hausse attendue de ceux de l'alimentation en 2027",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i453",
+   "articles": [
+    "a513"
+   ],
+   "titre": "",
+   "titre_origine": "Los ETF de bitcoin registran las mayores salidas mensuales de su historia",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i454",
+   "articles": [
+    "a514"
+   ],
+   "titre": "",
+   "titre_origine": "L'intégrale de Tout pour investir du mardi 1er décembre",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i455",
+   "articles": [
+    "a515"
+   ],
+   "titre": "",
+   "titre_origine": "Le coffre-fort : Matéis Mouflet - Point sur l'or, à la croisée des chemins ? - 01/12",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i456",
+   "articles": [
+    "a516"
+   ],
+   "titre": "",
+   "titre_origine": "Veolia se alía con Schneider en servicios para centro de datos",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i457",
+   "articles": [
+    "a517"
+   ],
+   "titre": "",
+   "titre_origine": "Zyon Helmets capta 2,2 millones para llevar al mercado su casco de moto que filtra el aire",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i458",
+   "articles": [
+    "a519"
+   ],
+   "titre": "",
+   "titre_origine": "Luftfahrt: Lufthansa und Flugbegleiter einigen sich im Tarifstreit",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i459",
+   "articles": [
+    "a520"
+   ],
+   "titre": "",
+   "titre_origine": "Le placement à suivre : Julien Nebenzahl - Réagir face à l'anéantissement d'un actif - 01/12",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i460",
+   "articles": [
+    "a521"
+   ],
+   "titre": "",
+   "titre_origine": "Check out Spin Master Corp's stock price (TOY-CA) in real time",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i461",
+   "articles": [
+    "a522"
+   ],
+   "titre": "",
+   "titre_origine": "El precio del Bitcoin hoy, 1 de diciembre: el Bitcoin asciende de los 61.000 dólares",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i462",
+   "articles": [
+    "a523"
+   ],
+   "titre": "",
+   "titre_origine": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i463",
+   "articles": [
+    "a524"
+   ],
+   "titre": "",
+   "titre_origine": "Een rijksmonument met tuin aan een onvermoed rustig pleintje achter het Vondelpark",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i464",
+   "articles": [
+    "a526"
+   ],
+   "titre": "",
+   "titre_origine": "La boîte à outils : Vincent Roger - Private equity, investir dans la nouvelle ère - 01/12",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i465",
+   "articles": [
+    "a527"
+   ],
+   "titre": "",
+   "titre_origine": "Manifestation du 1ᵉʳ décembre à Paris : le parcours du cortège entre place d’Italie et place de la République qui débute à 14 heures",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i466",
+   "articles": [
+    "a528"
+   ],
+   "titre": "",
+   "titre_origine": "+++ Geschäftszahlen +++: Ikea verzeichnet steigenden Umsatz in Deutschland",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i467",
+   "articles": [
+    "a530"
+   ],
+   "titre": "",
+   "titre_origine": "Jean-Pierre Farandou, un ministre du travail qui revendique son rôle de facilitateur au sein d’un gouvernement percuté par les mobilisations sociales",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i468",
+   "articles": [
+    "a531"
+   ],
+   "titre": "",
+   "titre_origine": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i469",
+   "articles": [
+    "a532"
+   ],
+   "titre": "",
+   "titre_origine": "KBC Select Immo - À l'attention des actionnaires",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i470",
+   "articles": [
+    "a533"
+   ],
+   "titre": "",
+   "titre_origine": "Optimum Fund - À l'attention des actionnaires",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i471",
+   "articles": [
+    "a534"
+   ],
+   "titre": "",
+   "titre_origine": "Optimum Fund - Avis aux actionnaires",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i472",
+   "articles": [
+    "a535"
+   ],
+   "titre": "",
+   "titre_origine": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i473",
+   "articles": [
+    "a536"
+   ],
+   "titre": "",
+   "titre_origine": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i474",
+   "articles": [
+    "a537"
+   ],
+   "titre": "",
+   "titre_origine": "Fièvre, maux de tête, courbatures : un fromage Salers vendu dans les supermarchés Carrefour rappelé",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i475",
+   "articles": [
+    "a538"
+   ],
+   "titre": "",
+   "titre_origine": "Elle va être élargie aux radiateurs, aux machines à laver, aux vis ou encore aux boulons: les Vingt-Sept se mettent d'accord pour étendre la taxe carbone aux frontières à 400 produits transformés",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i476",
+   "articles": [
+    "a539"
+   ],
+   "titre": "",
+   "titre_origine": "Les Experts de l'immo : Rénovation, faut-il opter pour les brasseurs d'air ? - 01/12",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i477",
+   "articles": [
+    "a541"
+   ],
+   "titre": "",
+   "titre_origine": "Sybrand Buma moet zorgen dat de partijen in Den Haag hem niet weer nodig hebben",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i478",
+   "articles": [
+    "a542"
+   ],
+   "titre": "",
+   "titre_origine": "Finanzdienstleister: Chef von Finanz Informatik erwartet Neueinstellungen vor möglichem KI-Knick",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i479",
+   "articles": [
+    "a543"
+   ],
+   "titre": "",
+   "titre_origine": "Lutte contre les drones : la France veut protéger ses sites sensibles d’ici à 2030",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i480",
+   "articles": [
+    "a544"
+   ],
+   "titre": "",
+   "titre_origine": "LES ÉCLAIREURS - Marine Le Pen, Jean-Luc Mélenchon, David Lisnard...leurs propositions pour le pouvoir d'achat",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i481",
+   "articles": [
+    "a545"
+   ],
+   "titre": "",
+   "titre_origine": "Tata Steel Overhauls APL Apollo Deal After Investor Backlash",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i482",
+   "articles": [
+    "a546"
+   ],
+   "titre": "",
+   "titre_origine": "\"On est prêt à mettre l'argent\": LFI rencontre ce jeudi la direction d'ArianeGroup, le fabricant des fusées et des missiles de la dissuasion nucléaire que Mélenchon veut nationaliser",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i483",
+   "articles": [
+    "a547"
+   ],
+   "titre": "",
+   "titre_origine": "Pour défendre ses sites ultrasensibles, la France a labellisé une vingtaine de systèmes de lutte antidrones d'entreprises privées",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i484",
+   "articles": [
+    "a548"
+   ],
+   "titre": "",
+   "titre_origine": "Below-inflation public sector pay would be a 'disgrace', union says",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i485",
+   "articles": [
+    "a549"
+   ],
+   "titre": "",
+   "titre_origine": "Geldanlage: Drei Ideen, wie sich jetzt 100.000 Euro anlegen lassen",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i486",
+   "articles": [
+    "a550"
+   ],
+   "titre": "",
+   "titre_origine": "Tres razones por las que Vanguard cree que invertir en ETF es más rentable que elegir acciones",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i487",
+   "articles": [
+    "a551"
+   ],
+   "titre": "",
+   "titre_origine": "Autobauer: Lieferzeit 14 bis 21 Monate: Der E-Auto-Boom überfordert deutsche Hersteller",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i488",
+   "articles": [
+    "a552"
+   ],
+   "titre": "",
+   "titre_origine": "Options Traders Doubt Dollar’s Rally Will Last Much Longer",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i489",
+   "articles": [
+    "a553"
+   ],
+   "titre": "",
+   "titre_origine": "« Personne n’est à l’abri » : les fondateurs de start-up face au spectre du « grand remplacement » par l’IA",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i490",
+   "articles": [
+    "a554"
+   ],
+   "titre": "",
+   "titre_origine": "Familienunternehmen: „Das Internet hat das Feierabendbier verdrängt“",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i491",
+   "articles": [
+    "a555"
+   ],
+   "titre": "",
+   "titre_origine": "Kandidaat uit Emiraten ziet kans op VN-topfunctie stijgen",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i492",
+   "articles": [
+    "a556"
+   ],
+   "titre": "",
+   "titre_origine": "Mijn recht om thuis te werken",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i493",
+   "articles": [
+    "a557"
+   ],
+   "titre": "",
+   "titre_origine": "Möbelhandel: Ikea steigert Umsatz in Deutschland",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i494",
+   "articles": [
+    "a558"
+   ],
+   "titre": "",
+   "titre_origine": "Euro zone manufacturing growth at 4-1/2-year high in November but supply strains push up prices, PMI shows",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i495",
+   "articles": [
+    "a559"
+   ],
+   "titre": "",
+   "titre_origine": "La Cour des comptes s'inquiète d'une «surchauffe» des dépenses de défense dans une note",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i496",
+   "articles": [
+    "a560"
+   ],
+   "titre": "",
+   "titre_origine": "Gestion d'actifs : les frais des fonds toujours sous pression",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i497",
+   "articles": [
+    "a561"
+   ],
+   "titre": "",
+   "titre_origine": "Juventus, azioni in caduta: Champions più lontana e nodo ricapitalizzazioni",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i498",
+   "articles": [
+    "a562"
+   ],
+   "titre": "",
+   "titre_origine": "Treasury yields inch higher as investors await jobs data",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i499",
+   "articles": [
+    "a563"
+   ],
+   "titre": "",
+   "titre_origine": "Geldanlage: Die häufigsten Fehler beim Sparen mit ETFs – und wie Sie sie vermeiden",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i500",
+   "articles": [
+    "a564"
+   ],
+   "titre": "",
+   "titre_origine": "Airtificial sufre su mayor desplome desde la pandemia",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i501",
+   "articles": [
+    "a565"
+   ],
+   "titre": "",
+   "titre_origine": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i502",
+   "articles": [
+    "a566"
+   ],
+   "titre": "",
+   "titre_origine": "Neue Verteidigungsbank: Wichtige Verbündete fehlen bei Zeremonie in Luxemburg",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i503",
+   "articles": [
+    "a567"
+   ],
+   "titre": "",
+   "titre_origine": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i504",
+   "articles": [
+    "a568"
+   ],
+   "titre": "",
+   "titre_origine": "Emmanuel Macron choisit le député Eric Bothorel pour prendre la présidence de l’Arcep, le régulateur des télécoms",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i505",
+   "articles": [
+    "a569"
+   ],
+   "titre": "",
+   "titre_origine": "Devisen: Eurokurs verharrt nahe dem Tiefstand seit anderthalb Jahren",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i506",
+   "articles": [
+    "a570"
+   ],
+   "titre": "",
+   "titre_origine": "CaixaBank reorganiza su negocio de tarjetas",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i507",
+   "articles": [
+    "a571"
+   ],
+   "titre": "",
+   "titre_origine": "Oil markets face a ‘dangerous gray zone’: Kpler",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i508",
+   "articles": [
+    "a572"
+   ],
+   "titre": "",
+   "titre_origine": "Struggling housebuilder Crest Nicholson secures extension to debt deadline",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i509",
+   "articles": [
+    "a573"
+   ],
+   "titre": "",
+   "titre_origine": "Geldanlage: „Rotation hat sich umgekehrt“: Auf diese Aktien abseits von KI setzen Profi-Investoren jetzt",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i510",
+   "articles": [
+    "a574"
+   ],
+   "titre": "",
+   "titre_origine": "Donald Trump démissionne, Lamine Yamal entre en bourse ou la Chine gagne la course à la Lune... Voici les \"prévisions chocs\" de Saxo pour 2027",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i511",
+   "articles": [
+    "a575"
+   ],
+   "titre": "",
+   "titre_origine": "Comment l'IA peut faire gagner un temps précieux aux agents et usagers des services publics",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i512",
+   "articles": [
+    "a576"
+   ],
+   "titre": "",
+   "titre_origine": "Mode: Le marché du luxe ralentit, changement à la tête de Louis Vuitton",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i513",
+   "articles": [
+    "a578"
+   ],
+   "titre": "",
+   "titre_origine": "UK house prices fall for third consecutive month, Nationwide says",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i514",
+   "articles": [
+    "a579"
+   ],
+   "titre": "",
+   "titre_origine": "JPMorgan elige a IAG como su favorito del sector para 2027",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i515",
+   "articles": [
+    "a580"
+   ],
+   "titre": "",
+   "titre_origine": "Geldanlage: Aktien, Anleihen, ETFs, Optionen: So klappt es mit dem Nebenverdienst ohne Arbeit",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i516",
+   "articles": [
+    "a581"
+   ],
+   "titre": "",
+   "titre_origine": "En Belgique, seul un des Big Four parvient à relancer le moteur de sa croissance",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i517",
+   "articles": [
+    "a582"
+   ],
+   "titre": "",
+   "titre_origine": "MG, primera marca que sube el precio de sus coches por el cupo de la UE a los híbridos chinos",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i518",
+   "articles": [
+    "a583"
+   ],
+   "titre": "",
+   "titre_origine": "Saxo ‘voorspelt’: Amerikaanse tech tot 70% lager, maar bullmarkt voor bulkaandelen",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i519",
+   "articles": [
+    "a585"
+   ],
+   "titre": "",
+   "titre_origine": "Israeli settlers attack Catholic churches, Orthodox monastery in West Bank",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i520",
+   "articles": [
+    "a587"
+   ],
+   "titre": "",
+   "titre_origine": "FTAV’s further reading",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i521",
+   "articles": [
+    "a589"
+   ],
+   "titre": "",
+   "titre_origine": "CGI publie ses résultats pour T4 et exercice 2026",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i522",
+   "articles": [
+    "a591"
+   ],
+   "titre": "",
+   "titre_origine": "Indian rupee slips after RBI asks oil firms to partly tap market for dollars",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i523",
+   "articles": [
+    "a592"
+   ],
+   "titre": "",
+   "titre_origine": "Success of the Anthropic deal changes the AI thesis for the better, says Jim Cramer",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i524",
+   "articles": [
+    "a593"
+   ],
+   "titre": "",
+   "titre_origine": "Beelex Avocats (Entreprise Individuelle)",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i525",
+   "articles": [
+    "a594"
+   ],
+   "titre": "",
+   "titre_origine": "Latest Oil Market News and Analysis for Dec. 1",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i526",
+   "articles": [
+    "a595"
+   ],
+   "titre": "",
+   "titre_origine": "CNBC Markets Now: November 30, 2026",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i527",
+   "articles": [
+    "a596"
+   ],
+   "titre": "",
+   "titre_origine": "Anthropic kraakt beveiliging tegen kwantumcomputers",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i528",
+   "articles": [
+    "a597"
+   ],
+   "titre": "",
+   "titre_origine": "Une personne perdant son emploi peut se retrouver sans indemnités",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
+  },
+  {
+   "id": "i529",
+   "articles": [
+    "a598"
+   ],
+   "titre": "",
+   "titre_origine": "Check out Ubtech Robotics Corp Ltd's stock price (9880-HK) in real time",
+   "statut": "non_confirmee",
+   "nb_journaux": 1
   }
  ],
  "chef": {
   "verifie_le": "2026-12-01T08:38+01:00"
- }
+ },
+ "passages": [
+  "2026-12-01T08:12+01:00",
+  "2026-12-01T16:13+01:00"
+ ]
 }
