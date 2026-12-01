@@ -77,7 +77,9 @@
  "SAP.DE": {
   "boursorama": "1zSAP",
   "ft": "SAP:FRA",
-  "echecs": {}
+  "echecs": {
+   "boursorama": 1
+  }
  },
  "SOP.PA": {
   "boursorama": "1rPSOP",
@@ -276,7 +278,9 @@
  "IBE.MC": {
   "boursorama": "FF55-IBE",
   "ft": "IBE:MCE",
-  "echecs": {}
+  "echecs": {
+   "boursorama": 1
+  }
  },
  "ENX.PA": {
   "boursorama": "1rPENX",
@@ -605,7 +609,9 @@
  "ASML.AS": {
   "boursorama": "1rAASML",
   "ft": "ASML:AEX",
-  "echecs": {}
+  "echecs": {
+   "boursorama": 1
+  }
  },
  "SIE.DE": {
   "boursorama": "1zSIE",
@@ -818,12 +824,27 @@
   "boursorama": "1rTGPEA",
   "ft": "GPEA:PAR:EUR",
   "echecs": {
-   "ft": 1
+   "ft": 2
   }
  },
  "ISP.MI": {
   "boursorama": "1gISP",
   "ft": "ISP:MIL",
+  "echecs": {}
+ },
+ "PSP5.PA": {
+  "boursorama": "1rTPSP5",
+  "ft": "PSP5:PAR:EUR",
+  "echecs": {}
+ },
+ "ALNRG.PA": {
+  "boursorama": "1rPALNRG",
+  "ft": "ALNRG:PAR",
+  "echecs": {}
+ },
+ "BB.PA": {
+  "boursorama": "1rPBB",
+  "ft": "BB:PAR",
   "echecs": {}
  }
 }
