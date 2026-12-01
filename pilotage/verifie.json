@@ -220,5 +220,11 @@
   "jour": "d175756",
   "preuve": "git show d175756 -- data/taux_bce.json relu : seule la date « releve » passe de 2026-11-27 à 2026-11-28, écrite par scripts/taux.py au rendu ; le texte ajouté (note fisc-sortie) relu contre le PDF de la FAQ AMF page 2 : rente viagère et titre inéligible conformes.",
   "le": "2026-11-28"
+ },
+ {
+  "alerte": "hors du rôle de l'agent « code »",
+  "jour": "f869c0c",
+  "preuve": "git show f869c0c -- pilotage/rapports/2026-11-30.md relu : une seule ligne change, un prénom remplacé par « le propriétaire » ; correction de confidentialité permise au vérificateur du code (🔴), rien d'autre touché.",
+  "le": "2026-12-01"
  }
 ]

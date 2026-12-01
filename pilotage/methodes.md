@@ -73,3 +73,7 @@ d'orchestre : une règle par ligne, datée, avec l'agent concerné et l'exemple 
 - (29/11, chef) **Avant de donner une idée en priorité, le chef cherche son mot-clé dans `scripts/` et `ARCHITECTURE.md`** : l'idée n° 91 était déjà faite (carte d'inflation, D-20261117-2) et a coûté une nuit de revue. Un chiffre d'un PDF absent du résumé de l'auteur reste ❔ (GT-Score 0,12 / 0,18).
 
 - (30/11, nuit) **L'année se lit dans l'article** : deux articles « de clôture du 30 novembre » étaient de 2025 ; rien ne se reprend sans l'année lue. Exemple : la recherche « clôture du CAC 40 30 novembre » du 30/11.
+
+- (01/12, nuit / presse) **Une liste n'est pas un article, deux nuits de suite** : le devoir presse est 🔁 (seule la liste Boursorama ouverte). Ouvre l'article lui-même ; si c'est bloqué, écris « ❔ » et passe à l'éligibilité.
+- (01/12, nuit) **Teste un nouveau contrôle sur les vraies données avant de le brancher** : la version trop large de `idees_doublons` signalait `innerHTML` ; restreinte aux fonctions. Garde ce réflexe.
+
