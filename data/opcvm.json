@@ -7,46 +7,46 @@
    "source_vl": "Yahoo Finance"
   },
   "FR0007076930": {
-   "prix": 563.26,
-   "date_cours": "2026-11-30",
-   "var_1j": -0.3,
-   "source_vl": "Yahoo Finance"
+   "prix": 567.98,
+   "date_cours": "2026-12-01",
+   "var_1j": 0.84,
+   "source_vl": "Financial Times"
   },
   "FR0011169341": {
-   "prix": 589.4,
-   "date_cours": "2026-11-30",
-   "var_1j": 0.3,
-   "source_vl": "Yahoo Finance"
+   "prix": 594.01,
+   "date_cours": "2026-12-01",
+   "var_1j": 0.78,
+   "source_vl": "Financial Times"
   },
   "FR0010546929": {
-   "prix": 40.66,
-   "date_cours": "2026-11-30",
-   "var_1j": -0.07,
-   "source_vl": "Yahoo Finance"
+   "prix": 41.1,
+   "date_cours": "2026-12-01",
+   "var_1j": 1.08,
+   "source_vl": "Financial Times"
   },
   "FR0010321810": {
-   "prix": 462.28,
-   "date_cours": "2026-11-30",
-   "var_1j": 0.0,
+   "prix": 468.1,
+   "date_cours": "2026-12-01",
+   "var_1j": 1.26,
    "source_vl": "Financial Times"
   },
   "FR0013532710": {
-   "prix": 169.59,
-   "date_cours": "2026-11-30",
-   "var_1j": 0.33,
-   "source_vl": "Yahoo Finance"
+   "prix": 170.88,
+   "date_cours": "2026-12-01",
+   "var_1j": 0.76,
+   "source_vl": "Financial Times"
   },
   "FR0010601971": {
-   "prix": 340.45,
-   "date_cours": "2026-11-30",
-   "var_1j": 0.6,
-   "source_vl": "Yahoo Finance"
+   "prix": 341.56,
+   "date_cours": "2026-12-01",
+   "var_1j": 0.33,
+   "source_vl": "Financial Times"
   },
   "FR0010286005": {
-   "prix": 1175.53,
-   "date_cours": "2026-11-30",
-   "var_1j": 0.59,
-   "source_vl": "Yahoo Finance"
+   "prix": 1190.09,
+   "date_cours": "2026-12-01",
+   "var_1j": 1.24,
+   "source_vl": "Financial Times"
   },
   "LU1832174962": {
    "prix": 241.44,
@@ -61,10 +61,10 @@
    "source_vl": "Yahoo Finance"
   },
   "FR0010354837": {
-   "prix": 206.12,
-   "date_cours": "2026-11-30",
-   "var_1j": 0.17,
-   "source_vl": "Yahoo Finance"
+   "prix": 207.83,
+   "date_cours": "2026-12-01",
+   "var_1j": 0.83,
+   "source_vl": "Financial Times"
   }
  },
  "maj": "2026-12-02"

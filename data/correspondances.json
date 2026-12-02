@@ -177,9 +177,7 @@
  "PCEU.PA": {
   "boursorama": "1rTPCEU",
   "ft": "PCEU:PAR:EUR",
-  "echecs": {
-   "boursorama": 1
-  }
+  "echecs": {}
  },
  "ETZ.PA": {
   "boursorama": "1rTETZ",
@@ -858,5 +856,20 @@
    "boursorama": 1,
    "ft": 1
   }
+ },
+ "EXENS.PA": {
+  "boursorama": "1rPEXENS",
+  "ft": "EXENS:PAR",
+  "echecs": {}
+ },
+ "ALMCE.PA": {
+  "boursorama": "1rPALMCE",
+  "ft": "ALMCE:PAR",
+  "echecs": {}
+ },
+ "MAU.PA": {
+  "boursorama": "1rPMAU",
+  "ft": "MAU:PAR",
+  "echecs": {}
  }
 }
