@@ -1,18 +1,18 @@
 {
- "maj": "2026-11-25",
+ "maj": "2026-12-02",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPMF/",
   "isin": "FR0000121204",
   "pea_bourso": true,
   "secteur": "Services d'investissement",
   "indice": "SBF 120",
-  "valorisation": "3 710 MEUR",
-  "rendement": "6,66%",
-  "per": "30,02",
+  "valorisation": "3 861 MEUR",
+  "rendement": "6,12%",
+  "per": "32,66",
   "dernier_dividende": "2,55 EUR (17/11/26)",
   "per_annee": "2026",
   "nb_titres": "42 870 978",
-  "capitalisation": "3 599,02 MEUR",
+  "capitalisation": "3 866,96 MEUR",
   "marche": "Compartiment A",
   "site": "https://www.wendelgroup.com/",
   "pays": "France"

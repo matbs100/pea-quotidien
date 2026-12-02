@@ -1,18 +1,18 @@
 {
- "maj": "2026-11-23",
+ "maj": "2026-12-02",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPSPIE/",
   "isin": "FR0012757854",
   "pea_bourso": true,
   "secteur": "Services aux entreprises",
   "indice": "SBF 120",
-  "valorisation": "7 775 MEUR",
-  "rendement": "2,78%",
-  "per": "14,46",
+  "valorisation": "8 003 MEUR",
+  "rendement": "2,75%",
+  "per": "14,61",
   "dernier_dividende": "0,32 EUR (15/09/26)",
   "per_annee": "2026",
   "nb_titres": "172 855 984",
-  "capitalisation": "7 775,06 MEUR",
+  "capitalisation": "8 027,43 MEUR",
   "marche": "Compartiment A",
   "site": "https://www.spie.com",
   "pays": "France"
