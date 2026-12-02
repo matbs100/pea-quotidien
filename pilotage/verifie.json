@@ -226,5 +226,11 @@
   "jour": "f869c0c",
   "preuve": "git show f869c0c -- pilotage/rapports/2026-11-30.md relu : une seule ligne change, un prénom remplacé par « le propriétaire » ; correction de confidentialité permise au vérificateur du code (🔴), rien d'autre touché.",
   "le": "2026-12-01"
+ },
+ {
+  "alerte": "ALIMP.PA : +28.0 % sur la séance",
+  "jour": "2026-12-01",
+  "preuve": "Boursorama (extrait de recherche) : Implanet ALIMP à 0,15 € le 01/12/2026 à 17 h 35, +27,99 %, veille 0,1172 €, volume environ 801 000 ; abcbourse : même clôture 0,15. Les trois sources de la fiche donnent 0,15 ; titre à 0,15 € (mouvement de petit prix, pas une division d'action).",
+  "le": "2026-12-02"
  }
 ]

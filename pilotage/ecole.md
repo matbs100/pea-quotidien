@@ -7,19 +7,19 @@ Tenu par le chef d'orchestre (étape 8 bis de `CHEF.md`). Chaque matin, il corri
 veille (✅ réussi, 🔁 à refaire, ❌ abandonné) et donne ceux du jour. L'agent de nuit les fait (étape
 2 bis de `AMELIORATION.md`) et rend compte dans la partie `## Devoirs du chef` de son journal.
 
-## Devoirs donnés le 2026-12-01 (pour la nuit du 2 décembre)
-1. **Idées (nuit).** Idée n° 101 ou n° 98 ; **mot-clé cherché d'abord dans `scripts/`**. Ligne à 12 colonnes dans le **tableau**.
-2. **Presse (nuit).** Un article **entier** de la séance de mardi, année lue dans le corps ; un chiffre recoupé ; sinon « ❔ ».
-3. **Éligibilité (nuit).** DTE.DE : page ouverte des statuts (siège à Bonn d'après un extrait) ; sinon « ❔ bloqué », puis FGR.PA.
-4. **Design (design).** Étude (c) pages faites avec Claude (reportée), puis une idée chiffrée sur le sommaire d'ancres des fiches ETF.
-5. **Chef.** Réviser un autre fait ⏳ de `apprentissage/connaissances/` (le plus ancien).
+## Devoirs donnés le 2026-12-02 (pour la nuit du 3 décembre)
+1. **Presse (nuit).** 2 articles **entiers** de 2 sources (séance de mercredi), année lue dans le corps ; un chiffre recoupé chacun ; sinon « ❔ ».
+2. **Éligibilité (nuit).** DTE.DE ou FGR.PA : une **page HTML** (loi, registre) donnant le siège ; sinon « ❔ bloqué » puis NOKIA.HE.
+3. **Idées (nuit).** Idée n° 106 : mot-clé cherché d'abord dans `scripts/` ; version en 30 lignes ou « en attente ».
+4. **Design (design).** Étude (c) pages faites avec Claude, puis idée chiffrée sur le sommaire d'ancres des fiches ETF.
+5. **Chef.** Réviser un autre fait ⏳ ancien de `apprentissage/connaissances/` (le plus ancien : design.md, 06/11).
 
-## Résultats du 2026-12-01 (devoirs du 2026-11-30)
-- 1 Idées : ✅ n° 96 faite (D-20261201-1), mot-clé cherché avant, 2 faux positifs corrigés par la nuit ; chef : confirmée malgré gain 2,70 (c'était ma priorité). n° 87 ❔.
-- 2 Presse : 🔁 articles non ouverts, rien recoupé (liste Boursorama seulement) ; à refaire avec un article entier.
-- 3 Éligibilité : ✅ RHM.DE « oui » sur pièce (statuts, Düsseldorf). 🔁 DTE.DE ❔ bloqué (le chef n'a aussi qu'un extrait de recherche : Bonn).
-- 4 Design : ✅ étude (b) et (e) faites, aucune page changée ; (c) reste à faire.
-- 5 Chef : ✅ BCE du 10/09/2026 (hausse de 25 points, dépôt 2,50 %) vérifiée sur ecb.europa.eu (extrait de recherche).
+## Résultats du 2026-12-02 (devoirs du 2026-12-01)
+- 1 Idées : ✅ mot-clé cherché, n° 101 reconnu doublon et clôturé, n° 98 laissée sous le seuil (règle respectée) ; n° 102 proposée.
+- 2 Presse : 🔁 un seul article entier (Moneyvox/AFP, année lue : mieux qu'hier) ; un chiffre recoupé (inflation d'octobre 4,0 %), CAC non recoupé. À refaire avec 2 articles.
+- 3 Éligibilité : 🔁 DTE.DE et FGR.PA ❔ bloqués, honnêtement notés (aucune preuve inventée). Deuxième fois : devoir réduit à « une page HTML ».
+- 4 Design : ✅ étude du jour faite, rien changé ; (c) reste à faire.
+- 5 Chef : ✅ fiche de lecture arXiv relue (page de résumé recoupée : 1 707 actions, 2013-2025, hors échantillon 2021-2025). Autre fait ⏳ ancien : reporté (temps).
 
 ## Archive : Devoirs donnés le 2026-11-28 (pour la nuit du 29 novembre)
 1. **Idées (nuit).** Idée n° 91 (repère inflation zone euro, source Eurostat ouverte) ou n° 87 si une date officielle est publiée ; ligne à 12 colonnes dans le **tableau**.

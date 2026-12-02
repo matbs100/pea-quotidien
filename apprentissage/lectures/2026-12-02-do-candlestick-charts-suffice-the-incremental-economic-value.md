@@ -6,7 +6,7 @@ url: https://arxiv.org/pdf/2611.30584
 publie_le: 2026-11-23
 lu_le: 2026-12-02
 lu_par: nuit
-statut: ⏳ à vérifier
+statut: ✅ relue le 2026-12-02
 ---
 # 📄 Do Candlestick Charts Suffice? The Incremental Economic Value of Technical Indicators in Stock Return Prediction
 
@@ -25,4 +25,4 @@ Les auteurs se demandent si les indicateurs classiques de l'analyse technique (m
 - Rien pour la fiche à court terme : l'article soutient la sobriété des signaux de Matin PEA (peu d'indicateurs, taux de réussite mesuré) mais vient d'un marché différent. Idée de prudence notée dans `idees.md` : rappeler que cumuler des indicateurs n'améliore pas forcément un signal.
 
 ## Vérification du chef
-- (le chef relit : le lien ouvre bien ce PDF, le résumé est fidèle, rien n'est copié)
+- ✅ 2026-12-02 : résumé de la page arxiv.org/abs/2611.30584 (Liu et Zheng, dépôt du 23/11/2026) recoupé : 1 707 actions chinoises, 2013-2025, hors échantillon 2021-2025, environ 3,36 millions d'échantillons, indicateurs sans gain systématique. Précision : le modèle principal est un réseau convolutif (CNN) sur images, pas toute méthode ; rien n'est copié. Le PDF lui-même n'a pas été rouvert (page de résumé arXiv seulement).

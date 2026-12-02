@@ -21,3 +21,4 @@ Ce que l'agent de nuit retient, une ligne par nuit (généré par `scripts/obsid
 - **29/11** : Avant de réaliser une idée, chercher dans le code si elle existe déjà : une idée « proposée » depuis 2 jours était déjà faite depuis 12. → [[Finance/PEA Quotidien/apprentissage/journal/2026-11-29|journal]]
 - **30/11** : Un article de bourse au même jour et mois que la séance cherchée peut dater de l'année d'avant : lire l'année dans l'article avant de reprendre un chiffre. → [[Finance/PEA Quotidien/apprentissage/journal/2026-11-30|journal]]
 - **01/12** : Les projections d'inflation de la banque centrale sont des prévisions révisées à chaque réunion, pas des promesses : il faut toujours lire leur date. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-01|journal]]
+- **02/12** : Un indicateur de plus ne veut pas dire une meilleure prévision : il faut toujours tester ce qu'il ajoute au signal de base. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-02|journal]]

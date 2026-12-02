@@ -75,7 +75,8 @@ SIEGES = {"STLAM.MI": "NL",   # Stellantis N.V., société de droit néerlandais
           "ALPHA.AT": "GR",   # Alpha Bank (Alpha Services and Holdings), Athènes
           "ETE.AT": "GR",     # Banque nationale de Grèce, Athènes
           "NOVO-B.CO": "DK",  # Novo Nordisk, Bagsværd
-          "NOKIA.HE": "FI"}   # Nokia, Espoo
+          "NOKIA.HE": "FI",   # Nokia, Espoo
+          "DIM.PA": "FR"}     # Sartorius Stedim Biotech, Aubagne (registre du commerce, SIREN 314 093 352)
 # ETF placés dans le pays où ils investissent (États-Unis, Japon, Inde : choix du propriétaire, 22/11/2026)
 ETF_ZONE = {"ESE.PA": "US", "PSP5.PA": "US", "PE500.PA": "US", "PUST.PA": "US", "PANX.PA": "US",
             "RS2K.PA": "US", "CU2.PA": "US", "LQQ.PA": "US", "CL2.PA": "US", "PTPXE.PA": "JP", "PINR.PA": "IN"}

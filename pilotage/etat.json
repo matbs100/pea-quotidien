@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-01T12:36+01:00",
- "fiche": "2026-12-01 (ouverture)",
+ "genere_le": "2026-12-02T05:13+01:00",
+ "fiche": "2026-12-01 (cloture)",
  "lieu": "cloud",
- "etat": "orange",
- "resume": "À surveiller. 67/67 tests, 40/40 liens valides, site à jour. Points à voir : cohérence des données, méthode de décision.",
+ "etat": "vert",
+ "resume": "Tout est en ordre. 67/67 tests, 8/8 prix revérifiés, 34/34 liens valides, site à jour.",
  "controles": [
   {
    "nom": "tests",
@@ -22,60 +22,52 @@
    "niveau": "ok",
    "resume": "la dernière fiche est bien celle attendue",
    "details": [
-    "dernière fiche : 2026-12-01 (ouverture), générée le 2026-12-01T09:20+01:00",
-    "fiche attendue à cette heure : 2026-12-01 (ouverture)"
+    "dernière fiche : 2026-12-01 (cloture), générée le 2026-12-01T18:04+01:00",
+    "fiche attendue à cette heure : 2026-12-01 (cloture)"
    ]
   },
   {
    "nom": "donnees",
    "titre": "Cohérence des données",
-   "niveau": "alerte",
-   "resume": "59 cours examinés, 0 problème(s), 9 alerte(s) ; entre sources : 74 confirmés, 0 écart(s)",
+   "niveau": "ok",
+   "resume": "59 cours examinés, 0 problème(s), 0 alerte(s) ; entre sources : 77 confirmés, 0 écart(s) ; 1 vérifiée(s) par le chef",
    "details": [
-    "HLT.PA : cours daté du 2026-11-27, pas du 2026-12-01",
-    "FOO.PA : cours daté du 2026-11-27, pas du 2026-12-01",
-    "UTI.PA : cours daté du 2026-11-27, pas du 2026-12-01",
-    "INS.PA : cours daté du 2026-11-27, pas du 2026-12-01",
-    "PINR.PA : cours daté du 2026-11-27, pas du 2026-12-01",
-    "CD8.PA : cours daté du 2026-11-27, pas du 2026-12-01",
-    "PMEH.PA : cours daté du 2026-11-27, pas du 2026-12-01",
-    "TRV.PA : cours daté du 2026-11-27, pas du 2026-12-01",
-    "GPEA.PA : cours daté du 2026-11-27, pas du 2026-12-01"
+    "✔ vérifié par le chef le 2026-12-02 : ALIMP.PA : +28.0 % sur la séance, à confirmer (division d'action, erreur ?) — Boursorama (extrait de recherche) : Implanet ALIMP à 0,15 € le 01/12/2026 à 17 h 35, +27,99 %, veille 0,1172 €, volume environ 801 000 ; abcbourse : même clôture 0,15. Les trois sources de la fiche donnent 0,15 ; titre à 0,15 € (mouvement de petit prix, pas une division d'action)."
    ]
   },
   {
    "nom": "analyse",
    "titre": "Analyse du jour",
    "niveau": "ok",
-   "resume": "343 mots, 0 remarque(s)",
+   "resume": "432 mots, 0 remarque(s)",
    "details": []
   },
   {
    "nom": "page",
    "titre": "Page du dépôt (docs/index.html)",
    "niveau": "ok",
-   "resume": "régénérée avec la fiche du 2026-12-01 (ouverture)",
+   "resume": "régénérée avec la fiche du 2026-12-01 (cloture)",
    "details": []
   },
   {
    "nom": "prix",
    "titre": "Prix revérifiés après coup",
-   "niveau": "non_verifiable",
-   "resume": "une séance a eu lieu depuis la fiche : rien de comparable",
+   "niveau": "ok",
+   "resume": "8/8 prix identiques sur Boursorama",
    "details": []
   },
   {
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "40/40 liens valides sur 8 titres, 8 non ouverts (robots.txt)",
+   "resume": "34/34 liens valides sur 8 titres, 6 non ouverts (robots.txt), 1 injoignables d'ici",
    "details": []
   },
   {
    "nom": "site",
    "titre": "Site en ligne",
    "niveau": "ok",
-   "resume": "le site affiche la fiche du 2026-12-01 (ouverture)",
+   "resume": "le site affiche la fiche du 2026-12-01 (cloture)",
    "details": []
   },
   {
@@ -84,8 +76,8 @@
    "niveau": "ok",
    "resume": "tout est documenté et rangé",
    "details": [
-    "67 connaissance(s) en attente de vérification (⏳)",
-    "11 connaissance(s) non vérifiable(s) (❔)"
+    "69 connaissance(s) en attente de vérification (⏳)",
+    "12 connaissance(s) non vérifiable(s) (❔)"
    ]
   },
   {
@@ -95,6 +87,14 @@
    "resume": "16 commit(s), 0 problème(s), 0 alerte(s) ; 1 vérifiée(s) par le chef",
    "details": [
     "✔ vérifié par le chef le 2026-12-01 : f869c0c « Code : rapport du 2026-12-01 (vert) ; prénom retir » : pilotage/rapports/2026-11-30.md : hors du rôle de l'agent « code » — git show f869c0c -- pilotage/rapports/2026-11-30.md relu : une seule ligne change, un prénom remplacé par « le propriétaire » ; correction de confidentialité permise au vérificateur du code (🔴), rien d'autre touché.",
+    "1dc1003 [code] Code : rapport du 2026-12-02 (orange)",
+    "97acc10 [nuit] Veille : indicateurs et méthodes (arXiv), presse du 01/12, éligibilité",
+    "2919376 [design] Design : étude du 2026-12-02",
+    "4f16480 [fiche] Matin PEA 2026-12-01 (cloture)",
+    "85e08db [chef] Chef : taux BCE rafraîchis par le rendu (inflation novembre 3,7 %)",
+    "40fb443 [chef] Chef : vérification des journaux du 2026-12-01, 16 h 30 (29 confirmées",
+    "bd0e2b8 [journaux] Journaux : collecte du 2026-12-01, 16 h (598 articles, 21 journaux)",
+    "3b1fa96 [chef] Chef : passage de mi-journée du 2026-12-01 (orange)",
     "8b88214 [fiche] Matin PEA 2026-12-01 (ouverture) : notification à renvoyer",
     "1cf51f6 [fiche] Matin PEA 2026-12-01 (ouverture)",
     "db40766 [chef] Chef : vérification des journaux du 2026-12-01, 8 h 30 (23 confirmées,",
@@ -102,15 +102,7 @@
     "6bdc820 [chef] Chef : rapport du 2026-12-01 (vert)",
     "f869c0c [code] Code : rapport du 2026-12-01 (vert) ; prénom retiré d'un rapport [conf",
     "43eb0d4 [nuit] Amélioration : contrôle des idées en doublon [D-20261201-1]",
-    "ef69988 [design] Design : étude du 2026-12-01",
-    "7106a71 [fiche] Matin PEA 2026-11-30 (cloture) : notification à renvoyer",
-    "fb57b13 [fiche] Matin PEA 2026-11-30 (cloture)",
-    "93a4774 [chef] Chef : vérification des journaux du 2026-11-30, 16 h 30 (20 confirmées",
-    "46389b9 [journaux] Journaux : collecte du 2026-11-30, 16 h (524 articles, 20 journaux ; s",
-    "900a229 [chef] Chef : passage de mi-journée du 2026-11-30 (orange)",
-    "712b5c4 [fiche] Matin PEA 2026-11-30 (ouverture)",
-    "40b6ac3 [chef] Chef : vérification des journaux du 2026-11-30, 8 h 30 (11 confirmées,",
-    "183770a [journaux] Journaux : collecte du 2026-11-30, 8 h (210 articles, 17 journaux ; sa"
+    "ef69988 [design] Design : étude du 2026-12-01"
    ]
   },
   {
@@ -123,17 +115,15 @@
   {
    "nom": "decisions",
    "titre": "Méthode de décision",
-   "niveau": "alerte",
-   "resume": "81 décisions, 5 à réaliser, 1 point(s) à voir",
-   "details": [
-    "bilan à faire : D-20261126-1 (n° 77 (partie Fed) · Prochaine réunion de la Fed ()"
-   ]
+   "niveau": "ok",
+   "resume": "82 décisions, 5 à réaliser, 0 point(s) à voir",
+   "details": []
   },
   {
    "nom": "lectures",
    "titre": "Lectures des agents (PDF de sources vérifiées)",
    "niveau": "ok",
-   "resume": "21 lecture(s), 0 à relire par le chef, 0 point(s) à voir",
+   "resume": "22 lecture(s), 0 à relire par le chef, 0 point(s) à voir",
    "details": []
   },
   {

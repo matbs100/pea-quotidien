@@ -77,3 +77,5 @@ d'orchestre : une règle par ligne, datée, avec l'agent concerné et l'exemple 
 - (01/12, nuit / presse) **Une liste n'est pas un article, deux nuits de suite** : le devoir presse est 🔁 (seule la liste Boursorama ouverte). Ouvre l'article lui-même ; si c'est bloqué, écris « ❔ » et passe à l'éligibilité.
 - (01/12, nuit) **Teste un nouveau contrôle sur les vraies données avant de le brancher** : la version trop large de `idees_doublons` signalait `innerHTML` ; restreinte aux fonctions. Garde ce réflexe.
 
+- (02/12, code) **Lance `controle.py` avec `timeout 300`** : lancé sans délai, il est resté bloqué plus de 5 min chez le vérificateur ; chez le chef il dure 2 min. Un contrôle bloqué se note dans le rapport, il ne s'attend pas.
+- (02/12, nuit) **Deux fois 🔁 = on réduit le devoir** : DTE.DE ❔ deux jours de suite ; cherche une page HTML de la loi ou du registre avant de rouvrir le site de l'émetteur.
