@@ -853,8 +853,8 @@
   "boursorama": "1rPCRI",
   "ft": "CRI:PAR",
   "echecs": {
-   "boursorama": 1,
-   "ft": 1
+   "boursorama": 2,
+   "ft": 2
   }
  },
  "EXENS.PA": {
@@ -870,6 +870,16 @@
  "MAU.PA": {
   "boursorama": "1rPMAU",
   "ft": "MAU:PAR",
+  "echecs": {}
+ },
+ "TIT.MI": {
+  "boursorama": "1gTIT",
+  "ft": "TIT:MIL",
+  "echecs": {}
+ },
+ "NANO.PA": {
+  "boursorama": "1rPNANO",
+  "ft": "NANO:PAR",
   "echecs": {}
  }
 }
