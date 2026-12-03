@@ -40,6 +40,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 var(
 @supports (overflow: clip) { body { overflow-x: clip; } }
 .wrap { max-width: 1100px; margin: 0 auto; position: relative; }
 h1, h2, h3 { font-family: var(--font-display); margin: 0; line-height: 1.1; text-wrap: balance; }
+.aide-pp { margin: .4rem 0 0; font-size: .85rem; color: var(--muted); }
 .num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
 .up { color: var(--up); } .down { color: var(--down); } .flat { color: var(--flat); }
 
@@ -1716,6 +1717,12 @@ function blocSignal(m, det) {
     <p class="note" id="sig-etude">Ce que dit une étude : sur les indices de Shanghai et de Shenzhen (1991-2013), la meilleure règle de moyennes mobiles testée bat la simple détention avant frais, mais plus une fois les frais de transaction comptés (<a href="https://arxiv.org/abs/1504.04254" target="_blank" rel="noopener noreferrer">Zhu et al., arXiv 1504.04254</a>, résumé et p. 9). Une seule étude, sur des marchés chinois : ce n'est pas une règle générale.</p>`);
 }
 
+// mot d'aide « petit prix » (D-20261203-1) : un écart de quelques centimes pèse beaucoup en pourcentage
+function notePetitPrix(m) {
+  if (m.prix == null || m.var_1j == null || m.prix >= 1 || Math.abs(m.var_1j) <= 25) return "";
+  const cts = Math.abs(m.prix - m.prix / (1 + m.var_1j / 100));
+  return `<p class="aide-pp">Petit prix : pour un titre sous 1 €, un écart de ${fr(cts, 3)} € suffit à faire ${pct(m.var_1j)}. Le pourcentage paraît fort, le montant reste faible.</p>`;
+}
 function ouvrir(t, pousser = true) {
   const m = TOUS[t]; if (!m) return;
   FICHE = m;
@@ -1734,6 +1741,7 @@ function ouvrir(t, pousser = true) {
   const H = [];
   const devise = det.devise || deviseDe(m);
   H.push(`<div class="f-prix"><span class="big">${fr(m.prix, dec(m.prix))}${devise ? ` <small style="font-size:1rem;color:var(--muted)">${devise}</small>` : ""}</span><span class="num ${sens(m.var_1j)}">${pct(m.var_1j)} ${estFonds(m) ? "depuis la valeur précédente" : "sur la dernière séance"}</span>${vf(m)}</div>`);
+  H.push(notePetitPrix(m));
   const etf = m.categorie === "indices" ? etfIndice(t) : null;
   if (etf) H.push(`<p class="note" style="margin-top:10px">Un indice ne s'achète pas directement. Une part d'un ETF éligible au PEA qui le suit coûte :</p>
     <button type="button" class="f-etf" data-ouvrir="${esc(etf.ticker)}">${fr(etf.prix, dec(etf.prix))}\u00a0€ <small>${esc(etf.nom)} · ${esc(etf.ticker)}${etf.date_cours && etf.date_cours !== D.date ? " · cours du " + dateCourte(etf.date_cours) : ""} ›</small></button>`);

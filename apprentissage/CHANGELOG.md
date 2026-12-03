@@ -5,6 +5,10 @@ tags: [pea, agent, apprentissage]
 
 Du plus récent au plus ancien. Chaque entrée commence par `## AAAA-MM-JJ · titre` : la fiche du jour affiche la plus récente.
 
+## 2026-12-03 · Mot d'aide « petit prix » (Nuit, D-20261203-1)
+
+Dans la fiche détaillée, quand un titre vaut moins de 1 € et bouge de plus de 25 % en un jour, une phrase explique qu'un écart de quelques centimes pèse beaucoup en pourcentage (exemple : ALIMP.PA, +28 % pour environ 0,03 €). Rien n'est retiré, aucun conseil. Source d'inspiration : idée n° 106 (alerte du contrôle du 02/12).
+
 ## 2026-12-01 · Contrôle des idées en doublon (Nuit, D-20261201-1)
 
 Le contrôle du chef signale maintenant une idée « proposée » qui cite entre accents graves une fonction déjà présente dans le programme (doublon probable). Rien ne change sur la page. Source d'inspiration : idée n° 96 (revue du chef du 29/11), pas un projet extérieur.

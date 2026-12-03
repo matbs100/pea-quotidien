@@ -1674,6 +1674,30 @@ console.log(el.innerHTML);
 
 
 @test
+def note_petit_prix():
+    """D-20261203-1 : « petit prix » seulement sous 1 € avec plus de 25 % d'écart ; texte neutre, sans conseil."""
+    modele = (SCRIPTS / "modele.html").read_text(encoding="utf-8")
+    bloc = re.search(r"function notePetitPrix\(m\) \{.*?\n\}\n", modele, re.S)
+    assert bloc, "fonction introuvable"
+    node = shutil.which("node")
+    if not node:
+        REMARQUES.append("node absent : note petit prix non exécutée")
+        return
+    essai = """
+const fr = (x, d = 2) => x.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
+const pct = (x) => (x > 0 ? "+" : "") + fr(x) + " %";
+""" + bloc.group(0) + """
+console.log(JSON.stringify([notePetitPrix({prix: 0.15, var_1j: 28}), notePetitPrix({prix: 0.15, var_1j: 20}), notePetitPrix({prix: 1.5, var_1j: 40}), notePetitPrix({prix: null, var_1j: 40})]));
+"""
+    r = subprocess.run([node, "-e", essai], capture_output=True, text=True, timeout=60)
+    assert r.returncode == 0, r.stderr[-300:]
+    a, b, c, d = json.loads(r.stdout)
+    assert "Petit prix" in a and "+28,00 %" in a and "0,033 €" in a, a
+    assert b == c == d == "", (b, c, d)
+    assert not re.search(r"achet|vend|conseill", a, re.I), a
+
+
+@test
 def date_du_jour_a_paris_partout():
     """Aucun script n'appelle date.today() (fuseau de la machine) : tous passent par paris.aujourdhui() [D-20261118-3]."""
     import re
