@@ -4,6 +4,8 @@ Usage : python scripts/tests.py      (sans réseau, quelques secondes)
 Code de sortie 0 si tout passe, 1 sinon. L'agent « Amélioration » ne publie rien si un test échoue.
 Ajouter un test pour chaque nouvelle fonction de calcul.
 """
+import contextlib
+import io
 import json
 import py_compile
 import re
@@ -1778,7 +1780,10 @@ def journaux_et_verification():
             assert len(d2["articles"]) == 5 and d2["chef"] and [i["id"] for i in d2["infos"]] == ["i1", "i2", "i3"], d2["infos"]
             assert d2["infos"][0]["titre"] == "Thales rachète Lumibird" and not d2["infos"][2].get("verifie")
             assert len(J.pour_la_page("2026-11-27")["infos"]) == 2, "info de 16 h affichée avant la relecture du chef"
-            assert not J.valider("2026-11-27", True), "validation du chef acceptée sans titre en français"
+            # refus attendu : on coupe l'affichage de « ✗ i3 » pour qu'il ne passe pas pour une panne (D-20261203-2)
+            with contextlib.redirect_stdout(io.StringIO()):
+                refuse = not J.valider("2026-11-27", True)
+            assert refuse, "validation du chef acceptée sans titre en français"
         finally:
             J.DOSSIER = ancien
 

@@ -79,3 +79,6 @@ d'orchestre : une règle par ligne, datée, avec l'agent concerné et l'exemple 
 
 - (02/12, code) **Lance `controle.py` avec `timeout 300`** : lancé sans délai, il est resté bloqué plus de 5 min chez le vérificateur ; chez le chef il dure 2 min. Un contrôle bloqué se note dans le rapport, il ne s'attend pas.
 - (02/12, nuit) **Deux fois 🔁 = on réduit le devoir** : DTE.DE ❔ deux jours de suite ; cherche une page HTML de la loi ou du registre avant de rouvrir le site de l'émetteur.
+
+- (03/12, chef / nuit) **Numérote une idée après avoir lu la dernière ligne de `idees.md`** : le n° 105 a été écrit deux fois (chef et vérificateur du code, le même jour). Exemple : deux lignes « 105 » du 02-03/12 ; la suite commence à 110.
+- (03/12, chef) **Un test qui provoque un refus doit couper son affichage** : « ✗ i3 » dans le contrôle faisait croire à une panne alors que 68/68 réussissaient (D-20261203-2).
