@@ -853,8 +853,8 @@
   "boursorama": "1rPCRI",
   "ft": "CRI:PAR",
   "echecs": {
-   "boursorama": 2,
-   "ft": 2
+   "boursorama": 3,
+   "ft": 3
   }
  },
  "EXENS.PA": {
@@ -881,5 +881,22 @@
   "boursorama": "1rPNANO",
   "ft": "NANO:PAR",
   "echecs": {}
+ },
+ "CU2.PA": {
+  "boursorama": "1rTCU2",
+  "ft": "CU2:PAR:EUR",
+  "echecs": {}
+ },
+ "CACC.PA": {
+  "boursorama": "1rTCACC",
+  "ft": "CACC:PAR:EUR",
+  "echecs": {}
+ },
+ "ALTXC.PA": {
+  "boursorama": "1rPALTXC",
+  "ft": "ALTXC:PAR",
+  "echecs": {
+   "boursorama": 1
+  }
  }
 }
