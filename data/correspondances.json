@@ -274,9 +274,7 @@
  "IBE.MC": {
   "boursorama": "FF55-IBE",
   "ft": "IBE:MCE",
-  "echecs": {
-   "boursorama": 1
-  }
+  "echecs": {}
  },
  "ENX.PA": {
   "boursorama": "1rPENX",
@@ -900,5 +898,10 @@
   "echecs": {
    "boursorama": 1
   }
+ },
+ "VIRP.PA": {
+  "boursorama": "1rPVIRP",
+  "ft": "VIRP:PAR",
+  "echecs": {}
  }
 }
