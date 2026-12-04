@@ -85,6 +85,12 @@ PERMIS_MOTIFS = {"journaux": ["data/journaux/*"],
 MAX_LIGNES = {"nuit": 300, "chef": 250, "code": 200, "design": 200}   # lignes de code modifiées par passage
 
 
+def etape(fonction, *args):
+    """Lance un contrôle en disant tout de suite sur la sortie d'erreur lequel tourne (idée n° 105) : si ça bloque, on voit où."""
+    print(f"… {fonction.__name__}", file=sys.stderr, flush=True)
+    return fonction(*args)
+
+
 def controle(nom, titre, niveau, resume, details=None):
     return {"nom": nom, "titre": titre, "niveau": niveau, "resume": resume, "details": list(details or [])[:20]}
 
@@ -858,7 +864,7 @@ def main():
     maintenant = datetime.now(PARIS)
     jours = sorted((DATA / "jours").glob("20*.json"))
     d = json.loads(jours[-1].read_text(encoding="utf-8"))
-    controles = [c_tests(), c_fraicheur(d, maintenant), c_donnees(d), c_analyse(d), c_page_depot(d)]
+    controles = [etape(c_tests), etape(c_fraicheur, d, maintenant), etape(c_donnees, d), etape(c_analyse, d), etape(c_page_depot, d)]
     if hors_ligne:
         ancien = json.loads(lire(ETAT) or "{}")
         meme_jour = ancien.get("genere_le", "")[:10] == str(maintenant.date())
@@ -866,9 +872,9 @@ def main():
             x = next((c for c in ancien.get("controles", []) if c["nom"] == nom), None) if meme_jour else None
             controles.append(x or controle(nom, nom, "non_verifiable", "non vérifié (hors ligne)"))
     else:
-        controles += [c_prix(d, maintenant), c_liens(d), c_site(d)]
-    controles += [c_documentation(d, maintenant), c_agents(d), c_design(), c_decisions(d), c_lectures(d), c_confidentialite(d),
-                  c_eligibilite(maintenant)]
+        controles += [etape(c_prix, d, maintenant), etape(c_liens, d), etape(c_site, d)]
+    controles += [etape(c_documentation, d, maintenant), etape(c_agents, d), etape(c_design), etape(c_decisions, d),
+                  etape(c_lectures, d), etape(c_confidentialite, d), etape(c_eligibilite, maintenant)]
     pire_niveau = pire(c["niveau"] for c in controles)
     etat = {"probleme": "rouge", "alerte": "orange"}.get(pire_niveau, "vert")
     sortie = {"genere_le": maintenant.isoformat(timespec="minutes"), "fiche": f"{d['date']} ({d.get('moment')})",
@@ -876,7 +882,7 @@ def main():
               "resume": resume_court(controles, etat), "controles": controles}
     ETAT.parent.mkdir(exist_ok=True)
     ETAT.write_text(json.dumps(sortie, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"# Contrôle du {maintenant:%d/%m/%Y à %H h %M} · {COULEUR[etat]} {etat}\n\n{sortie['resume']}\n")
+    print(f"# Contrôle du {maintenant:%d/%m/%Y à %H h %M} · {COULEUR[etat]} {etat}\n\n{sortie['resume']}\n", flush=True)
     print("| Contrôle | État | Résumé |\n|---|:-:|---|")
     for c in controles:
         print(f"| {c['titre']} | {EMOJI[c['niveau']]} | {c['resume']} |")

@@ -10,6 +10,7 @@ dans [[Finance/PEA Quotidien/pilotage/sources-verifiees|les sources vérifiées]
 vérifier » jusqu'à la relecture du chef.
 
 ## Journal
+- [[apprentissage/code/2026-12-04|2026-12-04]] : injection de journal (OWASP)
 - [2026-12-03](2026-12-03.md) : erreurs OWASP, veille PyPI
 - [[2026-12-02]]
 - [[2026-12-01]]
