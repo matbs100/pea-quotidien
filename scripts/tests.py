@@ -1700,6 +1700,25 @@ console.log(JSON.stringify([notePetitPrix({prix: 0.15, var_1j: 28}), notePetitPr
 
 
 @test
+def sommaire_fiche_etf():
+    """D-20261204-1 (n° 107) : une puce par bloc présent (Performances, Frais, Risque), rien si moins de deux."""
+    modele = (SCRIPTS / "modele.html").read_text(encoding="utf-8")
+    bloc = re.search(r"function sommaireFiche\(titres\) \{.*?\n\}\n", modele, re.S)
+    assert bloc, "fonction introuvable"
+    node = shutil.which("node")
+    if not node:
+        REMARQUES.append("node absent : sommaire de fiche non exécuté")
+        return
+    essai = bloc.group(0) + """
+console.log(JSON.stringify([sommaireFiche(["Historique du prix", "Performances", "Frais", "Risque"]), sommaireFiche(["Frais"]), sommaireFiche(["Performances", "Frais"])]));
+"""
+    r = subprocess.run([node, "-e", essai], capture_output=True, text=True, timeout=60)
+    assert r.returncode == 0, r.stderr[-300:]
+    a, b, c = json.loads(r.stdout)
+    assert a.count("data-ancre") == 3 and b == "" and c.count("data-ancre") == 2, (a, b, c)
+
+
+@test
 def date_du_jour_a_paris_partout():
     """Aucun script n'appelle date.today() (fuseau de la machine) : tous passent par paris.aujourdhui() [D-20261118-3]."""
     import re

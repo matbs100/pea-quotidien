@@ -47,6 +47,7 @@ Ce dossier fait partie du dépôt GitHub, et il arrive dans Obsidian avec la fic
 - Il n'exécute jamais de code téléchargé.
 
 ## Journaux
+- [2026-12-04](journal/2026-12-04.md) : PEA (18,6 %), presse du 03/12, sommaire des fiches d'ETF (D-20261204-1)
 - [2026-12-03](journal/2026-12-03.md) : esthétique, presse du 02/12, mot d'aide « petit prix » (D-20261203-1)
 - [2026-12-02](journal/2026-12-02.md) : indicateurs (arXiv), presse du 01/12, DTE.DE et FGR.PA bloqués, aucun code changé
 - [2026-12-01](journal/2026-12-01.md) : marchés (BCE, bulletin 6/2026), Rheinmetall tranché « oui », contrôle des idées en doublon

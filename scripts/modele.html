@@ -104,6 +104,7 @@ h2 { font-size: clamp(1.4rem, 3.5vw, 1.9rem); font-weight: 700; }
 .analyse p { margin: 6px 0; }
 
 /* top 30 */
+.sommaire { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 8px; }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
 .chip { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 6px 14px; font: 500 13px var(--font-body); cursor: pointer; transition: .2s; }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
@@ -1392,6 +1393,8 @@ if (CAT.length || MI) {
     rendreInvestissements();
   });
   $("#f-corps").addEventListener("click", (e) => {
+    const an = e.target.closest("[data-ancre]");
+    if (an && an.tagName === "BUTTON") { const cible = [...$("#f-corps").querySelectorAll(".bloc[data-ancre]")].find((x) => x.dataset.ancre === an.dataset.ancre); if (cible) cible.scrollIntoView({ behavior: reduit ? "auto" : "smooth", block: "start" }); return; }
     const b = e.target.closest("[data-ajouter]");
     if (!b) return;
     const m = TOUS[b.dataset.ajouter];
@@ -1786,12 +1789,23 @@ function ouvrir(t, pousser = true) {
   if (PLACEMENT.includes(m.categorie) && !$("#sec-inv").hidden) H.push(`<div class="bloc"><button type="button" class="btn" data-ajouter="${esc(t)}">＋ Ajouter à mes investissements</button></div>`);
   H.push(`<p class="note" style="margin-top:22px">Information et apprentissage, pas un conseil en investissement. Données du ${new Date(D.date + "T12:00:00").toLocaleDateString("fr-FR")}.</p>`);
   $("#f-corps").innerHTML = H.join("");
+  if (m.categorie === "etf") {
+    const hs = [...$("#f-corps").querySelectorAll(".bloc > h3")];
+    const nav = sommaireFiche(hs.map((h) => h.textContent));
+    hs.forEach((h) => { h.parentNode.dataset.ancre = h.textContent; });
+    if (nav) $("#f-corps").insertAdjacentHTML("afterbegin", nav);
+  }
   $("#f-corps").scrollTop = 0;
   if (det.j) graphe($("#f-graphe"), det);
   montrer();
   if (pousser) history.pushState({ fiche: t }, "", "#" + encodeURIComponent(t));
 }
 
+// sommaire d'ancres d'une fiche d'ETF (idée n° 107) : une puce par bloc présent, pour sauter à la partie voulue
+function sommaireFiche(titres) {
+  const voulus = ["Performances", "Frais", "Risque"].filter((t) => titres.includes(t));
+  return voulus.length < 2 ? "" : `<nav class="sommaire" aria-label="Aller à">${voulus.map((t) => `<button type="button" class="chip" data-ancre="${t}">${t}</button>`).join("")}</nav>`;
+}
 const feuille = $("#feuille"), voile = $("#voile");
 let avant = null;
 function montrer() {

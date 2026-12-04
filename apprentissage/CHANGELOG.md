@@ -5,6 +5,10 @@ tags: [pea, agent, apprentissage]
 
 Du plus récent au plus ancien. Chaque entrée commence par `## AAAA-MM-JJ · titre` : la fiche du jour affiche la plus récente.
 
+## 2026-12-04 · Sommaire des fiches d'ETF (Nuit, D-20261204-1)
+
+En haut de la fiche d'un ETF, des puces « Performances », « Frais » et « Risque » permettent de sauter directement à la partie voulue, surtout utile au téléphone. Rien n'est retiré. Source d'inspiration : étude design du 01/12, idée n° 107 (décision D-20261204-1).
+
 ## 2026-12-03 · Mot d'aide « petit prix » (Nuit, D-20261203-1)
 
 Dans la fiche détaillée, quand un titre vaut moins de 1 € et bouge de plus de 25 % en un jour, une phrase explique qu'un écart de quelques centimes pèse beaucoup en pourcentage (exemple : ALIMP.PA, +28 % pour environ 0,03 €). Rien n'est retiré, aucun conseil. Source d'inspiration : idée n° 106 (alerte du contrôle du 02/12).
