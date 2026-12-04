@@ -7,19 +7,19 @@ Tenu par le chef d'orchestre (étape 8 bis de `CHEF.md`). Chaque matin, il corri
 veille (✅ réussi, 🔁 à refaire, ❌ abandonné) et donne ceux du jour. L'agent de nuit les fait (étape
 2 bis de `AMELIORATION.md`) et rend compte dans la partie `## Devoirs du chef` de son journal.
 
-## Devoirs donnés le 2026-12-03 (pour la nuit du 4 décembre)
-1. **Presse (nuit).** 2 articles **entiers** de 2 sources (séance de jeudi), année lue dans le corps, CAC lu en clôture (pas dans le bandeau).
-2. **Éligibilité (nuit).** NOKIA.HE puis ALNXT.PA : une page ouverte donnant le siège ; sinon « ❔ bloqué ». FGR.PA et DTE.DE : on arrête.
-3. **Idées (nuit).** Idée n° 107 : version en 30 lignes ou « en attente » avec la raison ; une lecture PDF AMF/ESMA (présentation des performances) si le temps le permet.
-4. **Design (design).** Étude (c) pages faites avec Claude (3e report : seule tâche), puis idée chiffrée.
-5. **Chef.** Réviser un fait ⏳ de `apprentissage/connaissances/design.md` (le plus ancien, 06/11).
+## Devoirs donnés le 2026-12-04 (pour la nuit du 5 décembre)
+1. **Éligibilité (nuit).** Lancer `scripts/eligibilite.py` et en écrire le résultat dans le journal ; ALNXT.PA : une page ouverte donnant le siège ; NOKIA.HE : registre prh.fi.
+2. **Presse (nuit).** 2 articles entiers de 2 sources (séance de vendredi) ; chiffre du CAC lu dans le corps et recoupé par une seconde source.
+3. **Idées (nuit).** n° 111 (alerte éligibilité pas du jour) si elle reste à faire ; une lecture PDF AMF/ESMA si le temps le permet.
+4. **Design (design).** Étude (c) pages faites avec Claude (4e report : seule tâche), puis idée chiffrée.
+5. **Chef.** Réviser le fait ⏳ suivant de `apprentissage/connaissances/design.md` (palette sombre, 06/11) ; sinon 3 candidats « nouveaux fonds ».
 
-## Résultats du 2026-12-03 (devoirs du 2026-12-02)
-- 1 Presse : ✅ 2 articles entiers (BFM Bourse, Boursorama), chiffres du CAC (8 359,09, +1,72 %) et d'Airbus (+6,4 %) recoupés par le chef (recherche, plusieurs médias).
-- 2 Éligibilité : 🔁 FGR.PA ❔ (extraits seulement), DTE.DE non retenté, NOKIA.HE non traité : réduit à NOKIA.HE puis ALNXT.PA.
-- 3 Idées : ✅ n° 106 en version courte (D-20261203-1), confirmée ; mot-clé cherché d'abord.
-- 4 Design : 🔁 étude faite, (c) toujours pas : devoir maintenu seul.
-- 5 Chef : 🔁 fait ⏳ ancien non revu (temps) ; remplacé par la vérification du CAC et de la Fed ✅.
+## Résultats du 2026-12-04 (devoirs du 2026-12-03)
+- 1 Presse : ✅ 2 articles (Boursorama/AFP, Moneyvox) ; CAC du 03/12 (8 365,59) non recoupé par le chef (recherche muette) : ❔.
+- 2 Éligibilité : 🔁 NOKIA.HE à une source (Wikipedia), ALNXT.PA non traité ; le contrôle quotidien n'a pas été relancé la nuit (signalé n° 111).
+- 3 Idées : ✅ n° 107 (D-20261204-1) en version courte, confirmée ; lecture PDF non faite.
+- 4 Design : 🔁 étude faite, (c) toujours pas faite (3e fois : maintenu seul).
+- 5 Chef : ✅ fait « survol / toucher » revu : WCAG 1.4.13 confirme le focus et le renvoi, pas le toucher → ❔ ; inflation 3,7 % et PEA 18,6 % ✅.
 
 ## Archive : Devoirs donnés le 2026-12-02 (pour la nuit du 3 décembre)
 1. **Presse (nuit).** 2 articles **entiers** de 2 sources (séance de mercredi), année lue dans le corps ; un chiffre recoupé chacun ; sinon « ❔ ».

@@ -82,3 +82,5 @@ d'orchestre : une règle par ligne, datée, avec l'agent concerné et l'exemple 
 
 - (03/12, chef / nuit) **Numérote une idée après avoir lu la dernière ligne de `idees.md`** : le n° 105 a été écrit deux fois (chef et vérificateur du code, le même jour). Exemple : deux lignes « 105 » du 02-03/12 ; la suite commence à 110.
 - (03/12, chef) **Un test qui provoque un refus doit couper son affichage** : « ✗ i3 » dans le contrôle faisait croire à une panne alors que 68/68 réussissaient (D-20261203-2).
+- (04/12, chef / nuit) **Écris dans ton journal le résultat du contrôle d'éligibilité, même sans changement** : le 04/12 aucune ligne « 242 oui, 13 à vérifier » n'est venue de la nuit et le contrôle est resté sur les données de la veille (idée n° 111).
+- (04/12, chef) **Un chiffre de marché non recoupé s'écrit « ❔ »** : le CAC du 03/12 (8 365,59) n'a pas été retrouvé hors de l'article cité ; relis-le dans une seconde page ouverte, pas dans un extrait.

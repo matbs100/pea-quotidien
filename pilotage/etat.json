@@ -1,18 +1,18 @@
 {
- "genere_le": "2026-12-03T12:36+01:00",
- "fiche": "2026-12-03 (ouverture)",
+ "genere_le": "2026-12-04T05:17+01:00",
+ "fiche": "2026-12-03 (cloture)",
  "lieu": "cloud",
  "etat": "orange",
- "resume": "À surveiller. 68/68 tests, 31/31 liens valides, site à jour. Points à voir : cohérence des données, méthode de décision.",
+ "resume": "À surveiller. 69/69 tests, 8/8 prix revérifiés, 33/33 liens valides, site à jour. Points à voir : cohérence des données.",
  "controles": [
   {
    "nom": "tests",
    "titre": "Tests garde-fous",
    "niveau": "ok",
-   "resume": "68/68 tests réussis",
+   "resume": "69/69 tests réussis",
    "details": [
     "• nouvelles dépendances à justifier dans le journal : pypdf",
-    "• Playwright absent : glissement tactile non exécuté"
+    "• glissement tactile non exécuté : BrowserType.launch: Executable doesn't exist at /opt/pw-browsers/chromium_headle"
    ]
   },
   {
@@ -21,62 +21,53 @@
    "niveau": "ok",
    "resume": "la dernière fiche est bien celle attendue",
    "details": [
-    "dernière fiche : 2026-12-03 (ouverture), générée le 2026-12-03T09:20+01:00",
-    "fiche attendue à cette heure : 2026-12-03 (ouverture)"
+    "dernière fiche : 2026-12-03 (cloture), générée le 2026-12-03T18:00+01:00",
+    "fiche attendue à cette heure : 2026-12-03 (cloture)"
    ]
   },
   {
    "nom": "donnees",
    "titre": "Cohérence des données",
    "niveau": "alerte",
-   "resume": "59 cours examinés, 0 problème(s), 11 alerte(s) ; entre sources : 76 confirmés, 0 écart(s)",
+   "resume": "59 cours examinés, 0 problème(s), 2 alerte(s) ; entre sources : 72 confirmés, 2 écart(s)",
    "details": [
-    "UTI.PA : cours daté du 2026-12-01, pas du 2026-12-03",
-    "PINR.PA : cours daté du 2026-12-01, pas du 2026-12-03",
-    "HLT.PA : cours daté du 2026-12-01, pas du 2026-12-03",
-    "INS.PA : cours daté du 2026-12-01, pas du 2026-12-03",
-    "CD8.PA : cours daté du 2026-12-01, pas du 2026-12-03",
-    "PLEM.PA : cours daté du 2026-12-01, pas du 2026-12-03",
-    "TRV.PA : cours daté du 2026-12-01, pas du 2026-12-03",
-    "PSP5.PA : cours daté du 2026-12-01, pas du 2026-12-03",
-    "ALUVI.PA : cours daté du 2026-12-01, pas du 2026-12-03",
-    "CRI.PA : cours daté du 2026-12-01, pas du 2026-12-03",
-    "ALBIO.PA : cours daté du 2026-12-01, pas du 2026-12-03"
+    "CRI.PA : cours daté du 2026-12-02, pas du 2026-12-03",
+    "ALUVI.PA : cours daté du 2026-12-02, pas du 2026-12-03"
    ]
   },
   {
    "nom": "analyse",
    "titre": "Analyse du jour",
    "niveau": "ok",
-   "resume": "402 mots, 0 remarque(s)",
+   "resume": "401 mots, 0 remarque(s)",
    "details": []
   },
   {
    "nom": "page",
    "titre": "Page du dépôt (docs/index.html)",
    "niveau": "ok",
-   "resume": "régénérée avec la fiche du 2026-12-03 (ouverture)",
+   "resume": "régénérée avec la fiche du 2026-12-03 (cloture)",
    "details": []
   },
   {
    "nom": "prix",
    "titre": "Prix revérifiés après coup",
-   "niveau": "non_verifiable",
-   "resume": "une séance a eu lieu depuis la fiche : rien de comparable",
+   "niveau": "ok",
+   "resume": "8/8 prix identiques sur Boursorama",
    "details": []
   },
   {
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "31/31 liens valides sur 8 titres, 6 non ouverts (robots.txt)",
+   "resume": "33/33 liens valides sur 8 titres, 6 non ouverts (robots.txt), 1 injoignables d'ici",
    "details": []
   },
   {
    "nom": "site",
    "titre": "Site en ligne",
    "niveau": "ok",
-   "resume": "le site affiche la fiche du 2026-12-03 (ouverture)",
+   "resume": "le site affiche la fiche du 2026-12-03 (cloture)",
    "details": []
   },
   {
@@ -85,16 +76,23 @@
    "niveau": "ok",
    "resume": "tout est documenté et rangé",
    "details": [
-    "71 connaissance(s) en attente de vérification (⏳)",
-    "12 connaissance(s) non vérifiable(s) (❔)"
+    "72 connaissance(s) en attente de vérification (⏳)",
+    "13 connaissance(s) non vérifiable(s) (❔)"
    ]
   },
   {
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "16 commit(s), 0 problème(s), 0 alerte(s)",
+   "resume": "15 commit(s), 0 problème(s), 0 alerte(s)",
    "details": [
+    "f54e7bb [code] Code : rapport du 2026-12-04 (orange) ; contrôle : étape en cours affi",
+    "bf32846 [nuit] Amélioration : sommaire des fiches d'ETF [D-20261204-1]",
+    "e75bb6e [design] Design : étude du 2026-12-04",
+    "99c084d [fiche] Matin PEA 2026-12-03 (cloture)",
+    "ad2bc5c [chef] Chef : vérification des journaux du 2026-12-03, 16 h 30 (34 confirmées",
+    "333db6b [journaux] Journaux : collecte du 2026-12-03, 16 h (606 articles, 21 journaux)",
+    "d0ebeed [chef] Chef : passage de mi-journée du 2026-12-03 (orange)",
     "a6d6068 [fiche] Matin PEA 2026-12-03 (ouverture)",
     "3fe23ab [chef] Chef : vérification des journaux du 2026-12-03, 8 h 30 (23 confirmées,",
     "0e29973 [journaux] Journaux : collecte du 2026-12-03, 8 h (392 articles, 20 journaux) ; s",
@@ -102,34 +100,25 @@
     "98b0d03 [code] Code : rapport du 2026-12-03 (orange)",
     "fdf4a87 [nuit] Veille : éligibilité du 03/12 (242 oui, 13 à vérifier, 0 non)",
     "e6f7391 [nuit] Amélioration : mot d'aide « petit prix » [D-20261203-1]",
-    "b442634 [design] Design : étude du 2026-12-03",
-    "6b9801d [fiche] Matin PEA 2026-12-02 (cloture)",
-    "34e4c9d [chef] Chef : vérification des journaux du 2026-12-02, 16 h 30 (33 confirmées",
-    "423331e [journaux] Journaux : collecte du 2026-12-02, 16 h (605 articles, 21 journaux)",
-    "4bc1f38 [chef] Chef : passage de mi-journée du 2026-12-02 (orange)",
-    "c3ad51f [fiche] Matin PEA 2026-12-02 (ouverture) : notification à renvoyer",
-    "cd570dd [fiche] Matin PEA 2026-12-02 (ouverture)",
-    "231e489 [chef] Chef : vérification des journaux du 2026-12-02, 8 h 30 (20 confirmées,",
-    "e2796d3 [journaux] Journaux : collecte du 2026-12-02, 8 h (388 articles, 20 journaux)"
+    "b442634 [design] Design : étude du 2026-12-03"
    ]
   },
   {
    "nom": "design",
    "titre": "Design : aucune information retirée de la page",
    "niveau": "ok",
-   "resume": "1 changement(s) de la page, 0 retrait(s), 0 point(s) à revoir",
+   "resume": "2 changement(s) de la page, 0 retrait(s), 0 point(s) à revoir",
    "details": [
-    "e6f7391 « Amélioration : mot d'aide « petit prix » [D-202612 » : rien de retiré"
+    "e6f7391 « Amélioration : mot d'aide « petit prix » [D-202612 » : rien de retiré",
+    "bf32846 « Amélioration : sommaire des fiches d'ETF [D-202612 » : rien de retiré"
    ]
   },
   {
    "nom": "decisions",
    "titre": "Méthode de décision",
-   "niveau": "alerte",
-   "resume": "84 décisions, 5 à réaliser, 1 point(s) à voir",
-   "details": [
-    "bilan à faire : D-20261130-1 (n° 94 · Phrase « le taux de dépôt de la BCE est in)"
-   ]
+   "niveau": "ok",
+   "resume": "88 décisions, 5 à réaliser, 0 point(s) à voir",
+   "details": []
   },
   {
    "nom": "lectures",
@@ -151,9 +140,9 @@
    "nom": "eligibilite",
    "titre": "Éligibilité au PEA (contrôle quotidien)",
    "niveau": "ok",
-   "resume": "242 oui, 13 à vérifier, 0 non ; contrôle du 2026-12-03 (232 pages Boursorama lues)",
+   "resume": "241 oui, 14 à vérifier, 0 non ; contrôle du 2026-12-04 (232 pages Boursorama lues)",
    "details": [
-    "13 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : FGR.PA, DTE.DE, NOKIA.HE, ALEO2.PA, ALNXT.PA, ALTXC.PA, SAB.MC, ENR.DE, ALPHA.AT, EUROB.AT"
+    "14 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : FGR.PA, DTE.DE, NOKIA.HE, ALEO2.PA, ALNXT.PA, ALEUP.PA, ALTXC.PA, SAB.MC, ENR.DE, ALPHA.AT"
    ]
   }
  ]

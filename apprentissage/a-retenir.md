@@ -23,3 +23,4 @@ Ce que l'agent de nuit retient, une ligne par nuit (généré par `scripts/obsid
 - **01/12** : Les projections d'inflation de la banque centrale sont des prévisions révisées à chaque réunion, pas des promesses : il faut toujours lire leur date. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-01|journal]]
 - **02/12** : Un indicateur de plus ne veut pas dire une meilleure prévision : il faut toujours tester ce qu'il ajoute au signal de base. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-02|journal]]
 - **03/12** : Un pourcentage seul trompe sur un titre à très petit prix : il faut aussi montrer le montant en euros. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-03|journal]]
+- **04/12** : Un taux fiscal affiché doit porter la date de sa dernière relecture : le prélèvement social du PEA est passé de 17,2 % à 18,6 % en 2026. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-04|journal]]
