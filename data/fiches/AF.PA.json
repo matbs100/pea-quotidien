@@ -1,17 +1,17 @@
 {
- "maj": "2026-11-27",
+ "maj": "2026-12-04",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPAF/",
   "isin": "FR001400J770",
   "pea_bourso": true,
   "secteur": "Services industriels",
   "indice": "SBF 120",
-  "valorisation": "3 639 MEUR",
-  "per": "4,47",
+  "valorisation": "3 910 MEUR",
+  "per": "4,38",
   "per_annee": "2026",
   "effectif": "90 128",
   "nb_titres": "262 769 869",
-  "capitalisation": "3 639,36 MEUR",
+  "capitalisation": "3 915,27 MEUR",
   "marche": "Compartiment A",
   "site": "https://www.airfranceklm.com/fr/finance",
   "pays": "France"
