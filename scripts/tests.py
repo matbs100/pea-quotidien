@@ -1648,6 +1648,15 @@ def eligibilite_pea():
 
 
 @test
+def idees_numeros_doubles_controle():
+    """D-20261205-2 (n° 109) : deux idées de même numéro sont signalées, pas les numéros uniques."""
+    import controle as c
+    base = "| # | Idée |\n|---|---|\n| 1 | a |\n| 2 | b |\n| 2 | c |\n| 10 | d |\n| 10 | e |\n| 10 | f |\n"
+    assert c.idees_numeros_doubles(base) == ["2", "10"]
+    assert c.idees_numeros_doubles("| 1 | a |\n| 2 | b |") == [] and c.idees_numeros_doubles(None) == []
+
+
+@test
 def age_eligibilite_controle():
     """D-20261205-1 : le contrôle d'éligibilité est orange dès que `jour` n'est pas celui du jour."""
     import controle as c

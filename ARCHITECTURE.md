@@ -400,6 +400,7 @@ Code de sortie : 0 vert, 1 orange, 2 rouge.
 | `lire_decisions(texte)` | lignes du journal `pilotage/decisions.md` (identifiant → colonnes) |
 | `gains_incoherents(texte_idees)` | idées dont le « Gain » ne suit pas la grille (moyenne pondérée 30/25/20/15/10 %) |
 | `idees_doublons(texte_idees, texte_code)` | idées « proposée » dont une fonction citée entre accents graves (`def` ou `function`) existe déjà dans `scripts/` ou `ARCHITECTURE.md` : doublon probable (D-20261201-1) |
+| `idees_numeros_doubles(texte_idees)` | numéros d'idée écrits plusieurs fois dans `idees.md` ; alerte « Méthode de décision » (D-20261205-2, n° 109) |
 | `jours_ouvres_entre(debut, fin)` | jours de semaine entre deux dates |
 | `bilans_en_retard(decisions, jour, delai)` | décisions réalisées depuis 3 jours ouvrés et toujours sans bilan |
 | `decisions_en_puce(texte, decisions, jour, delai)` | identifiants de décisions écrits seulement en puce (puce `-`/`*` ou liste numérotée, identifiant éventuellement en gras) (sans ligne du tableau) pendant les 3 derniers jours : alerte du contrôle « Méthode de décision » (D-20261125-3) |

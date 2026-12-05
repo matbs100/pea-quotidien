@@ -684,6 +684,16 @@ def idees_doublons(texte_idees, texte_code):
     return out
 
 
+def idees_numeros_doubles(texte_idees):
+    """Numéros d'idée (colonne « # » du tableau de idees.md) écrits plusieurs fois, triés (D-20261205-2, n° 109)."""
+    vus, doubles = set(), set()
+    for l in (texte_idees or "").splitlines():
+        c = _cellules(l) if l.strip().startswith("|") else []
+        if c and c[0].isdigit():
+            (doubles if c[0] in vus else vus).add(c[0])
+    return sorted(doubles, key=int)
+
+
 def jours_ouvres_entre(debut, fin):
     """Jours de semaine (lundi à vendredi) après debut, jusqu'à fin compris (dates AAAA-MM-JJ)."""
     d0, d1 = datetime.fromisoformat(debut).date(), datetime.fromisoformat(fin).date()
@@ -803,6 +813,8 @@ def c_decisions(d, heures=30):
     al += gains_incoherents(lire(RACINE / "apprentissage" / "idees.md"))
     code = "".join(lire(f) for f in sorted((RACINE / "scripts").glob("*")) if f.suffix in (".py", ".html", ".js") and f.name != "tests.py")
     al += idees_doublons(lire(RACINE / "apprentissage" / "idees.md"), code + lire(RACINE / "ARCHITECTURE.md"))
+    al += [f"idée n° {n} : numéro écrit plusieurs fois dans idees.md (le chef renumérote la plus récente)"
+           for n in idees_numeros_doubles(lire(RACINE / "apprentissage" / "idees.md"))]
     journal = git("log", f"--since={heures} hours ago", "--format=%H%x1f%aI%x1f%s")
     for ligne in filter(None, journal.splitlines()):
         sha, quand, message = ligne.split("\x1f", 2)
