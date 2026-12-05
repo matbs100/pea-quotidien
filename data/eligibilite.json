@@ -1,11 +1,11 @@
 {
- "maj": "2026-12-04T04:16+00:00",
- "jour": "2026-12-04",
- "lecture": "Boursorama relu",
+ "maj": "2026-12-05T02:14+00:00",
+ "jour": "2026-12-05",
+ "lecture": "Boursorama relu, puis recalculé sans réseau",
  "pages_lues": 232,
  "resume": {
-  "oui": 241,
-  "doute": 14,
+  "oui": 243,
+  "doute": 12,
   "non": 0
  },
  "titres": {
@@ -23,7 +23,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ETZ.PA": {
    "statut": "oui",
@@ -39,7 +39,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PSP5.PA": {
    "statut": "oui",
@@ -55,7 +55,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PE500.PA": {
    "statut": "oui",
@@ -71,7 +71,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PUST.PA": {
    "statut": "oui",
@@ -87,7 +87,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PANX.PA": {
    "statut": "oui",
@@ -103,7 +103,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "CW8.PA": {
    "statut": "oui",
@@ -119,7 +119,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "DCAM.PA": {
    "statut": "oui",
@@ -135,7 +135,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "EWLD.PA": {
    "statut": "oui",
@@ -151,7 +151,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "WPEA.PA": {
    "statut": "oui",
@@ -167,7 +167,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PAEEM.PA": {
    "statut": "oui",
@@ -183,7 +183,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PTPXE.PA": {
    "statut": "oui",
@@ -199,7 +199,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "RS2K.PA": {
    "statut": "oui",
@@ -215,7 +215,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "CAC.PA": {
    "statut": "oui",
@@ -231,7 +231,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "C40.PA": {
    "statut": "oui",
@@ -247,7 +247,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "MSE.PA": {
    "statut": "oui",
@@ -263,7 +263,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PCEU.PA": {
    "statut": "oui",
@@ -279,7 +279,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PLEM.PA": {
    "statut": "oui",
@@ -295,7 +295,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "GPEA.PA": {
    "statut": "oui",
@@ -311,7 +311,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PAASI.PA": {
    "statut": "oui",
@@ -327,7 +327,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PAEJ.PA": {
    "statut": "oui",
@@ -343,7 +343,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PINR.PA": {
    "statut": "oui",
@@ -359,7 +359,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PMEH.PA": {
    "statut": "oui",
@@ -375,7 +375,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "OBLI.PA": {
    "statut": "oui",
@@ -391,7 +391,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "CACC.PA": {
    "statut": "oui",
@@ -407,7 +407,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "C50.PA": {
    "statut": "oui",
@@ -423,7 +423,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ETDD.PA": {
    "statut": "oui",
@@ -439,7 +439,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "DAX.PA": {
    "statut": "oui",
@@ -455,7 +455,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "CG1.PA": {
    "statut": "oui",
@@ -471,7 +471,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "CD8.PA": {
    "statut": "oui",
@@ -487,7 +487,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "MMS.PA": {
    "statut": "oui",
@@ -503,7 +503,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PABZ.PA": {
    "statut": "oui",
@@ -519,7 +519,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "TNO.PA": {
    "statut": "oui",
@@ -535,7 +535,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "HLT.PA": {
    "statut": "oui",
@@ -551,7 +551,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "BNK.PA": {
    "statut": "oui",
@@ -567,7 +567,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "INS.PA": {
    "statut": "oui",
@@ -583,7 +583,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "FOO.PA": {
    "statut": "oui",
@@ -599,7 +599,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "TRV.PA": {
    "statut": "oui",
@@ -615,7 +615,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "CHM.PA": {
    "statut": "oui",
@@ -631,7 +631,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "IND.PA": {
    "statut": "oui",
@@ -647,7 +647,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "UTI.PA": {
    "statut": "oui",
@@ -663,7 +663,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "EEMU.PA": {
    "statut": "oui",
@@ -679,7 +679,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "E40.PA": {
    "statut": "oui",
@@ -695,7 +695,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "50E.PA": {
    "statut": "oui",
@@ -711,7 +711,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "MFE.PA": {
    "statut": "oui",
@@ -727,7 +727,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "S6EW.PA": {
    "statut": "oui",
@@ -743,7 +743,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "CU2.PA": {
    "statut": "oui",
@@ -759,7 +759,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "USVE.PA": {
    "statut": "oui",
@@ -775,7 +775,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-29",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "LVC.PA": {
    "statut": "oui",
@@ -791,7 +791,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "LQQ.PA": {
    "statut": "oui",
@@ -807,7 +807,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "CL2.PA": {
    "statut": "oui",
@@ -823,7 +823,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "BX4.PA": {
    "statut": "oui",
@@ -839,7 +839,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "STLAM.MI": {
    "statut": "oui",
@@ -857,7 +857,7 @@
    "boursorama": true,
    "secteur": "Véhicules particuliers et pièces détachées",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "AI.PA": {
    "statut": "oui",
@@ -875,7 +875,7 @@
    "boursorama": true,
    "secteur": "Matériaux chimiques, en plastique et en caoutchouc",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "AIR.PA": {
    "statut": "oui",
@@ -893,7 +893,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALO.PA": {
    "statut": "oui",
@@ -911,7 +911,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "MT.AS": {
    "statut": "oui",
@@ -929,7 +929,7 @@
    "boursorama": true,
    "secteur": "Produits miniers et minéraux",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "CS.PA": {
    "statut": "oui",
@@ -947,7 +947,7 @@
    "boursorama": true,
    "secteur": "Assurance",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "BNP.PA": {
    "statut": "oui",
@@ -965,7 +965,7 @@
    "boursorama": true,
    "secteur": "Banque",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "EN.PA": {
    "statut": "oui",
@@ -983,7 +983,7 @@
    "boursorama": true,
    "secteur": "Services industriels",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "CAP.PA": {
    "statut": "oui",
@@ -1001,7 +1001,7 @@
    "boursorama": true,
    "secteur": "Logiciels et conseils",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "CA.PA": {
    "statut": "oui",
@@ -1019,7 +1019,7 @@
    "boursorama": true,
    "secteur": "Vente au détail de produits alimentaires et de première nécessité",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ACA.PA": {
    "statut": "oui",
@@ -1037,7 +1037,7 @@
    "boursorama": true,
    "secteur": "Banque",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "BN.PA": {
    "statut": "oui",
@@ -1055,7 +1055,7 @@
    "boursorama": true,
    "secteur": "Production de produits alimentaires et de tabac",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "DSY.PA": {
    "statut": "oui",
@@ -1073,7 +1073,7 @@
    "boursorama": true,
    "secteur": "Logiciels et conseils",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "EDEN.PA": {
    "statut": "oui",
@@ -1091,7 +1091,7 @@
    "boursorama": true,
    "secteur": "Services aux entreprises",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ENGI.PA": {
    "statut": "oui",
@@ -1109,7 +1109,7 @@
    "boursorama": true,
    "secteur": "Services publics",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "EL.PA": {
    "statut": "oui",
@@ -1127,7 +1127,7 @@
    "boursorama": true,
    "secteur": "Biens de consommation",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ERF.PA": {
    "statut": "oui",
@@ -1145,7 +1145,7 @@
    "boursorama": true,
    "secteur": "Services aux entreprises",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "RMS.PA": {
    "statut": "oui",
@@ -1163,7 +1163,7 @@
    "boursorama": true,
    "secteur": "Biens de consommation",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "KER.PA": {
    "statut": "oui",
@@ -1181,7 +1181,7 @@
    "boursorama": true,
    "secteur": "Biens de consommation",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "OR.PA": {
    "statut": "oui",
@@ -1199,7 +1199,7 @@
    "boursorama": true,
    "secteur": "Produits ménagers",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "LR.PA": {
    "statut": "oui",
@@ -1217,7 +1217,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "MC.PA": {
    "statut": "oui",
@@ -1235,7 +1235,7 @@
    "boursorama": true,
    "secteur": "Biens de consommation",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ML.PA": {
    "statut": "oui",
@@ -1253,7 +1253,7 @@
    "boursorama": true,
    "secteur": "Véhicules particuliers et pièces détachées",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ORA.PA": {
    "statut": "oui",
@@ -1271,7 +1271,7 @@
    "boursorama": true,
    "secteur": "Télécommunications",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "RI.PA": {
    "statut": "oui",
@@ -1289,7 +1289,7 @@
    "boursorama": true,
    "secteur": "Production de produits alimentaires et de tabac",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PUB.PA": {
    "statut": "oui",
@@ -1307,7 +1307,7 @@
    "boursorama": true,
    "secteur": "Services aux entreprises",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "RNO.PA": {
    "statut": "oui",
@@ -1325,7 +1325,7 @@
    "boursorama": true,
    "secteur": "Véhicules particuliers et pièces détachées",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SAF.PA": {
    "statut": "oui",
@@ -1343,7 +1343,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SGO.PA": {
    "statut": "oui",
@@ -1361,7 +1361,7 @@
    "boursorama": true,
    "secteur": "Produits miniers et minéraux",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SAN.PA": {
    "statut": "oui",
@@ -1379,7 +1379,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SU.PA": {
    "statut": "oui",
@@ -1397,7 +1397,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "GLE.PA": {
    "statut": "oui",
@@ -1415,7 +1415,7 @@
    "boursorama": true,
    "secteur": "Banque",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "STLAP.PA": {
    "statut": "oui",
@@ -1433,7 +1433,7 @@
    "boursorama": true,
    "secteur": "Véhicules particuliers et pièces détachées",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "STMPA.PA": {
    "statut": "oui",
@@ -1451,7 +1451,7 @@
    "boursorama": true,
    "secteur": "Composants électroniques et fabrication",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "TEP.PA": {
    "statut": "oui",
@@ -1469,7 +1469,7 @@
    "boursorama": true,
    "secteur": "Services aux entreprises",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "HO.PA": {
    "statut": "oui",
@@ -1487,7 +1487,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "TTE.PA": {
    "statut": "oui",
@@ -1505,7 +1505,7 @@
    "boursorama": true,
    "secteur": "Prospection et production intégrées de pétrole et de gaz",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "VIE.PA": {
    "statut": "oui",
@@ -1523,7 +1523,7 @@
    "boursorama": true,
    "secteur": "Services aux entreprises",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "DG.PA": {
    "statut": "oui",
@@ -1541,7 +1541,7 @@
    "boursorama": true,
    "secteur": "Services industriels",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ENX.PA": {
    "statut": "oui",
@@ -1559,7 +1559,7 @@
    "boursorama": true,
    "secteur": "Services d'investissement",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "BVI.PA": {
    "statut": "oui",
@@ -1577,7 +1577,7 @@
    "boursorama": true,
    "secteur": "Services aux entreprises",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "AC.PA": {
    "statut": "oui",
@@ -1595,7 +1595,7 @@
    "boursorama": true,
    "secteur": "Services d'accueil",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "AM.PA": {
    "statut": "oui",
@@ -1613,7 +1613,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "FGR.PA": {
    "statut": "doute",
@@ -1626,8 +1626,7 @@
    "categorie": "actions",
    "boursorama": null,
    "secteur": "Industrials",
-   "depuis": "2026-11-23",
-   "non_relu": "2026-12-04"
+   "depuis": "2026-11-23"
   },
   "BOL.PA": {
    "statut": "oui",
@@ -1645,7 +1644,7 @@
    "boursorama": true,
    "secteur": "Énergie en aval et en milieu de chaîne",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "GTT.PA": {
    "statut": "oui",
@@ -1663,7 +1662,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ELIS.PA": {
    "statut": "oui",
@@ -1681,7 +1680,7 @@
    "boursorama": true,
    "secteur": "Services aux entreprises",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "NEX.PA": {
    "statut": "oui",
@@ -1699,7 +1698,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "RXL.PA": {
    "statut": "oui",
@@ -1717,7 +1716,7 @@
    "boursorama": true,
    "secteur": "Services industriels",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SPIE.PA": {
    "statut": "oui",
@@ -1735,7 +1734,7 @@
    "boursorama": true,
    "secteur": "Services aux entreprises",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SOI.PA": {
    "statut": "oui",
@@ -1753,7 +1752,7 @@
    "boursorama": true,
    "secteur": "Composants électroniques et fabrication",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "VK.PA": {
    "statut": "oui",
@@ -1771,7 +1770,7 @@
    "boursorama": true,
    "secteur": "Énergie en amont",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ATE.PA": {
    "statut": "oui",
@@ -1789,7 +1788,7 @@
    "boursorama": true,
    "secteur": "Services aux entreprises",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SOP.PA": {
    "statut": "oui",
@@ -1807,7 +1806,7 @@
    "boursorama": true,
    "secteur": "Logiciels et conseils",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "AF.PA": {
    "statut": "oui",
@@ -1825,7 +1824,7 @@
    "boursorama": true,
    "secteur": "Services industriels",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ETL.PA": {
    "statut": "oui",
@@ -1843,7 +1842,7 @@
    "boursorama": true,
    "secteur": "Télécommunications",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "UBI.PA": {
    "statut": "oui",
@@ -1861,7 +1860,7 @@
    "boursorama": true,
    "secteur": "Logiciels et conseils",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "VIRI.PA": {
    "statut": "oui",
@@ -1879,7 +1878,7 @@
    "boursorama": true,
    "secteur": "Énergie en amont",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ASML.AS": {
    "statut": "oui",
@@ -1897,7 +1896,7 @@
    "boursorama": true,
    "secteur": "Composants électroniques et fabrication",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ADYEN.AS": {
    "statut": "oui",
@@ -1915,7 +1914,7 @@
    "boursorama": true,
    "secteur": "Financements et services spécialisés",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PRX.AS": {
    "statut": "oui",
@@ -1933,7 +1932,7 @@
    "boursorama": true,
    "secteur": "Vente au détail de produits alimentaires et de première nécessité",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "INGA.AS": {
    "statut": "oui",
@@ -1951,7 +1950,7 @@
    "boursorama": true,
    "secteur": "Banque",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PHIA.AS": {
    "statut": "oui",
@@ -1969,7 +1968,7 @@
    "boursorama": true,
    "secteur": "Équipement médical",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SAP.DE": {
    "statut": "oui",
@@ -1985,7 +1984,7 @@
    "boursorama": false,
    "secteur": "Logiciels et conseils",
    "depuis": "2026-11-30",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SIE.DE": {
    "statut": "oui",
@@ -2001,7 +2000,7 @@
    "boursorama": false,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-27",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALV.DE": {
    "statut": "oui",
@@ -2017,7 +2016,7 @@
    "boursorama": false,
    "secteur": "Assurance",
    "depuis": "2026-11-29",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "DTE.DE": {
    "statut": "doute",
@@ -2034,7 +2033,7 @@
    "boursorama": false,
    "secteur": "Télécommunications",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "RHM.DE": {
    "statut": "oui",
@@ -2050,7 +2049,7 @@
    "boursorama": false,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-12-01",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "IFX.DE": {
    "statut": "oui",
@@ -2066,7 +2065,7 @@
    "boursorama": false,
    "secteur": "Composants électroniques et fabrication",
    "depuis": "2026-11-27",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ENEL.MI": {
    "statut": "oui",
@@ -2084,7 +2083,7 @@
    "boursorama": true,
    "secteur": "Services publics",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ISP.MI": {
    "statut": "oui",
@@ -2102,7 +2101,7 @@
    "boursorama": true,
    "secteur": "Banque",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "RACE.MI": {
    "statut": "oui",
@@ -2120,7 +2119,7 @@
    "boursorama": true,
    "secteur": "Véhicules particuliers et pièces détachées",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ITX.MC": {
    "statut": "oui",
@@ -2136,7 +2135,7 @@
    "boursorama": false,
    "secteur": "Commerces de détail de biens de consommation",
    "depuis": "2026-11-28",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "IBE.MC": {
    "statut": "oui",
@@ -2152,7 +2151,7 @@
    "boursorama": false,
    "secteur": "Services publics",
    "depuis": "2026-11-29",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SAN.MC": {
    "statut": "oui",
@@ -2168,7 +2167,7 @@
    "boursorama": false,
    "secteur": "Banque",
    "depuis": "2026-11-29",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "NOVO-B.CO": {
    "statut": "oui",
@@ -2214,7 +2213,7 @@
    "boursorama": true,
    "secteur": "Matériaux chimiques, en plastique et en caoutchouc",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "AMUN.PA": {
    "statut": "oui",
@@ -2232,7 +2231,7 @@
    "boursorama": true,
    "secteur": "Services d'investissement",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "BB.PA": {
    "statut": "oui",
@@ -2250,7 +2249,7 @@
    "boursorama": true,
    "secteur": "Biens de consommation",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "BIM.PA": {
    "statut": "oui",
@@ -2268,7 +2267,7 @@
    "boursorama": true,
    "secteur": "Équipement médical",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "COFA.PA": {
    "statut": "oui",
@@ -2286,7 +2285,7 @@
    "boursorama": true,
    "secteur": "Assurance",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "DBG.PA": {
    "statut": "oui",
@@ -2304,7 +2303,7 @@
    "boursorama": true,
    "secteur": "Produits miniers et minéraux",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "DEC.PA": {
    "statut": "oui",
@@ -2322,7 +2321,7 @@
    "boursorama": true,
    "secteur": "Services aux entreprises",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "DIM.PA": {
    "statut": "oui",
@@ -2340,7 +2339,7 @@
    "boursorama": true,
    "secteur": "Services de santé",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ERA.PA": {
    "statut": "oui",
@@ -2358,7 +2357,7 @@
    "boursorama": true,
    "secteur": "Produits miniers et minéraux",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "FNAC.PA": {
    "statut": "oui",
@@ -2376,7 +2375,7 @@
    "boursorama": true,
    "secteur": "Commerces de détail de biens de consommation",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "FR.PA": {
    "statut": "oui",
@@ -2394,7 +2393,7 @@
    "boursorama": true,
    "secteur": "Véhicules particuliers et pièces détachées",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "GET.PA": {
    "statut": "oui",
@@ -2412,7 +2411,7 @@
    "boursorama": true,
    "secteur": "Services industriels",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "IPN.PA": {
    "statut": "oui",
@@ -2430,7 +2429,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "IPS.PA": {
    "statut": "oui",
@@ -2448,7 +2447,7 @@
    "boursorama": true,
    "secteur": "Services aux entreprises",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "MF.PA": {
    "statut": "oui",
@@ -2466,7 +2465,7 @@
    "boursorama": true,
    "secteur": "Services d'investissement",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "NK.PA": {
    "statut": "oui",
@@ -2484,7 +2483,7 @@
    "boursorama": true,
    "secteur": "Matériaux chimiques, en plastique et en caoutchouc",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "RCO.PA": {
    "statut": "oui",
@@ -2502,7 +2501,7 @@
    "boursorama": true,
    "secteur": "Production de produits alimentaires et de tabac",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "RF.PA": {
    "statut": "oui",
@@ -2520,7 +2519,7 @@
    "boursorama": true,
    "secteur": "Services d'investissement",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "RUI.PA": {
    "statut": "oui",
@@ -2538,7 +2537,7 @@
    "boursorama": true,
    "secteur": "Énergie en aval et en milieu de chaîne",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SCR.PA": {
    "statut": "oui",
@@ -2556,7 +2555,7 @@
    "boursorama": true,
    "secteur": "Assurance",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SK.PA": {
    "statut": "oui",
@@ -2574,7 +2573,7 @@
    "boursorama": true,
    "secteur": "Produits ménagers",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SW.PA": {
    "statut": "oui",
@@ -2592,7 +2591,7 @@
    "boursorama": true,
    "secteur": "Services d'accueil",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "TE.PA": {
    "statut": "oui",
@@ -2610,7 +2609,7 @@
    "boursorama": true,
    "secteur": "Services industriels",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "TFI.PA": {
    "statut": "oui",
@@ -2628,7 +2627,7 @@
    "boursorama": true,
    "secteur": "Services de médias et d'édition",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "TRI.PA": {
    "statut": "oui",
@@ -2646,7 +2645,7 @@
    "boursorama": true,
    "secteur": "Véhicules particuliers et pièces détachées",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "VCT.PA": {
    "statut": "oui",
@@ -2664,7 +2663,7 @@
    "boursorama": true,
    "secteur": "Produits miniers et minéraux",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "VIRP.PA": {
    "statut": "oui",
@@ -2682,7 +2681,7 @@
    "boursorama": true,
    "secteur": "Services de santé",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "VIV.PA": {
    "statut": "oui",
@@ -2700,7 +2699,7 @@
    "boursorama": true,
    "secteur": "Logiciels et conseils",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "WLN.PA": {
    "statut": "oui",
@@ -2718,7 +2717,7 @@
    "boursorama": true,
    "secteur": "Financements et services spécialisés",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "EXA.PA": {
    "statut": "oui",
@@ -2736,7 +2735,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "AYV.PA": {
    "statut": "oui",
@@ -2754,7 +2753,7 @@
    "boursorama": true,
    "secteur": "Financements et services spécialisés",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "PLX.PA": {
    "statut": "oui",
@@ -2772,7 +2771,7 @@
    "boursorama": true,
    "secteur": "Services aux entreprises",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "OPM.PA": {
    "statut": "oui",
@@ -2790,7 +2789,7 @@
    "boursorama": true,
    "secteur": "Véhicules particuliers et pièces détachées",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "FRVIA.PA": {
    "statut": "oui",
@@ -2808,7 +2807,7 @@
    "boursorama": true,
    "secteur": "Véhicules particuliers et pièces détachées",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "TKO.PA": {
    "statut": "oui",
@@ -2826,7 +2825,7 @@
    "boursorama": true,
    "secteur": "Services d'investissement",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ANTIN.PA": {
    "statut": "oui",
@@ -2844,7 +2843,7 @@
    "boursorama": true,
    "secteur": "Services d'investissement",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "VU.PA": {
    "statut": "oui",
@@ -2862,7 +2861,7 @@
    "boursorama": true,
    "secteur": "Matériel informatique",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ADP.PA": {
    "statut": "oui",
@@ -2880,7 +2879,7 @@
    "boursorama": true,
    "secteur": "Services industriels",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ELIOR.PA": {
    "statut": "oui",
@@ -2898,7 +2897,7 @@
    "boursorama": true,
    "secteur": "Services d'accueil",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "EXENS.PA": {
    "statut": "oui",
@@ -2916,7 +2915,7 @@
    "boursorama": true,
    "secteur": "Composants électroniques et fabrication",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "AD.AS": {
    "statut": "oui",
@@ -2934,7 +2933,7 @@
    "boursorama": true,
    "secteur": "Vente au détail de produits alimentaires et de première nécessité",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "WKL.AS": {
    "statut": "oui",
@@ -2952,7 +2951,7 @@
    "boursorama": true,
    "secteur": "Logiciels et conseils",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "HEIA.AS": {
    "statut": "oui",
@@ -2970,7 +2969,7 @@
    "boursorama": true,
    "secteur": "Production de produits alimentaires et de tabac",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "UCG.MI": {
    "statut": "oui",
@@ -2988,7 +2987,7 @@
    "boursorama": true,
    "secteur": "Banque",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ENI.MI": {
    "statut": "oui",
@@ -3006,7 +3005,7 @@
    "boursorama": true,
    "secteur": "Prospection et production intégrées de pétrole et de gaz",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ITP.PA": {
    "statut": "oui",
@@ -3024,7 +3023,7 @@
    "boursorama": true,
    "secteur": "Produits ménagers",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "CLARI.PA": {
    "statut": "oui",
@@ -3042,7 +3041,7 @@
    "boursorama": true,
    "secteur": "Services de santé",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "TIT.MI": {
    "statut": "oui",
@@ -3060,7 +3059,7 @@
    "boursorama": true,
    "secteur": "Télécommunications",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "DBV.PA": {
    "statut": "oui",
@@ -3078,7 +3077,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALSEN.PA": {
    "statut": "oui",
@@ -3096,7 +3095,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "NANO.PA": {
    "statut": "oui",
@@ -3114,7 +3113,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "GNFT.PA": {
    "statut": "oui",
@@ -3132,7 +3131,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "VLA.PA": {
    "statut": "oui",
@@ -3150,7 +3149,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALBPS.PA": {
    "statut": "oui",
@@ -3168,7 +3167,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALHPI.PA": {
    "statut": "oui",
@@ -3186,7 +3185,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALMKT.PA": {
    "statut": "oui",
@@ -3204,7 +3203,7 @@
    "boursorama": true,
    "secteur": "Équipement médical",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALTHE.PA": {
    "statut": "oui",
@@ -3222,7 +3221,7 @@
    "boursorama": true,
    "secteur": "Équipement médical",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALAFY.PA": {
    "statut": "oui",
@@ -3240,7 +3239,7 @@
    "boursorama": true,
    "secteur": "Matériaux chimiques, en plastique et en caoutchouc",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALCLS.PA": {
    "statut": "oui",
@@ -3268,8 +3267,7 @@
    "categorie": "petites",
    "boursorama": null,
    "secteur": "Basic Materials",
-   "depuis": "2026-11-23",
-   "non_relu": "2026-12-04"
+   "depuis": "2026-11-23"
   },
   "ALDNE.PA": {
    "statut": "oui",
@@ -3287,7 +3285,7 @@
    "boursorama": true,
    "secteur": "Logiciels et conseils",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALPAT.PA": {
    "statut": "oui",
@@ -3305,7 +3303,7 @@
    "boursorama": true,
    "secteur": "Matériaux chimiques, en plastique et en caoutchouc",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALNFL.PA": {
    "statut": "oui",
@@ -3323,7 +3321,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALCJ.PA": {
    "statut": "oui",
@@ -3341,7 +3339,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALCOX.PA": {
    "statut": "oui",
@@ -3359,7 +3357,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "IVA.PA": {
    "statut": "oui",
@@ -3377,7 +3375,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALMDG.PA": {
    "statut": "oui",
@@ -3395,7 +3393,7 @@
    "boursorama": true,
    "secteur": "Matériel informatique",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALQGC.PA": {
    "statut": "oui",
@@ -3413,7 +3411,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALVAL.PA": {
    "statut": "oui",
@@ -3431,7 +3429,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALNOV.PA": {
    "statut": "oui",
@@ -3449,7 +3447,7 @@
    "boursorama": true,
    "secteur": "Équipement médical",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALBOO.PA": {
    "statut": "oui",
@@ -3467,7 +3465,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALLHB.PA": {
    "statut": "oui",
@@ -3485,7 +3483,7 @@
    "boursorama": true,
    "secteur": "Services d'accueil",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALENT.PA": {
    "statut": "oui",
@@ -3503,7 +3501,7 @@
    "boursorama": true,
    "secteur": "Logiciels et conseils",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALWEC.PA": {
    "statut": "oui",
@@ -3521,7 +3519,7 @@
    "boursorama": true,
    "secteur": "Matériel informatique",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALKAL.PA": {
    "statut": "oui",
@@ -3539,7 +3537,7 @@
    "boursorama": true,
    "secteur": "Logiciels et conseils",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALOKW.PA": {
    "statut": "oui",
@@ -3557,7 +3555,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALLPL.PA": {
    "statut": "oui",
@@ -3575,7 +3573,7 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALHRS.PA": {
    "statut": "oui",
@@ -3593,7 +3591,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALMCE.PA": {
    "statut": "oui",
@@ -3611,21 +3609,22 @@
    "boursorama": true,
    "secteur": null,
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALNXT.PA": {
-   "statut": "doute",
+   "statut": "oui",
    "raisons": [
-    "ISIN inconnu : siège social non vérifié"
+    "vérifié à la main le 2026-12-05 : Nextedia, société anonyme à conseil d'administration, siège social à Puteaux (France), RCS Nanterre 429 699 770 ; le site nextedia.com donne la même adresse (Tour Pacific, 11 Cours Valmy, Puteaux) ; impôt sur les sociétés français ordinaire (pas une foncière)"
    ],
-   "sources": [],
+   "sources": [
+    "https://www.societe.com/societe/nextedia-429699770.html"
+   ],
    "isin": null,
    "nom": "Nextedia",
    "categorie": "petites",
    "boursorama": null,
    "secteur": "Communication Services",
-   "depuis": "2026-11-23",
-   "non_relu": "2026-12-04"
+   "depuis": "2026-12-05"
   },
   "ALVIA.PA": {
    "statut": "oui",
@@ -3643,7 +3642,7 @@
    "boursorama": true,
    "secteur": "Commerces de détail de biens de consommation",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALDLT.PA": {
    "statut": "oui",
@@ -3661,7 +3660,7 @@
    "boursorama": true,
    "secteur": "Biens de consommation",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALSPW.PA": {
    "statut": "oui",
@@ -3679,7 +3678,7 @@
    "boursorama": true,
    "secteur": "Équipement médical",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALUVI.PA": {
    "statut": "oui",
@@ -3697,24 +3696,25 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALEUP.PA": {
-   "statut": "doute",
+   "statut": "oui",
    "raisons": [
     "siège dans l'Union européenne ou l'EEE (ISIN FR)",
-    "Boursorama ne l'indique pas éligible sur cette place de cotation : la banque doit pouvoir l'acheter dans un PEA sur ce marché"
+    "Boursorama : éligible au PEA"
    ],
    "sources": [
-    "règle du siège"
+    "règle du siège",
+    "Boursorama"
    ],
    "isin": "FR001401BHQ6",
    "nom": "Europlasma",
    "categorie": "petites",
-   "boursorama": false,
+   "boursorama": true,
    "secteur": "Produits miniers et minéraux",
-   "depuis": "2026-12-04",
-   "relu": "2026-12-04"
+   "depuis": "2026-12-05",
+   "relu": "2026-12-05"
   },
   "ALVDM.PA": {
    "statut": "oui",
@@ -3732,7 +3732,7 @@
    "boursorama": true,
    "secteur": "Services d'accueil",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALBIO.PA": {
    "statut": "oui",
@@ -3750,7 +3750,7 @@
    "boursorama": true,
    "secteur": "Équipement médical",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALTXC.PA": {
    "statut": "doute",
@@ -3762,9 +3762,8 @@
    "nom": "Texcell",
    "categorie": "petites",
    "boursorama": null,
-   "secteur": "Technology",
-   "depuis": "2026-11-23",
-   "non_relu": "2026-12-04"
+   "secteur": "Industrials",
+   "depuis": "2026-11-23"
   },
   "ALDBT.PA": {
    "statut": "oui",
@@ -3782,7 +3781,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALSAF.PA": {
    "statut": "oui",
@@ -3800,7 +3799,7 @@
    "boursorama": true,
    "secteur": "Équipement médical",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALIMP.PA": {
    "statut": "oui",
@@ -3818,7 +3817,7 @@
    "boursorama": true,
    "secteur": "Équipement médical",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ADOC.PA": {
    "statut": "oui",
@@ -3836,7 +3835,7 @@
    "boursorama": true,
    "secteur": "Produits biopharmaceutiques",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALHEX.PA": {
    "statut": "oui",
@@ -3854,7 +3853,7 @@
    "boursorama": true,
    "secteur": "Commerces de détail divers",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SAB.MC": {
    "statut": "doute",
@@ -3871,7 +3870,7 @@
    "boursorama": false,
    "secteur": "Banque",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "SPM.MI": {
    "statut": "oui",
@@ -3889,7 +3888,7 @@
    "boursorama": true,
    "secteur": "Énergie en amont",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "BMPS.MI": {
    "statut": "oui",
@@ -3907,7 +3906,7 @@
    "boursorama": true,
    "secteur": "Banque",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ENR.DE": {
    "statut": "doute",
@@ -3924,7 +3923,7 @@
    "boursorama": false,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALPHA.AT": {
    "statut": "doute",
@@ -3981,7 +3980,7 @@
    "boursorama": true,
    "secteur": "Énergie en amont",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ATO.PA": {
    "statut": "oui",
@@ -3999,7 +3998,7 @@
    "boursorama": true,
    "secteur": "Logiciels et conseils",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "CRI.PA": {
    "statut": "doute",
@@ -4012,8 +4011,7 @@
    "categorie": "petites",
    "boursorama": null,
    "secteur": "Industrials",
-   "depuis": "2026-11-23",
-   "non_relu": "2026-12-04"
+   "depuis": "2026-11-23"
   },
   "ALLIX.PA": {
    "statut": "oui",
@@ -4031,7 +4029,7 @@
    "boursorama": true,
    "secteur": "Logiciels et conseils",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "EKI.PA": {
    "statut": "oui",
@@ -4049,7 +4047,7 @@
    "boursorama": true,
    "secteur": "Matériel informatique",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALGEN.PA": {
    "statut": "doute",
@@ -4062,8 +4060,7 @@
    "categorie": "petites",
    "boursorama": null,
    "secteur": null,
-   "depuis": "2026-11-23",
-   "non_relu": "2026-12-04"
+   "depuis": "2026-11-23"
   },
   "ALNRG.PA": {
    "statut": "oui",
@@ -4081,7 +4078,7 @@
    "boursorama": true,
    "secteur": "Services publics",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALPRI.PA": {
    "statut": "oui",
@@ -4099,7 +4096,7 @@
    "boursorama": true,
    "secteur": "Services aux entreprises",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALGIL.PA": {
    "statut": "oui",
@@ -4117,7 +4114,7 @@
    "boursorama": true,
    "secteur": "Produits manufacturés",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALSGD.PA": {
    "statut": "oui",
@@ -4135,7 +4132,7 @@
    "boursorama": true,
    "secteur": "Équipement médical",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALMOU.PA": {
    "statut": "oui",
@@ -4153,7 +4150,7 @@
    "boursorama": true,
    "secteur": "Produits manufacturés",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "MLHK.PA": {
    "statut": "oui",
@@ -4171,7 +4168,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALAGO.PA": {
    "statut": "oui",
@@ -4189,7 +4186,7 @@
    "boursorama": true,
    "secteur": "Services publics",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALDEL.PA": {
    "statut": "oui",
@@ -4207,7 +4204,7 @@
    "boursorama": true,
    "secteur": "Véhicules particuliers et pièces détachées",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "ALTUV.PA": {
    "statut": "oui",
@@ -4225,7 +4222,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-04"
+   "relu": "2026-12-05"
   },
   "FR0010298596": {
    "statut": "oui",
@@ -4442,6 +4439,12 @@
    "source": "https://www.rheinmetall.com/Rheinmetall%20Group/Investor%20Relations/Hauptversammlung/2026/4_DE_Satzung_Rheinmetall_AG_090.pdf",
    "date": "2026-12-01",
    "raison": "statuts (version du 09/01/2026), § 1 al. 2 : le siège est à Düsseldorf (Allemagne, Union européenne), société anonyme soumise à l'impôt sur les sociétés"
+  },
+  "ALNXT.PA": {
+   "statut": "oui",
+   "source": "https://www.societe.com/societe/nextedia-429699770.html",
+   "date": "2026-12-05",
+   "raison": "Nextedia, société anonyme à conseil d'administration, siège social à Puteaux (France), RCS Nanterre 429 699 770 ; le site nextedia.com donne la même adresse (Tour Pacific, 11 Cours Valmy, Puteaux) ; impôt sur les sociétés français ordinaire (pas une foncière)"
   }
  }
 }

@@ -710,6 +710,14 @@ def commit_sans_decision(agent, message, chemins, decisions):
     return not any(i in decisions for i in ID_DECISION.findall(message))
 
 
+def age_eligibilite(e, maintenant):
+    """Âge en jours du contrôle d'éligibilité (clé `jour`) ; 99 si la date est illisible (D-20261205-1)."""
+    try:
+        return (maintenant.date() - datetime.fromisoformat(e.get("jour", "")).date()).days
+    except ValueError:
+        return 99
+
+
 def c_eligibilite(maintenant):
     """Contrôle quotidien de l'éligibilité au PEA (D-20261123-5) : data/eligibilite.json du jour ou de la
     veille, un statut pour chaque titre suivi. Un titre « non » encore suivi est une alerte : le chef le retire
@@ -725,12 +733,10 @@ def c_eligibilite(maintenant):
         return controle("eligibilite", titre, "alerte", "data/eligibilite.json absent : lancer scripts/eligibilite.py "
                         "(agent de nuit)")
     al = []
-    try:
-        age = (maintenant.date() - datetime.fromisoformat(e.get("jour", "")).date()).days
-    except ValueError:
-        age = 99
-    if age > 1:
-        al.append(f"contrôle vieux de {age} jours (dernier : {e.get('jour')}) : l'agent de nuit lance scripts/eligibilite.py")
+    age = age_eligibilite(e, maintenant)
+    if age > 0:
+        al.append(f"éligibilité non relancée cette nuit (dernier contrôle : {e.get('jour')}, {age} jour(s)) : "
+                  "l'agent de nuit lance scripts/eligibilite.py")
     suivis = [m["ticker"] for m in eligibilite.titres_suivis(json.loads(lire(RACINE / "univers.json") or "{}"))]
     statut = {t: (e["titres"].get(t) or {}).get("statut") for t in suivis}
     manquants = [t for t, s in statut.items() if not s]

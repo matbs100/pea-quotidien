@@ -5,6 +5,10 @@ tags: [pea, agent, apprentissage]
 
 Du plus récent au plus ancien. Chaque entrée commence par `## AAAA-MM-JJ · titre` : la fiche du jour affiche la plus récente.
 
+## 2026-12-05 · Alerte quand l'éligibilité n'a pas été relancée (Nuit, D-20261205-1)
+
+Le contrôle quotidien de l'éligibilité au PEA passe à l'orange dès que son dernier passage n'est pas celui du jour (avant : seulement après plus d'un jour). Aucun changement sur la page du site. Source d'inspiration : constat du vérificateur du 4 décembre (contrôle vert avec les données de la veille), idée n° 111.
+
 ## 2026-12-04 · Sommaire des fiches d'ETF (Nuit, D-20261204-1)
 
 En haut de la fiche d'un ETF, des puces « Performances », « Frais » et « Risque » permettent de sauter directement à la partie voulue, surtout utile au téléphone. Rien n'est retiré. Source d'inspiration : étude design du 01/12, idée n° 107 (décision D-20261204-1).

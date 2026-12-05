@@ -47,6 +47,7 @@ Ce dossier fait partie du dépôt GitHub, et il arrive dans Obsidian avec la fic
 - Il n'exécute jamais de code téléchargé.
 
 ## Journaux
+- [2026-12-05](journal/2026-12-05.md) : presse du 04/12 (CAC 8 347,40), éligibilité 242 oui, alerte « éligibilité non relancée » (D-20261205-1)
 - [2026-12-04](journal/2026-12-04.md) : PEA (18,6 %), presse du 03/12, sommaire des fiches d'ETF (D-20261204-1)
 - [2026-12-03](journal/2026-12-03.md) : esthétique, presse du 02/12, mot d'aide « petit prix » (D-20261203-1)
 - [2026-12-02](journal/2026-12-02.md) : indicateurs (arXiv), presse du 01/12, DTE.DE et FGR.PA bloqués, aucun code changé

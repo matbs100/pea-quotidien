@@ -1648,6 +1648,17 @@ def eligibilite_pea():
 
 
 @test
+def age_eligibilite_controle():
+    """D-20261205-1 : le contrôle d'éligibilité est orange dès que `jour` n'est pas celui du jour."""
+    import controle as c
+    from datetime import datetime as dt
+    m = dt(2026, 12, 5, 5, 0)
+    assert c.age_eligibilite({"jour": "2026-12-05"}, m) == 0
+    assert c.age_eligibilite({"jour": "2026-12-04"}, m) == 1
+    assert c.age_eligibilite({}, m) == 99 and c.age_eligibilite({"jour": "x"}, m) == 99
+
+
+@test
 def glossaire_phrase_resume():
     """D-20261124-2 : « indice » et « clôture » de la phrase-résumé sont des boutons expliqués au toucher ; le texte visible ne change pas."""
     modele = (SCRIPTS / "modele.html").read_text(encoding="utf-8")
