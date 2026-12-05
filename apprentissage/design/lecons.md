@@ -35,6 +35,8 @@ Une leçon par ligne, datée, 60 lignes au plus. Relue chaque nuit avant de trav
 - 2026-12-03 · Nuit sans changement ; installer d'emblée playwright==1.63.0. Études (c), (a), (d) à faire en premier demain.
 - 2026-12-04 · Nuit sans changement ; étude (c) enfin faite (accent unique, titres en questions). Études (a) GitHub et (d) Shopify à faire demain.
 
+- 2026-12-05 · Nuit sans changement ; (a) GitHub : dépôt hors sujet, vérifier la description avant ; lire un script avant de le lancer (eligibilite.py écrit dans data/). (d) Shopify, (b) à faire demain.
+
 ## Ce qui a été annulé, et pourquoi
 
 ## Erreurs à ne plus refaire
