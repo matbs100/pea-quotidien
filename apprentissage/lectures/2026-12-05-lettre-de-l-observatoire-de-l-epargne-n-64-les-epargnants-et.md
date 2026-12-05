@@ -6,7 +6,7 @@ url: https://www.amf-france.org/sites/institutionnel/files/private/2025-12/lettr
 publie_le: 2025-12
 lu_le: 2026-12-05
 lu_par: nuit
-statut: ⏳ à vérifier
+statut: ✅ relue le 2026-12-05
 ---
 # 📄 Lettre de l'Observatoire de l'épargne n° 64 : les épargnants et l'intelligence artificielle
 
@@ -27,4 +27,4 @@ Cette lettre de quatre pages présente la 9e édition du Baromètre de l'AMF sur
 - Rien d'autre pour la fiche.
 
 ## Vérification du chef
-- (le chef relit : le lien ouvre bien ce PDF, le résumé est fidèle, rien n'est copié)
+- ✅ 05/12 (extrait de recherche du site amf-france.org, PDF non ouvert en entier) : le lien est bien la lettre n° 64 ; 11 % (13 % hommes, 9 % femmes), 6 % réseaux sociaux, 4 % influenceurs, 19 % des moins de 35 ans recoupés. ❔ non revérifiés : 44 %, 32 % (ETF), 37 %. Résumé en mots propres, rien de copié.

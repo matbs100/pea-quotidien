@@ -232,5 +232,17 @@
   "jour": "2026-12-01",
   "preuve": "Boursorama (extrait de recherche) : Implanet ALIMP à 0,15 € le 01/12/2026 à 17 h 35, +27,99 %, veille 0,1172 €, volume environ 801 000 ; abcbourse : même clôture 0,15. Les trois sources de la fiche donnent 0,15 ; titre à 0,15 € (mouvement de petit prix, pas une division d'action).",
   "le": "2026-12-02"
+ },
+ {
+  "alerte": "IBE.MC : 23.82 dans la fiche, 18.04 sur Boursorama",
+  "jour": "2026-12-04",
+  "preuve": "Page Boursorama FF55-IBE rouverte le 05/12 : titre « IBERDROLA Cours Action IBE, Cotation Bourse Sibe », 18,04, même valeur que le 17/11 et le 14/11 (page de la place « Sibe » sans cotation) ; la fiche du 04/12 donne Yahoo 23,82 et FT 23,82 (champ sources), historique.csv 23,71 la veille : seules deux sources datées s'accordent, la page Sibe est figée.",
+  "le": "2026-12-05"
+ },
+ {
+  "alerte": "amélioration du code sans décision du journal",
+  "jour": "6723a0b",
+  "preuve": "git show 6723a0b : le message porte [D-20261205-1] (tronqué à 50 caractères dans l'alerte) ; la ligne D-20261205-1 est maintenant dans pilotage/decisions.md, ajoutée par le chef car la nuit n'a pas le droit d'écrire dans pilotage/.",
+  "le": "2026-12-05"
  }
 ]

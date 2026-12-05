@@ -1,15 +1,15 @@
 {
- "genere_le": "2026-12-04T12:35+01:00",
- "fiche": "2026-12-04 (ouverture)",
+ "genere_le": "2026-12-05T05:16+01:00",
+ "fiche": "2026-12-04 (cloture)",
  "lieu": "cloud",
- "etat": "orange",
- "resume": "À surveiller. 69/69 tests, 37/37 liens valides, site à jour. Points à voir : cohérence des données, méthode de décision.",
+ "etat": "vert",
+ "resume": "Tout est en ordre. 71/71 tests, 8/8 prix revérifiés, 37/37 liens valides, site à jour.",
  "controles": [
   {
    "nom": "tests",
    "titre": "Tests garde-fous",
    "niveau": "ok",
-   "resume": "69/69 tests réussis",
+   "resume": "71/71 tests réussis",
    "details": [
     "• nouvelles dépendances à justifier dans le journal : pypdf",
     "• Playwright absent : glissement tactile non exécuté"
@@ -21,64 +21,52 @@
    "niveau": "ok",
    "resume": "la dernière fiche est bien celle attendue",
    "details": [
-    "dernière fiche : 2026-12-04 (ouverture), générée le 2026-12-04T09:19+01:00",
-    "fiche attendue à cette heure : 2026-12-04 (ouverture)"
+    "dernière fiche : 2026-12-04 (cloture), générée le 2026-12-04T17:59+01:00",
+    "fiche attendue à cette heure : 2026-12-04 (cloture)"
    ]
   },
   {
    "nom": "donnees",
    "titre": "Cohérence des données",
-   "niveau": "alerte",
-   "resume": "59 cours examinés, 0 problème(s), 13 alerte(s) ; entre sources : 73 confirmés, 2 écart(s)",
-   "details": [
-    "UTI.PA : cours daté du 2026-12-02, pas du 2026-12-04",
-    "HLT.PA : cours daté du 2026-12-02, pas du 2026-12-04",
-    "PINR.PA : cours daté du 2026-12-02, pas du 2026-12-04",
-    "EUROB.AT : cours daté du 2026-12-02, pas du 2026-12-04",
-    "CD8.PA : cours daté du 2026-12-02, pas du 2026-12-04",
-    "INS.PA : cours daté du 2026-12-02, pas du 2026-12-04",
-    "PLEM.PA : cours daté du 2026-12-02, pas du 2026-12-04",
-    "TRV.PA : cours daté du 2026-12-02, pas du 2026-12-04",
-    "PCEU.PA : cours daté du 2026-12-02, pas du 2026-12-04",
-    "EUROB.AT : cours daté du 2026-12-02, pas du 2026-12-04",
-    "DCAM.PA : cours daté du 2026-12-02, pas du 2026-12-04",
-    "WPEA.PA : cours daté du 2026-12-02, pas du 2026-12-04",
-    "OBLI.PA : cours daté du 2026-12-02, pas du 2026-12-04"
-   ]
+   "niveau": "ok",
+   "resume": "59 cours examinés, 0 problème(s), 0 alerte(s) ; entre sources : 76 confirmés, 0 écart(s)",
+   "details": []
   },
   {
    "nom": "analyse",
    "titre": "Analyse du jour",
    "niveau": "ok",
-   "resume": "315 mots, 0 remarque(s)",
+   "resume": "292 mots, 0 remarque(s)",
    "details": []
   },
   {
    "nom": "page",
    "titre": "Page du dépôt (docs/index.html)",
    "niveau": "ok",
-   "resume": "régénérée avec la fiche du 2026-12-04 (ouverture)",
+   "resume": "régénérée avec la fiche du 2026-12-04 (cloture)",
    "details": []
   },
   {
    "nom": "prix",
    "titre": "Prix revérifiés après coup",
-   "niveau": "non_verifiable",
-   "resume": "une séance a eu lieu depuis la fiche : rien de comparable",
-   "details": []
+   "niveau": "ok",
+   "resume": "8/8 prix identiques sur Boursorama (1 écart(s) vérifié(s))",
+   "details": [
+    "✔ vérifié par le chef le 2026-12-05 : IBE.MC : 23.82 dans la fiche, 18.04 sur Boursorama — Page Boursorama FF55-IBE rouverte le 05/12 : titre « IBERDROLA Cours Action IBE, Cotation Bourse Sibe », 18,04, même valeur que le 17/11 et le 14/11 (page de la place « Sibe » sans cotation) ; la fiche du 04/12 donne Yahoo 23,82 et FT 23,82 (champ sources), historique.csv 23,71 la veille : seules deux sources datées s'accordent, la page Sibe est figée."
+   ]
   },
   {
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "37/37 liens valides sur 8 titres, 6 non ouverts (robots.txt), 1 injoignables d'ici",
+   "resume": "37/37 liens valides sur 8 titres, 5 non ouverts (robots.txt)",
    "details": []
   },
   {
    "nom": "site",
    "titre": "Site en ligne",
    "niveau": "ok",
-   "resume": "le site affiche la fiche du 2026-12-04 (ouverture)",
+   "resume": "le site affiche la fiche du 2026-12-04 (cloture)",
    "details": []
   },
   {
@@ -87,7 +75,7 @@
    "niveau": "ok",
    "resume": "tout est documenté et rangé",
    "details": [
-    "72 connaissance(s) en attente de vérification (⏳)",
+    "76 connaissance(s) en attente de vérification (⏳)",
     "13 connaissance(s) non vérifiable(s) (❔)"
    ]
   },
@@ -95,22 +83,24 @@
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "14 commit(s), 0 problème(s), 0 alerte(s)",
+   "resume": "16 commit(s), 0 problème(s), 0 alerte(s)",
    "details": [
+    "2ed2964 [code] Code : gain de l'idée n° 114 corrigé (2,55) [correctif]",
+    "19200eb [code] Code : rapport du 2026-12-05 (orange) ; alerte numéros d'idée en doubl",
+    "6723a0b [nuit] Amélioration : alerte éligibilité non relancée cette nuit [D-20261205-",
+    "59a045c [design] Design : étude du 2026-12-05",
+    "032344e [fiche] Matin PEA 2026-12-04 (cloture) : notification à renvoyer",
+    "75fe627 [fiche] Matin PEA 2026-12-04 (cloture)",
+    "5bf6b3d [chef] Chef : vérification des journaux du 2026-12-04, 16 h 30 (35 confirmées",
+    "bf3bb02 [journaux] Journaux : collecte du 2026-12-04, 16 h (625 articles, 21 journaux)",
+    "8b173c5 [chef] Chef : passage de mi-journée du 2026-12-04 (orange)",
     "0c82c39 [fiche] Matin PEA 2026-12-04 (ouverture)",
     "b92a89d [chef] Chef : vérification des journaux du 2026-12-04, 8 h 30 (25 confirmées,",
     "1773549 [journaux] Journaux : collecte du 2026-12-04, 8 h (394 articles, 20 journaux)",
     "16feb86 [chef] Chef : rapport du 2026-12-04 (orange)",
     "f54e7bb [code] Code : rapport du 2026-12-04 (orange) ; contrôle : étape en cours affi",
     "bf32846 [nuit] Amélioration : sommaire des fiches d'ETF [D-20261204-1]",
-    "e75bb6e [design] Design : étude du 2026-12-04",
-    "99c084d [fiche] Matin PEA 2026-12-03 (cloture)",
-    "ad2bc5c [chef] Chef : vérification des journaux du 2026-12-03, 16 h 30 (34 confirmées",
-    "333db6b [journaux] Journaux : collecte du 2026-12-03, 16 h (606 articles, 21 journaux)",
-    "d0ebeed [chef] Chef : passage de mi-journée du 2026-12-03 (orange)",
-    "a6d6068 [fiche] Matin PEA 2026-12-03 (ouverture)",
-    "3fe23ab [chef] Chef : vérification des journaux du 2026-12-03, 8 h 30 (23 confirmées,",
-    "0e29973 [journaux] Journaux : collecte du 2026-12-03, 8 h (392 articles, 20 journaux) ; s"
+    "e75bb6e [design] Design : étude du 2026-12-04"
    ]
   },
   {
@@ -125,17 +115,15 @@
   {
    "nom": "decisions",
    "titre": "Méthode de décision",
-   "niveau": "alerte",
-   "resume": "88 décisions, 5 à réaliser, 1 point(s) à voir",
-   "details": [
-    "bilan à faire : D-20261201-1 (n° 96 · Contrôle `idees_doublons` : signale une id)"
-   ]
+   "niveau": "ok",
+   "resume": "92 décisions, 5 à réaliser, 0 point(s) à voir",
+   "details": []
   },
   {
    "nom": "lectures",
    "titre": "Lectures des agents (PDF de sources vérifiées)",
    "niveau": "ok",
-   "resume": "22 lecture(s), 0 à relire par le chef, 0 point(s) à voir",
+   "resume": "23 lecture(s), 0 à relire par le chef, 0 point(s) à voir",
    "details": []
   },
   {
@@ -151,9 +139,9 @@
    "nom": "eligibilite",
    "titre": "Éligibilité au PEA (contrôle quotidien)",
    "niveau": "ok",
-   "resume": "241 oui, 14 à vérifier, 0 non ; contrôle du 2026-12-04 (232 pages Boursorama lues)",
+   "resume": "243 oui, 12 à vérifier, 0 non ; contrôle du 2026-12-05 (232 pages Boursorama lues)",
    "details": [
-    "14 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : FGR.PA, DTE.DE, NOKIA.HE, ALEO2.PA, ALNXT.PA, ALEUP.PA, ALTXC.PA, SAB.MC, ENR.DE, ALPHA.AT"
+    "12 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : FGR.PA, DTE.DE, NOKIA.HE, ALEO2.PA, ALTXC.PA, SAB.MC, ENR.DE, ALPHA.AT, EUROB.AT, ETE.AT"
    ]
   }
  ]
