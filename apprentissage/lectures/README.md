@@ -8,7 +8,8 @@ Ce fichier est refait par `python scripts/lectures.py index`.
 
 | Lu le | Fiche de lecture | Organisme | Document | Statut |
 |---|---|---|---|---|
-| 2026-12-05 | [[2026-12-05-lettre-de-l-observatoire-de-l-epargne-n-64-les-epargnants-et\|Lettre de l'Observatoire de l'épargne n° 64 : les épargnants et l'intelligence artificielle]] | AMF | [PDF](https://www.amf-france.org/sites/institutionnel/files/private/2025-12/lettre-de-lobservatoire-de-lepargne-n-64.pdf) | ⏳ à vérifier |
+| 2026-12-06 | [[2026-12-06-stoxx-index-methodology-guide-portfolio-based-indices-aout-2\|STOXX Index Methodology Guide (portfolio based indices), août 2024]] | STOXX | [PDF](https://www.stoxx.com/document/News/2024/August/stoxx_index_guide_4518232612.pdf) | ⏳ à vérifier |
+| 2026-12-05 | [[2026-12-05-lettre-de-l-observatoire-de-l-epargne-n-64-les-epargnants-et\|Lettre de l'Observatoire de l'épargne n° 64 : les épargnants et l'intelligence artificielle]] | AMF | [PDF](https://www.amf-france.org/sites/institutionnel/files/private/2025-12/lettre-de-lobservatoire-de-lepargne-n-64.pdf) | ✅ relue le 2026-12-05 |
 | 2026-12-02 | [[2026-12-02-do-candlestick-charts-suffice-the-incremental-economic-value\|Do Candlestick Charts Suffice? The Incremental Economic Value of Technical Indicators in Stock Return Prediction]] | arXiv (Liu et Zheng) | [PDF](https://arxiv.org/pdf/2611.30584) | ✅ relue le 2026-12-02 |
 | 2026-12-01 | [[2026-12-01-economic-bulletin-numero-6-2026\|Economic Bulletin, numéro 6 / 2026]] | Banque centrale européenne | [PDF](https://www.ecb.europa.eu/pub/pdf/ecbu/eb202606.en.pdf) | ✅ relue le 2026-12-01 |
 | 2026-11-29 | [[2026-11-29-the-gt-score-a-robust-objective-function-for-reducing-overfi\|The GT-Score: A Robust Objective Function for Reducing Overfitting in Data-Driven Trading Strategies]] | arXiv (q-fin.ST), Sheppert | [PDF](https://arxiv.org/pdf/2602.00080) | ✅ relue le 2026-11-29 (chiffres ❔ en partie) |
