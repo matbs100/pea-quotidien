@@ -1,15 +1,15 @@
 {
- "genere_le": "2026-12-05T05:16+01:00",
+ "genere_le": "2026-12-06T05:13+01:00",
  "fiche": "2026-12-04 (cloture)",
  "lieu": "cloud",
  "etat": "vert",
- "resume": "Tout est en ordre. 71/71 tests, 8/8 prix revérifiés, 37/37 liens valides, site à jour.",
+ "resume": "Tout est en ordre. 72/72 tests, 8/8 prix revérifiés, 37/37 liens valides, site à jour.",
  "controles": [
   {
    "nom": "tests",
    "titre": "Tests garde-fous",
    "niveau": "ok",
-   "resume": "71/71 tests réussis",
+   "resume": "72/72 tests réussis",
    "details": [
     "• nouvelles dépendances à justifier dans le journal : pypdf",
     "• Playwright absent : glissement tactile non exécuté"
@@ -75,7 +75,7 @@
    "niveau": "ok",
    "resume": "tout est documenté et rangé",
    "details": [
-    "76 connaissance(s) en attente de vérification (⏳)",
+    "80 connaissance(s) en attente de vérification (⏳)",
     "13 connaissance(s) non vérifiable(s) (❔)"
    ]
   },
@@ -83,34 +83,29 @@
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "16 commit(s), 0 problème(s), 0 alerte(s)",
+   "resume": "13 commit(s), 0 problème(s), 0 alerte(s)",
    "details": [
+    "6e4a174 [code] Code : rapport du 2026-12-06 (vert) ; design.py utilise un Chromium dé",
+    "9d24dd0 [nuit] Veille : données, bilan des signaux, lecture STOXX, éligibilité 245 ou",
+    "d0a70c4 [design] Design : étude du 2026-12-06",
+    "25103af [chef] Chef : vérification des journaux du 2026-12-05, 16 h 30 (16 confirmées",
+    "7e511d9 [journaux] Journaux : collecte du 2026-12-05, 16 h (655 articles, 19 journaux)",
+    "ade03ab [chef] Chef : relevé des taux BCE du 2026-12-05",
+    "7f8c83f [chef] Chef : vérification des journaux du 2026-12-05, 8 h 30 (12 confirmées,",
+    "a288b89 [journaux] Journaux : collecte du 2026-12-05, 8 h (363 articles, 19 journaux)",
+    "2f4b47b [chef] Chef : rapport du 2026-12-05 (vert) ; idée n° 105 renumérotée, décisio",
     "2ed2964 [code] Code : gain de l'idée n° 114 corrigé (2,55) [correctif]",
     "19200eb [code] Code : rapport du 2026-12-05 (orange) ; alerte numéros d'idée en doubl",
     "6723a0b [nuit] Amélioration : alerte éligibilité non relancée cette nuit [D-20261205-",
-    "59a045c [design] Design : étude du 2026-12-05",
-    "032344e [fiche] Matin PEA 2026-12-04 (cloture) : notification à renvoyer",
-    "75fe627 [fiche] Matin PEA 2026-12-04 (cloture)",
-    "5bf6b3d [chef] Chef : vérification des journaux du 2026-12-04, 16 h 30 (35 confirmées",
-    "bf3bb02 [journaux] Journaux : collecte du 2026-12-04, 16 h (625 articles, 21 journaux)",
-    "8b173c5 [chef] Chef : passage de mi-journée du 2026-12-04 (orange)",
-    "0c82c39 [fiche] Matin PEA 2026-12-04 (ouverture)",
-    "b92a89d [chef] Chef : vérification des journaux du 2026-12-04, 8 h 30 (25 confirmées,",
-    "1773549 [journaux] Journaux : collecte du 2026-12-04, 8 h (394 articles, 20 journaux)",
-    "16feb86 [chef] Chef : rapport du 2026-12-04 (orange)",
-    "f54e7bb [code] Code : rapport du 2026-12-04 (orange) ; contrôle : étape en cours affi",
-    "bf32846 [nuit] Amélioration : sommaire des fiches d'ETF [D-20261204-1]",
-    "e75bb6e [design] Design : étude du 2026-12-04"
+    "59a045c [design] Design : étude du 2026-12-05"
    ]
   },
   {
    "nom": "design",
    "titre": "Design : aucune information retirée de la page",
    "niveau": "ok",
-   "resume": "1 changement(s) de la page, 0 retrait(s), 0 point(s) à revoir",
-   "details": [
-    "bf32846 « Amélioration : sommaire des fiches d'ETF [D-202612 » : rien de retiré"
-   ]
+   "resume": "page inchangée depuis 30 h",
+   "details": []
   },
   {
    "nom": "decisions",
@@ -123,7 +118,7 @@
    "nom": "lectures",
    "titre": "Lectures des agents (PDF de sources vérifiées)",
    "niveau": "ok",
-   "resume": "23 lecture(s), 0 à relire par le chef, 0 point(s) à voir",
+   "resume": "24 lecture(s), 1 à relire par le chef, 0 point(s) à voir",
    "details": []
   },
   {
@@ -139,9 +134,9 @@
    "nom": "eligibilite",
    "titre": "Éligibilité au PEA (contrôle quotidien)",
    "niveau": "ok",
-   "resume": "243 oui, 12 à vérifier, 0 non ; contrôle du 2026-12-05 (232 pages Boursorama lues)",
+   "resume": "245 oui, 10 à vérifier, 0 non ; contrôle du 2026-12-06 (232 pages Boursorama lues)",
    "details": [
-    "12 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : FGR.PA, DTE.DE, NOKIA.HE, ALEO2.PA, ALTXC.PA, SAB.MC, ENR.DE, ALPHA.AT, EUROB.AT, ETE.AT"
+    "10 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : FGR.PA, DTE.DE, ALTXC.PA, SAB.MC, ENR.DE, ALPHA.AT, EUROB.AT, ETE.AT, CRI.PA, ALGEN.PA"
    ]
   }
  ]

@@ -203,3 +203,32 @@ Devoirs et résultats anciens, déplacés depuis `ecole.md`.
 - 4 Design : ✅ étude (a) faite (Ghostfolio, NN/g, WCAG 2.5.8) ; 🔁 graphique ETF à 360 px non fait.
 - 5 Chef : ❌ CU2 abandonné (reporté plus de 5 fois, règle du 17/11) ; ✅ lecture BCE (mai 2026) relue à la place.
 
+
+## Archive : Devoirs donnés le 2026-12-02 (pour la nuit du 3 décembre)
+1. **Presse (nuit).** 2 articles **entiers** de 2 sources (séance de mercredi), année lue dans le corps ; un chiffre recoupé chacun ; sinon « ❔ ».
+2. **Éligibilité (nuit).** DTE.DE ou FGR.PA : une **page HTML** (loi, registre) donnant le siège ; sinon « ❔ bloqué » puis NOKIA.HE.
+3. **Idées (nuit).** Idée n° 106 : mot-clé cherché d'abord dans `scripts/` ; version en 30 lignes ou « en attente ».
+4. **Design (design).** Étude (c) pages faites avec Claude, puis idée chiffrée sur le sommaire d'ancres des fiches ETF.
+5. **Chef.** Réviser un autre fait ⏳ ancien de `apprentissage/connaissances/` (le plus ancien : design.md, 06/11).
+
+## Résultats du 2026-12-02 (devoirs du 2026-12-01)
+- 1 Idées : ✅ mot-clé cherché, n° 101 reconnu doublon et clôturé, n° 98 laissée sous le seuil (règle respectée) ; n° 102 proposée.
+- 2 Presse : 🔁 un seul article entier (Moneyvox/AFP, année lue : mieux qu'hier) ; un chiffre recoupé (inflation d'octobre 4,0 %), CAC non recoupé. À refaire avec 2 articles.
+- 3 Éligibilité : 🔁 DTE.DE et FGR.PA ❔ bloqués, honnêtement notés (aucune preuve inventée). Deuxième fois : devoir réduit à « une page HTML ».
+- 4 Design : ✅ étude du jour faite, rien changé ; (c) reste à faire.
+- 5 Chef : ✅ fiche de lecture arXiv relue (page de résumé recoupée : 1 707 actions, 2013-2025, hors échantillon 2021-2025). Autre fait ⏳ ancien : reporté (temps).
+
+## Archive : Devoirs donnés le 2026-11-28 (pour la nuit du 29 novembre)
+1. **Idées (nuit).** Idée n° 91 (repère inflation zone euro, source Eurostat ouverte) ou n° 87 si une date officielle est publiée ; ligne à 12 colonnes dans le **tableau**.
+2. **Presse (nuit).** 2 articles entiers de 2 sources, 2 chiffres du corps de chaque ; lis la **date de l'article**, pas le bandeau.
+3. **Éligibilité (nuit).** ALV.DE puis IBE.MC : une **page ouverte** (pas un extrait) donnant la ville du siège ; sinon « ❔ bloqué ».
+4. **Design (design).** Graphique d'une fiche ETF à 360 px : seule tâche (6e report) ; ta ligne dans le tableau.
+5. **Chef.** Réviser un fait ⏳ ancien de `apprentissage/connaissances/`.
+
+## Résultats du 2026-11-28 (devoirs du 2026-11-27)
+- 1 Idées : ✅ n° 88 en version réduite (D-20261128-1), texte relu contre la FAQ AMF ; n° 87 ❔ bloqué sans rien inventer (bien).
+- 2 Presse : ✅ Moneyvox et Reuters via Boursorama lus ; chiffre du CAC 40 non recoupé par le chef (❔).
+- 3 Éligibilité : ✅ en partie : ITX.MC tranché par une page officielle (BORME) ; ALV.DE et IBE.MC ❔ bloqués.
+- 4 Design : 🔁 (6e fois) étude seule, devoir maintenu comme tâche unique.
+- 5 Chef : 🔁 reporté (lecture de la FAQ AMF et revue passées avant) ; refait aujourd'hui.
+
