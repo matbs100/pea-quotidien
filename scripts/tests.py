@@ -1648,6 +1648,15 @@ def eligibilite_pea():
 
 
 @test
+def chemins_chromium_design():
+    """Idée n° 112 : design.py essaie un Chromium déjà installé, variable d'abord, seulement s'il existe."""
+    import design as g
+    ok = {"/opt/pw-browsers/chromium", "/x/mon-chromium"}.__contains__
+    assert g.chemins_chromium({"CHROMIUM_PATH": "/x/mon-chromium"}, ok) == ["/x/mon-chromium", "/opt/pw-browsers/chromium"]
+    assert g.chemins_chromium({}, lambda c: False) == []
+
+
+@test
 def idees_numeros_doubles_controle():
     """D-20261205-2 (n° 109) : deux idées de même numéro sont signalées, pas les numéros uniques."""
     import controle as c

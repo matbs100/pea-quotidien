@@ -16,6 +16,7 @@ Un retrait volontaire (élément déplacé ou renommé) se déclare dans pilotag
 Il n'est accepté que si l'élément « nouveau » existe bien après le changement.
 """
 import json
+import os
 import re
 import subprocess
 import sys
@@ -172,6 +173,29 @@ def comparer_modeles(avant, apres, commit="", cles=None):
     return niveau, lignes
 
 
+def chemins_chromium(env=None, existe=None):
+    """Chemins d'un Chromium déjà installé, à essayer si le navigateur de Playwright manque (idée n° 112).
+    Variable CHROMIUM_PATH d'abord, puis les emplacements usuels ; seuls ceux qui existent sont rendus."""
+    env = os.environ if env is None else env
+    existe = existe or os.path.exists
+    bruts = [env.get("CHROMIUM_PATH", ""), "/opt/pw-browsers/chromium", "/usr/bin/chromium", "/usr/bin/chromium-browser",
+             "/usr/bin/google-chrome"]
+    return [c for c in bruts if c and existe(c)]
+
+
+def lancer_chromium(p):
+    """Lance le Chromium de Playwright ; s'il manque, essaie un Chromium déjà présent (sans bac à sable)."""
+    try:
+        return p.chromium.launch()
+    except Exception as e:
+        for chemin in chemins_chromium():
+            try:
+                return p.chromium.launch(executable_path=chemin, args=["--no-sandbox"])
+            except Exception:
+                continue
+        raise e
+
+
 def rendre(avant, apres, jour=None, dossier="/tmp/design"):
     """Construit les deux pages avec les mêmes données ; avec Playwright, captures et textes affichés."""
     sys.path.insert(0, str(RACINE / "scripts"))
@@ -192,7 +216,7 @@ def rendre(avant, apres, jour=None, dossier="/tmp/design"):
                             "(python3 -m pip install playwright && python3 -m playwright install --with-deps chromium)"]
     textes = {}
     with sync_playwright() as p:
-        nav = p.chromium.launch()
+        nav = lancer_chromium(p)
         for nom, page_html in pages.items():
             for appareil, (l, h) in (("telephone", (390, 844)), ("ordinateur", (1280, 900))):
                 pg = nav.new_page(viewport={"width": l, "height": h})

@@ -443,6 +443,8 @@ Usage : `python3 scripts/design.py inventaire [REF]`, `comparer AVANT [APRES]` (
 | Fonction | Rôle |
 |---|---|
 | `git(*args)` | commande Git dans le dépôt, texte de sortie |
+| `chemins_chromium(env, existe)` | chemins d'un Chromium déjà installé (variable `CHROMIUM_PATH`, `/opt/pw-browsers/chromium`, `/usr/bin/...`), ceux qui existent seulement (idée n° 112) |
+| `lancer_chromium(p)` | lance le Chromium de Playwright ; s'il manque, essaie ces chemins avec `--no-sandbox`, sinon relève l'erreur d'origine |
 | `lire_modele(ref)` | `scripts/modele.html` du fichier de travail, ou d'un commit (`git show`) |
 | `texte_visible(fragment)` | morceaux de texte visibles d'un fragment HTML (sans scripts ni styles) |
 | `cles_des_donnees()` | noms des champs des données de la dernière fiche, plus ceux ajoutés par `rendu.py` |
