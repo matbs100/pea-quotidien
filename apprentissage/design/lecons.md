@@ -37,6 +37,8 @@ Une leçon par ligne, datée, 60 lignes au plus. Relue chaque nuit avant de trav
 
 - 2026-12-05 · Nuit sans changement ; (a) GitHub : dépôt hors sujet, vérifier la description avant ; lire un script avant de le lancer (eligibilite.py écrit dans data/). (d) Shopify, (b) à faire demain.
 
+- 2026-12-06 · Nuit sans changement ; Shopify : adresse devinée = 404 de nouveau, ne lire que des adresses vues en recherche. (c), (a) à faire demain.
+
 ## Ce qui a été annulé, et pourquoi
 
 ## Erreurs à ne plus refaire
