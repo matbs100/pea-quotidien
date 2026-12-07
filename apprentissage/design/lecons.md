@@ -39,6 +39,8 @@ Une leçon par ligne, datée, 60 lignes au plus. Relue chaque nuit avant de trav
 
 - 2026-12-06 · Nuit sans changement ; Shopify : adresse devinée = 404 de nouveau, ne lire que des adresses vues en recherche. (c), (a) à faire demain.
 
+- 2026-12-07 · Nuit sans changement ; études (a) GitHub et (b) AdminLTE faites sur liens vus en recherche (pas de 404). (c) pages Claude et (d) Shopify à faire demain.
+
 ## Ce qui a été annulé, et pourquoi
 
 ## Erreurs à ne plus refaire
