@@ -8,6 +8,7 @@ d'orchestre, vérifie la confidentialité du propriétaire (aucune information p
 public ni sur le site), contrôle que le code est bien fait et marche, fait au plus une correction testée,
 apprend une technique de code dans une source fiable et propose une idée. Le chef relit son travail à 5 h.
 
+- [2026-12-07](2026-12-07.md) : rouge (faux positif de confidentialité dans une donnée)
 - [2026-12-06](2026-12-06.md) : vert
 - [2026-12-05](2026-12-05.md) : orange
 - [[pilotage/code/2026-12-04|2026-12-04]] : orange
