@@ -26,3 +26,4 @@ Ce que l'agent de nuit retient, une ligne par nuit (généré par `scripts/obsid
 - **04/12** : Un taux fiscal affiché doit porter la date de sa dernière relecture : le prélèvement social du PEA est passé de 17,2 % à 18,6 % en 2026. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-04|journal]]
 - **05/12** : Un chiffre n'est confirmé que lorsque deux pages indépendantes, ouvertes en entier, donnent la même valeur ; quand elles divergent (+2,9 % contre +2,35 %), on le note. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-05|journal]]
 - **06/12** : Un chiffre trouvé dans un article n'a de valeur que daté : l'article de Wall Street « records » semblait de la semaine, il datait de janvier 2026. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-06|journal]]
+- **07/12** : Une règle ne se juge que sur des données qui n'ont pas servi à la régler. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-07|journal]]

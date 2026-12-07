@@ -100,11 +100,12 @@ def iban_valide(texte):
 def analyser_texte(texte, k, empreintes, conf):
     """Liste de (n° de ligne, catégorie, gravité) ; ne renvoie jamais la valeur trouvée."""
     trouves = []
+    homonymes = [h for h in conf.get("homonymes_verifies", []) if h]  # extraits d'articles ouverts par le chef
     if k and empreintes:
         caches = {m for m in mots(texte) if empreinte(m, k) in empreintes}
         if caches:
             for n, ligne in enumerate(texte.splitlines(), 1):
-                if mots(ligne) & caches:
+                if mots(ligne) & caches and not any(h in ligne for h in homonymes):
                     trouves.append((n, "terme protégé (identité du propriétaire)", ROUGE))
     autorises = conf.get("emails_autorises", [])
     dossiers_ok = {d.lower() for d in conf.get("dossiers_autorises", [])}

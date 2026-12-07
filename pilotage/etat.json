@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-06T05:13+01:00",
+ "genere_le": "2026-12-07T05:13+01:00",
  "fiche": "2026-12-04 (cloture)",
  "lieu": "cloud",
  "etat": "vert",
- "resume": "Tout est en ordre. 72/72 tests, 8/8 prix revérifiés, 37/37 liens valides, site à jour.",
+ "resume": "Tout est en ordre. 72/72 tests, 8/8 prix revérifiés, 36/36 liens valides, site à jour.",
  "controles": [
   {
    "nom": "tests",
@@ -59,7 +59,7 @@
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "37/37 liens valides sur 8 titres, 5 non ouverts (robots.txt)",
+   "resume": "36/36 liens valides sur 8 titres, 5 non ouverts (robots.txt), 1 injoignables d'ici",
    "details": []
   },
   {
@@ -75,7 +75,7 @@
    "niveau": "ok",
    "resume": "tout est documenté et rangé",
    "details": [
-    "80 connaissance(s) en attente de vérification (⏳)",
+    "82 connaissance(s) en attente de vérification (⏳)",
     "13 connaissance(s) non vérifiable(s) (❔)"
    ]
   },
@@ -83,21 +83,19 @@
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "13 commit(s), 0 problème(s), 0 alerte(s)",
+   "resume": "11 commit(s), 0 problème(s), 0 alerte(s)",
    "details": [
+    "b12595c [code] Code : rapport du 2026-12-07 (rouge, faux positif de confidentialité s",
+    "b785126 [nuit] Veille : open source, éligibilité (248 oui), presse du 04/12, lecture ",
+    "67c6d33 [design] Design : étude du 2026-12-07",
+    "20156c5 [chef] Chef : vérification des journaux du 2026-12-06, 16 h 30 (11 confirmées",
+    "ddf52e8 [journaux] Journaux : collecte du 2026-12-06, 16 h (336 articles, 19 journaux)",
+    "63c99af [chef] Chef : vérification des journaux du 2026-12-06, 8 h 30 (7 confirmées, ",
+    "ed3e499 [journaux] Journaux : collecte du 2026-12-06, 8 h (221 articles, 19 journaux)",
+    "a7d423f [chef] Chef : rapport du 2026-12-06 (vert)",
     "6e4a174 [code] Code : rapport du 2026-12-06 (vert) ; design.py utilise un Chromium dé",
     "9d24dd0 [nuit] Veille : données, bilan des signaux, lecture STOXX, éligibilité 245 ou",
-    "d0a70c4 [design] Design : étude du 2026-12-06",
-    "25103af [chef] Chef : vérification des journaux du 2026-12-05, 16 h 30 (16 confirmées",
-    "7e511d9 [journaux] Journaux : collecte du 2026-12-05, 16 h (655 articles, 19 journaux)",
-    "ade03ab [chef] Chef : relevé des taux BCE du 2026-12-05",
-    "7f8c83f [chef] Chef : vérification des journaux du 2026-12-05, 8 h 30 (12 confirmées,",
-    "a288b89 [journaux] Journaux : collecte du 2026-12-05, 8 h (363 articles, 19 journaux)",
-    "2f4b47b [chef] Chef : rapport du 2026-12-05 (vert) ; idée n° 105 renumérotée, décisio",
-    "2ed2964 [code] Code : gain de l'idée n° 114 corrigé (2,55) [correctif]",
-    "19200eb [code] Code : rapport du 2026-12-05 (orange) ; alerte numéros d'idée en doubl",
-    "6723a0b [nuit] Amélioration : alerte éligibilité non relancée cette nuit [D-20261205-",
-    "59a045c [design] Design : étude du 2026-12-05"
+    "d0a70c4 [design] Design : étude du 2026-12-06"
    ]
   },
   {
@@ -111,14 +109,14 @@
    "nom": "decisions",
    "titre": "Méthode de décision",
    "niveau": "ok",
-   "resume": "92 décisions, 5 à réaliser, 0 point(s) à voir",
+   "resume": "94 décisions, 5 à réaliser, 0 point(s) à voir",
    "details": []
   },
   {
    "nom": "lectures",
    "titre": "Lectures des agents (PDF de sources vérifiées)",
    "niveau": "ok",
-   "resume": "24 lecture(s), 1 à relire par le chef, 0 point(s) à voir",
+   "resume": "25 lecture(s), 1 à relire par le chef, 0 point(s) à voir",
    "details": []
   },
   {
@@ -134,9 +132,9 @@
    "nom": "eligibilite",
    "titre": "Éligibilité au PEA (contrôle quotidien)",
    "niveau": "ok",
-   "resume": "245 oui, 10 à vérifier, 0 non ; contrôle du 2026-12-06 (232 pages Boursorama lues)",
+   "resume": "248 oui, 7 à vérifier, 0 non ; contrôle du 2026-12-07 (232 pages Boursorama lues)",
    "details": [
-    "10 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : FGR.PA, DTE.DE, ALTXC.PA, SAB.MC, ENR.DE, ALPHA.AT, EUROB.AT, ETE.AT, CRI.PA, ALGEN.PA"
+    "6 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : ALTXC.PA, ENR.DE, ALPHA.AT, EUROB.AT, ETE.AT, CRI.PA"
    ]
   }
  ]

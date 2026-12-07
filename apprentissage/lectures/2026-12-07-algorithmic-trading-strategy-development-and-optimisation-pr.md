@@ -6,7 +6,7 @@ url: https://arxiv.org/pdf/2603.15848
 publie_le: 2026-03-21
 lu_le: 2026-12-07
 lu_par: nuit
-statut: ⏳ à vérifier
+statut: ✅ relue le 2026-12-07
 ---
 # 📄 Algorithmic Trading Strategy Development and Optimisation (projet étudiant, S&P 500)
 
@@ -28,4 +28,4 @@ Un travail de cours d'étudiants (pas une étude évaluée par des pairs) qui am
 - La méthode « réglage / validation / test caché » confirme celle déjà imposée par AMELIORATION.md (évaluer sur une période qui n'a pas servi au choix). Idée n° 121 notée.
 
 ## Vérification du chef
-- (le chef relit : le lien ouvre bien ce PDF, le résumé est fidèle, rien n'est copié)
+- ✅ relue le 2026-12-07 : le lien ouvre ce PDF ; les chiffres du tableau 1 (466,14 % et 189,10 %, baisse maximale -23,08 % contre -57,41 %) et le principe MA200 sont dans le texte ; résumé en mots propres, rien de copié. Source faible (travail d'étudiants), bien signalée.

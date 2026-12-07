@@ -232,3 +232,17 @@ Devoirs et résultats anciens, déplacés depuis `ecole.md`.
 - 4 Design : 🔁 (6e fois) étude seule, devoir maintenu comme tâche unique.
 - 5 Chef : 🔁 reporté (lecture de la FAQ AMF et revue passées avant) ; refait aujourd'hui.
 
+## Archive : Devoirs donnés le 2026-12-05 (pour la nuit du 6 décembre)
+1. **Éligibilité (nuit).** Lancer `scripts/eligibilite.py`, écrire la ligne dans le journal ; NOKIA.HE (ytj.fi), ALTXC.PA, ALEO2.PA : une page ouverte chacun.
+2. **ALGEN.PA (nuit).** Avis AMF/Euronext de radiation ou BODACC de la liquidation de Genomic Vision ; résultat dans `pilotage/candidats.md`.
+3. **Presse (nuit).** 2 articles entiers de 2 sources (séance de lundi), CAC recoupé dans le corps.
+4. **Design (design).** (d) Shopify, puis une idée chiffrée sur les en-têtes collants des tableaux à 360 px.
+5. **Chef.** Réviser un autre fait ⏳ ancien (design.md) ; 3 candidats « nouveaux fonds ».
+
+## Résultats du 2026-12-05 (devoirs du 2026-12-04)
+- 1 Éligibilité : ✅ en partie : script lancé et écrit, ALNXT.PA tranché « oui » (siège à Puteaux, deux pages) ; NOKIA.HE ❔ (prh.fi introuvable) ; 14 → 12 « à vérifier ».
+- 2 Presse : ✅ 2 articles entiers (ABC Bourse, AFP), CAC 8 347,40 recoupé par la nuit ; le chef n'a pas retrouvé la clôture du 04/12 par recherche (❔), mais l'écart avec 8 365,59 (03/12) donne -0,22 %, cohérent.
+- 3 Idées : ✅ n° 111 faite, n° 113 proposée ; lecture AMF faite et relue par le chef.
+- 4 Design : ✅ étude (a) et (f) faite, (c) faite le 04/12, rien retiré ; 🔁 erreur de méthode (script lancé sans le lire).
+- 5 Chef : 🔁 fait ⏳ de design.md non révisé (temps pris par IBE.MC, idées et bilans) ; reporté.
+

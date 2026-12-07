@@ -1197,6 +1197,9 @@ def confidentialite():
     assert not any(n == 4 for n, _ in cats), "un lien « site.com/home/… » n'est pas un dossier personnel"
     assert cf.analyser_texte("écrire à noreply@anthropic.com", k, emp, conf) == []
     assert cf.analyser_texte("Bonjour Zorglub", None, emp, conf) == [], "sans clé, pas de termes protégés"
+    hom = dict(conf, homonymes_verifies=["article-homonyme-12"])
+    assert cf.analyser_texte("Zorglub (Acme) article-homonyme-12", k, emp, hom) == [], "homonyme vérifié par le chef : toléré"
+    assert cf.analyser_texte("Zorglub autre ligne", k, emp, hom), "un autre article reste signalé"
     assert cf.iban_valide("FR76" + "30006000011234567890189") and not cf.iban_valide("FR0000120073")
     assert cf.doublons(["a.md", "a 2.md", "b 2.md", "ALEO2.PA.json"]) == ["a 2.md"]
     rapport = cf.rapport([("x.md", 1, "terme protégé (identité du propriétaire)", cf.ROUGE)], k)
