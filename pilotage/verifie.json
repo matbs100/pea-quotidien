@@ -244,5 +244,59 @@
   "jour": "6723a0b",
   "preuve": "git show 6723a0b : le message porte [D-20261205-1] (tronqué à 50 caractères dans l'alerte) ; la ligne D-20261205-1 est maintenant dans pilotage/decisions.md, ajoutée par le chef car la nuit n'a pas le droit d'écrire dans pilotage/.",
   "le": "2026-12-05"
+ },
+ {
+  "alerte": "HLT.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-07",
+  "preuve": "Boursorama (page 1rTHLT) ouverte à 12 h 40 : la page affiche une valeur datée du 07/12/2026 ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF à l'ouverture.",
+  "le": "2026-12-07"
+ },
+ {
+  "alerte": "PINR.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-07",
+  "preuve": "Boursorama (page 1rTPINR) ouverte à 12 h 40 : la page affiche une valeur datée du 07/12/2026 ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF à l'ouverture.",
+  "le": "2026-12-07"
+ },
+ {
+  "alerte": "UTI.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-07",
+  "preuve": "Boursorama (page 1rTUTI) ouverte à 12 h 40 : la page affiche une valeur datée du 07/12/2026 ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF à l'ouverture.",
+  "le": "2026-12-07"
+ },
+ {
+  "alerte": "RS2K.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-07",
+  "preuve": "Boursorama (page 1rTRS2K) ouverte à 12 h 40 : la page affiche une valeur datée du 07/12/2026 ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF à l'ouverture.",
+  "le": "2026-12-07"
+ },
+ {
+  "alerte": "PTPXE.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-07",
+  "preuve": "Boursorama (page 1rTPTPXE) ouverte à 12 h 40 : la page affiche une valeur datée du 07/12/2026 ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF à l'ouverture.",
+  "le": "2026-12-07"
+ },
+ {
+  "alerte": "CD8.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-07",
+  "preuve": "Boursorama (page 1rTCD8) ouverte à 12 h 40 : la page affiche une valeur datée du 07/12/2026 ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF à l'ouverture.",
+  "le": "2026-12-07"
+ },
+ {
+  "alerte": "CACC.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-07",
+  "preuve": "Boursorama (page 1rTCACC) ouverte à 12 h 40 : la page affiche une valeur datée du 07/12/2026 ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF à l'ouverture.",
+  "le": "2026-12-07"
+ },
+ {
+  "alerte": "PLEM.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-07",
+  "preuve": "Boursorama (page 1rTPLEM) ouverte à 12 h 40 : la page affiche une valeur datée du 07/12/2026 ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF à l'ouverture.",
+  "le": "2026-12-07"
+ },
+ {
+  "alerte": "GPEA.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-07",
+  "preuve": "Boursorama (page 1rTGPEA) ouverte à 12 h 40 : la page affiche une valeur datée du 07/12/2026 ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF à l'ouverture.",
+  "le": "2026-12-07"
  }
 ]
