@@ -4,68 +4,68 @@
    "prix": 479.39,
    "date_cours": "2026-12-03",
    "var_1j": 0.1,
-   "source_vl": "Financial Times"
+   "source_vl": "Yahoo Finance"
   },
   "FR0007076930": {
    "prix": 575.04,
    "date_cours": "2026-12-03",
    "var_1j": -0.21,
-   "source_vl": "Financial Times"
+   "source_vl": "Yahoo Finance"
   },
   "FR0011169341": {
    "prix": 605.09,
    "date_cours": "2026-12-03",
    "var_1j": 0.63,
-   "source_vl": "Financial Times"
+   "source_vl": "Yahoo Finance"
   },
   "FR0010546929": {
    "prix": 41.23,
    "date_cours": "2026-12-03",
    "var_1j": -0.7,
-   "source_vl": "Financial Times"
+   "source_vl": "Yahoo Finance"
   },
   "FR0010321810": {
    "prix": 475.61,
    "date_cours": "2026-12-03",
-   "var_1j": 0.55,
+   "var_1j": 0.0,
    "source_vl": "Financial Times"
   },
   "FR0013532710": {
    "prix": 173.73,
    "date_cours": "2026-12-03",
    "var_1j": 0.36,
-   "source_vl": "Financial Times"
+   "source_vl": "Yahoo Finance"
   },
   "FR0010601971": {
-   "prix": 344.59,
-   "date_cours": "2026-12-02",
-   "var_1j": 0.89,
+   "prix": 344.78,
+   "date_cours": "2026-12-03",
+   "var_1j": 0.06,
    "source_vl": "Yahoo Finance"
   },
   "FR0010286005": {
    "prix": 1214.21,
    "date_cours": "2026-12-03",
    "var_1j": 0.68,
-   "source_vl": "Financial Times"
+   "source_vl": "Yahoo Finance"
   },
   "LU1832174962": {
-   "prix": 245.98,
-   "date_cours": "2026-12-02",
-   "var_1j": 0.98,
+   "prix": 247.84,
+   "date_cours": "2026-12-03",
+   "var_1j": 0.76,
    "source_vl": "Yahoo Finance"
   },
   "LU0131510165": {
-   "prix": 933.28,
-   "date_cours": "2026-12-02",
-   "var_1j": 1.11,
+   "prix": 935.02,
+   "date_cours": "2026-12-03",
+   "var_1j": 0.19,
    "source_vl": "Yahoo Finance"
   },
   "FR0010354837": {
    "prix": 211.02,
    "date_cours": "2026-12-03",
    "var_1j": 0.56,
-   "source_vl": "Financial Times"
+   "source_vl": "Yahoo Finance"
   }
  },
- "maj": "2026-12-04"
+ "maj": "2026-12-07"
 }
