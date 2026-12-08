@@ -1669,6 +1669,15 @@ def idees_numeros_doubles_controle():
 
 
 @test
+def conseil_ignore_explication_on_achete():
+    """Le contrôle d'analyse n'accuse pas « on achète plus de parts » (explication), mais garde les ordres."""
+    import controle as c
+    assert not c.CONSEIL.search("on achète plus de parts quand le cours baisse")
+    assert not c.CONSEIL.search("On achète plus de parts")
+    assert c.CONSEIL.search("Achète maintenant") and c.CONSEIL.search("vendez tout") and c.CONSEIL.search("mets 500 €")
+
+
+@test
 def age_eligibilite_controle():
     """D-20261205-1 : le contrôle d'éligibilité est orange dès que `jour` n'est pas celui du jour."""
     import controle as c

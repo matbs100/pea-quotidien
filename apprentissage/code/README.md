@@ -10,6 +10,7 @@ dans [[Finance/PEA Quotidien/pilotage/sources-verifiees|les sources vérifiées]
 vérifier » jusqu'à la relecture du chef.
 
 ## Journal
+- [[2026-12-08]] : requests 2.34.2, journaux sans données sensibles (OWASP)
 - [2026-12-07](2026-12-07.md) : validation des entrées (OWASP)
 - [2026-12-06](2026-12-06.md) : journalisation (OWASP), veille PyPI
 - [2026-12-05](2026-12-05.md) : CSP (MDN), veille PyPI

@@ -41,7 +41,8 @@ COULEUR = {"vert": "🟢", "orange": "🟠", "rouge": "🔴"}
 RESEAU = ("prix", "liens", "site")
 TITRES_ANALYSE = ["Le marché en une phrase", "Ce que disent les données", "Ce qui a changé",
                   "Fiabilité des signaux", "L'actualité et les estimations", "À garder en tête", "Pour apprendre"]
-CONSEIL = re.compile(r"(?<![A-Za-z]['’])\b(achète|achetez|vends|vendez)\b|\bmets?\s+\d+\s?€", re.I)
+# « on achète plus de parts… » (explication de la méthode) n'est pas un ordre : on l'écarte
+CONSEIL = re.compile(r"(?<![A-Za-z]['’])(?<!\bon\s)\b(achète|achetez|vends|vendez)\b|\bmets?\s+\d+\s?€", re.I)
 RANG_MOMENT = {"ouverture": 0, "cloture": 1}
 
 # Fichiers que chaque agent ne doit pas modifier (le chef juge les cas limites)

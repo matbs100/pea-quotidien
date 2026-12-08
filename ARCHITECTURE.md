@@ -6,7 +6,7 @@ tags: [pea, agent, architecture]
 Ce document explique comment le programme fonctionne, fichier par fichier et fonction par
 fonction. **Il doit rester exact** : chaque agent qui ajoute ou change une fonction le met à jour
 dans le même commit, et le chef d'orchestre vérifie chaque matin que toutes les fonctions y sont
-décrites (`scripts/controle.py` ; `etape()` annonce chaque contrôle sur la sortie d'erreur avant de le lancer, pour voir où il bloque).
+décrites (`scripts/controle.py` ; `etape()` annonce chaque contrôle sur la sortie d'erreur avant de le lancer, pour voir où il bloque). `CONSEIL` repère les formulations de conseil d'investissement dans l'analyse (ordre d'acheter ou vendre) ; « on achète… » (explication de méthode) est écarté, testé par `conseil_ignore_explication_on_achete`.
 
 ## Le trajet d'une fiche
 
