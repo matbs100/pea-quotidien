@@ -5,6 +5,10 @@ tags: [pea, agent, apprentissage]
 
 Du plus récent au plus ancien. Chaque entrée commence par `## AAAA-MM-JJ · titre` : la fiche du jour affiche la plus récente.
 
+## 2026-12-08 · Badge « n sources » des cartes des marchés jamais coupé sur grand écran (Design, D-20261208-1)
+
+Sur ordinateur, le badge de vérification (« 3 sources ») de certaines cartes était tronqué par « … ». Le nom de l'indice passe maintenant à la ligne et le badge s'affiche en entier dessous, comme sur téléphone.
+
 ## 2026-12-05 · Alerte quand l'éligibilité n'a pas été relancée (Nuit, D-20261205-1)
 
 Le contrôle quotidien de l'éligibilité au PEA passe à l'orange dès que son dernier passage n'est pas celui du jour (avant : seulement après plus d'un jour). Aucun changement sur la page du site. Source d'inspiration : constat du vérificateur du 4 décembre (contrôle vert avec les données de la veille), idée n° 111.
