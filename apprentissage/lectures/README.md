@@ -8,7 +8,8 @@ Ce fichier est refait par `python scripts/lectures.py index`.
 
 | Lu le | Fiche de lecture | Organisme | Document | Statut |
 |---|---|---|---|---|
-| 2026-12-07 | [[2026-12-07-algorithmic-trading-strategy-development-and-optimisation-pr\|Algorithmic Trading Strategy Development and Optimisation (projet étudiant, S&P 500)]] | arXiv (Singapore Institute of Technology) | [PDF](https://arxiv.org/pdf/2603.15848) | ⏳ à vérifier |
+| 2026-12-08 | [[2026-12-08-bulletin-economique-de-la-bce-numero-5-2026\|Bulletin économique de la BCE, numéro 5 / 2026]] | Banque centrale européenne | [PDF](https://www.ecb.europa.eu/pub/pdf/ecbu/eb202605.fr.pdf) | ⏳ à vérifier |
+| 2026-12-07 | [[2026-12-07-algorithmic-trading-strategy-development-and-optimisation-pr\|Algorithmic Trading Strategy Development and Optimisation (projet étudiant, S&P 500)]] | arXiv (Singapore Institute of Technology) | [PDF](https://arxiv.org/pdf/2603.15848) | ✅ relue le 2026-12-07 |
 | 2026-12-06 | [[2026-12-06-stoxx-index-methodology-guide-portfolio-based-indices-aout-2\|STOXX Index Methodology Guide (portfolio based indices), août 2024]] | STOXX | [PDF](https://www.stoxx.com/document/News/2024/August/stoxx_index_guide_4518232612.pdf) | ⏳ à vérifier |
 | 2026-12-05 | [[2026-12-05-lettre-de-l-observatoire-de-l-epargne-n-64-les-epargnants-et\|Lettre de l'Observatoire de l'épargne n° 64 : les épargnants et l'intelligence artificielle]] | AMF | [PDF](https://www.amf-france.org/sites/institutionnel/files/private/2025-12/lettre-de-lobservatoire-de-lepargne-n-64.pdf) | ✅ relue le 2026-12-05 |
 | 2026-12-02 | [[2026-12-02-do-candlestick-charts-suffice-the-incremental-economic-value\|Do Candlestick Charts Suffice? The Incremental Economic Value of Technical Indicators in Stock Return Prediction]] | arXiv (Liu et Zheng) | [PDF](https://arxiv.org/pdf/2611.30584) | ✅ relue le 2026-12-02 |
