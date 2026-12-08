@@ -1,17 +1,18 @@
 {
- "maj": "2026-12-01",
+ "maj": "2026-12-08",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1zSIE/",
   "isin": "DE0007236101",
   "pea_bourso": false,
   "secteur": "Fabrication industrielle",
   "indice": "EURO STOXX 50",
-  "valorisation": "200 036 MEUR",
-  "rendement": "2,18%",
-  "per": "23,54",
+  "valorisation": "208 950 MEUR",
+  "rendement": "2,05%",
+  "per": "24,96",
   "per_annee": "2026",
+  "effectif": "318 513",
   "nb_titres": "782 000 000",
-  "capitalisation": "197 767,80 MEUR",
+  "capitalisation": "207 269,10 MEUR",
   "marche": "Prime Standard",
   "site": "https://new.siemens.com/global/en/company/investor-relations.html",
   "pays": "Allemagne"

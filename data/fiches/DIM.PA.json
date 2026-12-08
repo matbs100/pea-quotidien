@@ -1,15 +1,21 @@
 {
- "maj": "2026-12-01",
+ "maj": "2026-12-08",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPDIM/",
   "isin": "FR0013154002",
   "pea_bourso": true,
   "secteur": "Services de santé",
   "indice": "SBF 120",
-  "valorisation": "22 289 MEUR",
-  "rendement": "0,36%",
-  "per": "44,48",
+  "valorisation": "22 873 MEUR",
+  "rendement": "0,35%",
+  "per": "46,28",
   "dernier_dividende": "0,69 EUR (31/03/26)",
-  "per_annee": "2026"
+  "per_annee": "2026",
+  "effectif": "10 265",
+  "nb_titres": "97 330 405",
+  "capitalisation": "22 872,65 MEUR",
+  "marche": "Compartiment A",
+  "site": "https://www.sartorius.com/en/company/sartorius-stedim-biotech-sa-investor-relations",
+  "pays": "France"
  }
 }

@@ -1,14 +1,14 @@
 {
- "maj": "2026-12-01",
+ "maj": "2026-12-08",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPALDBT/",
   "isin": "FR001400LO86",
   "pea_bourso": true,
   "secteur": "Fabrication industrielle",
-  "valorisation": "7 MEUR",
+  "valorisation": "8 MEUR",
   "per_annee": "2026",
   "nb_titres": "135 224 201",
-  "capitalisation": "7,11 MEUR",
+  "capitalisation": "7,79 MEUR",
   "marche": "Euronext Growth Paris",
   "site": "https://www.dbt.fr/investir/",
   "pays": "France"
