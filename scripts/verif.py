@@ -38,6 +38,10 @@ PLACES = {  # suffixe Yahoo -> (préfixe Boursorama, place FT)
     "MC": ("FF55-", "MCE"), "CO": (None, "CPH"), "AT": (None, "ATH"), "HE": (None, "HEL"),
 }
 
+# Pages Boursorama de place sans cotation (cours figé, ex. « Sibe » 18,04 pour IBE.MC depuis novembre) :
+# le contrôle d'après coup ne les tire pas au sort (D-20261208-2) ; la fiche, elle, a deux autres sources.
+PAGES_FIGEES = {"IBE.MC"}
+
 session = requests.Session()
 session.headers.update(UA)
 

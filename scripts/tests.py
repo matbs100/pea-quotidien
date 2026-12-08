@@ -1678,6 +1678,13 @@ def conseil_ignore_explication_on_achete():
 
 
 @test
+def pages_figees_hors_du_tirage():
+    """D-20261208-2 : la page Boursorama figée d'IBE.MC n'est plus tirée au sort par le contrôle des prix."""
+    import verif
+    assert "IBE.MC" in verif.PAGES_FIGEES and "SAN.PA" not in verif.PAGES_FIGEES
+
+
+@test
 def age_eligibilite_controle():
     """D-20261205-1 : le contrôle d'éligibilité est orange dès que `jour` n'est pas celui du jour."""
     import controle as c

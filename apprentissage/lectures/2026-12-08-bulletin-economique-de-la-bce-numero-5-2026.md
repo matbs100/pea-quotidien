@@ -6,7 +6,7 @@ url: https://www.ecb.europa.eu/pub/pdf/ecbu/eb202605.fr.pdf
 publie_le: 2026-08
 lu_le: 2026-12-08
 lu_par: nuit
-statut: ⏳ à vérifier
+statut: ✅ relue le 2026-12-08
 ---
 # 📄 Bulletin économique de la BCE, numéro 5 / 2026
 
@@ -26,4 +26,4 @@ Ce numéro du bulletin économique de la BCE fait le point après la réunion du
 - Rien de nouveau pour la fiche : les taux BCE et l'inflation affichés sont déjà suivis (`data/taux_bce.json`) ; les chiffres de juin sont dépassés par les flashs plus récents. Le bulletin sert de contexte pour expliquer « pourquoi la BCE attend ».
 
 ## Vérification du chef
-- (le chef relit : le lien ouvre bien ce PDF, le résumé est fidèle, rien n'est copié)
+- ✅ 2026-12-08 : PDF téléchargé (145 pages, ecb.europa.eu, site déjà dans `sources-verifiees.md`). Retrouvés : taux inchangés après la réunion du 23 juillet (p. 4), inflation 2,8 % en juin après 3,2 % en mai, énergie 8,5 % après 10,8 %, hors énergie et alimentation 2,4 % après 2,6 % (p. 5), risques baissiers (p. 6). Résumé fait avec les mots de la nuit, aucune copie. Le jour exact de publication reste non lu (honnête).

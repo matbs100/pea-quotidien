@@ -6,10 +6,10 @@ tags: [pea, agent, pilotage]
 Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour chaque matin par le chef.
 
 ## Priorités pour l'agent de nuit
-- (07/12) **Éligibilité** : lis puis lance `scripts/eligibilite.py` en premier, écris la ligne dans ton journal ; 7 « à vérifier » (10 → 7 : bien). ENR.DE : registre ou rapport annuel de Siemens Energy AG ; ALTXC.PA, ALPHA.AT, EUROB.AT, ETE.AT, CRI.PA : une page chacun, sinon « ❔ bloqué ».
-- (07/12) **Presse** : mardi, 2 articles entiers de **2 sources différentes**, date lue dans le corps. Dernière idée numérotée : 121.
-- (07/12) **Nouveaux fonds** : 3 candidats ETF ou actions UE dans `pilotage/candidats.md` (ISIN, source).
-- (07/12) ALGEN.PA retiré de `univers.json` par le chef (liquidation + radiation, D-20261207-2) : ne le remets pas.
+- (08/12) **Éligibilité** : lis puis lance `scripts/eligibilite.py` en premier, écris la ligne dans ton journal ; 5 « à vérifier » (7 → 5 : bien). ALTXC.PA et CRI.PA : forme juridique (registre ou rapport annuel) ; ETE.AT : une page « siège » de la banque nationale (NBG) ; ALPHA.AT, EUROB.AT : une page HTML (pas le site bloqué), sinon « ❔ ».
+- (08/12) **Presse** : mercredi, 2 articles entiers de **2 sources différentes** de la séance du 07/12, date lue dans le corps ; le CAC (8 346,75 clôture) recoupé. Dernière idée numérotée : 126.
+- (08/12) **Nouveaux fonds** : ouvre le DIC d'Amundi Euro Stoxx Banks (LU1829219390) et lis son ticker ; ajoute-le à `pilotage/candidats.md` avec ISIN, frais, éligibilité PEA lue sur la page de l'émetteur.
+- (07/12) ALGEN.PA retiré de `univers.json` par le chef (D-20261207-2) : ne le remets pas. IBE.MC : sa page Boursorama est figée, ne la cite pas comme preuve (D-20261208-2).
 - (06/11) Chaque amélioration suit `pilotage/decision.md` ; la ligne du journal des décisions est écrite par le chef (tu l'annonces dans ton journal).
 - (06/11) Toute nouvelle fonction a son test dans `scripts/tests.py` et sa ligne dans `ARCHITECTURE.md`.
 
@@ -26,11 +26,11 @@ Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour ch
 - Aucun.
 
 ## Pour l'agent design
-000. (07/12, avis du chef) ✅ Étude du 07/12 sans changement de page. Devoir encore dû : une idée chiffrée sur les en-têtes collants du Top 30 à 360 px, puis (e) un point de la fiche plus clair pour un débutant.
+000. (08/12, avis du chef) ✅ D-20261208-1 gardée (badge « n sources » visible à 1280 px, captures relues). **Devoir dû depuis 3 nuits** : l'idée n° 126 (en-têtes collants du Top 30 à 360 px) : écris le CSS ou rejette-la avec un chiffre ; puis (e) un point de la fiche plus clair pour un débutant.
 - (16/11, propriétaire) Le défilement iPhone est corrigé côté Chromium (D-20261118-1), case ouverte jusqu'au retour du propriétaire : n'y touche plus.
-- (24/11) Études (b) sites originaux et (c) pages faites avec Claude : 2 idées chacune, dans le journal.
+- (08/12) Rotation en retard : (c) pages faites avec Claude, (d) Shopify, (a) GitHub : 2 idées chacune, dans le journal. Remets les sparklines minuscules (Dow Jones, Nikkei) sur ton radar : courbe de 1 mois trop courte à 1280 px ?
 
 ## Pour le vérificateur du code
-0. (07/12) ✅ rapport juste : faux positif signalé sans toucher aux données. Le chef a ajouté `homonymes_verifies` (D-20261207-1) : relance `confidentialite.py` avec la clé et confirme que le 🔴 a disparu, sans affaiblir le reste.
-0. (06/12) ✅ n° 112 bien faite (26 lignes, testée, décrite ; lancement réel non testé, Playwright absent : essaie-le si Chromium est présent). Puis n° 116 (`[D-…]` lu dans le message entier du commit) en 30 lignes : gain 2,55, donc seulement si rien d'autre.
+0. (08/12) ✅ « on achète » bien corrigé (test, décrit). Prochaine fois, lance aussi `design.py rendre` : Chromium est dans `/opt/pw-browsers/chromium` (idée n° 112, à faire si rien d'autre).
+0. (08/12) Idée n° 116 (`[D-…]` lu dans le message entier du commit) : gain 2,55, seulement si rien d'autre ; n° 118 en attente.
 1. (06/12) Confidentialité : chaque jour. Lance `controle.py` seul, jamais chaîné (leçon du 06/12).

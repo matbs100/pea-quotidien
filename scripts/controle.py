@@ -342,7 +342,7 @@ def c_prix(d, maintenant, n=8):
     titre = "Prix revérifiés après coup"
     if not cours_comparables(d, maintenant):
         return controle("prix", titre, "non_verifiable", "une séance a eu lieu depuis la fiche : rien de comparable")
-    candidats = [m for m in d["indices"] + d["top30"] if verif.codes(m)[0]]
+    candidats = [m for m in d["indices"] + d["top30"] if verif.codes(m)[0] and m["ticker"] not in verif.PAGES_FIGEES]
     ok, ecarts, illisibles = 0, [], []
     for m in random.Random(d["date"]).sample(candidats, min(n, len(candidats))):
         p = verif.boursorama(verif.codes(m)[0])
