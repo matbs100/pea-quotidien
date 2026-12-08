@@ -304,5 +304,53 @@
   "jour": "2026-12-07",
   "preuve": "Page FT markets.ft.com (IBE:MCE) ouverte le 08/12 : 23.94, égal à la fiche (Yahoo 23.94 aussi dans le champ sources) ; la page Boursorama FF55-IBE (titre « Cotation Bourse Sibe ») affiche encore 18,04, la même valeur figée que les 14/11, 17/11 et 05/12.",
   "le": "2026-12-08"
+ },
+ {
+  "alerte": "HLT.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-08",
+  "preuve": "Boursorama (page 1rTHLT) ouverte à 12 h 35 : la page affiche une valeur datée du 08/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF peu échangé à l'ouverture.",
+  "le": "2026-12-08"
+ },
+ {
+  "alerte": "PINR.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-08",
+  "preuve": "Boursorama (page 1rTPINR) ouverte à 12 h 35 : la page affiche une valeur datée du 08/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF peu échangé à l'ouverture.",
+  "le": "2026-12-08"
+ },
+ {
+  "alerte": "UTI.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-08",
+  "preuve": "Boursorama (page 1rTUTI) ouverte à 12 h 35 : la page affiche une valeur datée du 08/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF peu échangé à l'ouverture.",
+  "le": "2026-12-08"
+ },
+ {
+  "alerte": "RS2K.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-08",
+  "preuve": "Boursorama (page 1rTRS2K) ouverte à 12 h 35 : la page affiche une valeur datée du 08/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF peu échangé à l'ouverture.",
+  "le": "2026-12-08"
+ },
+ {
+  "alerte": "PTPXE.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-08",
+  "preuve": "Boursorama (page 1rTPTPXE) ouverte à 12 h 35 : la page affiche une valeur datée du 08/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF peu échangé à l'ouverture.",
+  "le": "2026-12-08"
+ },
+ {
+  "alerte": "CD8.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-08",
+  "preuve": "Boursorama (page 1rTCD8) ouverte à 12 h 35 : la page affiche une valeur datée du 08/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF peu échangé à l'ouverture.",
+  "le": "2026-12-08"
+ },
+ {
+  "alerte": "PLEM.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-08",
+  "preuve": "Boursorama (page 1rTPLEM) ouverte à 12 h 35 : la page affiche une valeur datée du 08/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF peu échangé à l'ouverture.",
+  "le": "2026-12-08"
+ },
+ {
+  "alerte": "CACC.PA : cours daté du 2026-12-04",
+  "jour": "2026-12-08",
+  "preuve": "Boursorama (page 1rTCACC) ouverte à 12 h 35 : la page affiche une valeur datée du 08/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF peu échangé à l'ouverture.",
+  "le": "2026-12-08"
  }
 ]
