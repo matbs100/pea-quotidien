@@ -1,15 +1,15 @@
 {
- "maj": "2026-11-06",
+ "maj": "2026-12-09",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPALMDG/",
   "isin": "FR0010353888",
   "pea_bourso": true,
   "secteur": "Matériel informatique",
-  "valorisation": "47 MEUR",
-  "per": "11,08",
+  "valorisation": "43 M EUR",
+  "per": "11,27",
   "per_annee": "2026",
   "nb_titres": "6 282 730",
-  "capitalisation": "47,18 MEUR",
+  "capitalisation": "43,41 M EUR",
   "marche": "Euronext Growth Paris",
   "site": "https://mgi-fr.com/societe/investisseurs/",
   "pays": "France"

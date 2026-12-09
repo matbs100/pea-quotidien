@@ -1,15 +1,15 @@
 {
- "maj": "2026-12-01",
+ "maj": "2026-12-09",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPIVA/",
   "isin": "FR0013233012",
   "pea_bourso": true,
   "secteur": "Produits biopharmaceutiques",
   "indice": "SBF 120",
-  "valorisation": "796 MEUR",
+  "valorisation": "109 M EUR",
   "per_annee": "2026",
   "nb_titres": "239 148 175",
-  "capitalisation": "796,36 MEUR",
+  "capitalisation": "113,48 M EUR",
   "marche": "Compartiment B",
   "site": "https://inventivapharma.com/fr/investisseurs/",
   "pays": "France"

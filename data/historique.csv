@@ -6113,3 +6113,265 @@ date,ticker,nom,categorie,prix,var_1j,var_1m,var_3m,rsi,volatilite,liquidite,sig
 2026-12-08,ALAGO.PA,e-Pango,petites,0.1361,-3.41,-20.41,-23.06,49.0,100.8,107801,neutre,24.4
 2026-12-08,ALDEL.PA,Delfingen,petites,35.9,-0.83,1.99,20.88,63.2,31.6,47906,hausse,
 2026-12-08,ALTUV.PA,Tuvalu,petites,0.89,2.53,12.66,-31.27,62.8,42.0,19904,neutre,
+2026-12-09,^FCHI,CAC 40,indices,8375.78,0.79,1.17,2.4,62.6,15.4,485639436484,hausse,
+2026-12-09,^STOXX50E,Euro Stoxx 50,indices,6210.3,0.59,-1.86,-1.82,53.2,20.5,118818945894,neutre,
+2026-12-09,^STOXX,Stoxx Europe 600,indices,656.02,0.43,-0.35,2.65,57.0,16.3,99523753850,hausse,
+2026-12-09,^GDAXI,DAX (Allemagne),indices,25975.26,0.84,-1.41,1.59,54.7,19.7,1433416754116,hausse,
+2026-12-09,^FTSE,FTSE 100 (Londres),indices,10978.17,0.24,2.11,3.08,62.9,14.2,7421418573595,hausse,
+2026-12-09,^GSPC,S&P 500,indices,7246.61,-0.14,-4.02,-4.55,43.1,26.7,36584813861761,baisse,
+2026-12-09,^IXIC,Nasdaq Composite,indices,24006.62,-0.08,-4.94,-7.96,43.6,37.4,229603619916485,baisse,
+2026-12-09,^NDX,Nasdaq 100,indices,26751.56,0.23,-4.14,-8.08,44.9,40.7,250976196084645,baisse,
+2026-12-09,^DJI,Dow Jones,indices,50656.61,-0.16,-3.31,-2.7,47.0,19.2,34870677918555,baisse,
+2026-12-09,^N225,Nikkei 225 (Japon),indices,60012.33,0.65,4.49,-6.71,48.0,34.3,10928079893261,neutre,
+2026-12-09,^HSI,Hang Seng (Hong Kong),indices,22552.78,0.9,-7.76,-10.92,42.3,17.3,73681099721406,baisse,
+2026-12-09,^VIX,VIX (indice de la peur),indices,21.19,-2.93,8.89,33.78,48.4,197.2,0,neutre,
+2026-12-09,EURUSD=X,1 € en dollars,devises,1.0879,0.07,-3.06,-6.3,35.3,4.8,0,baisse,
+2026-12-09,EURGBP=X,1 € en livres,devises,0.8336,-0.32,-0.15,-3.0,42.3,3.0,0,baisse,
+2026-12-09,EURCHF=X,1 € en francs suisses,devises,0.9287,0.24,0.99,-1.63,61.8,4.2,0,neutre,
+2026-12-09,EURJPY=X,1 € en yens,devises,175.2,0.52,-1.18,-2.31,49.8,5.3,0,neutre,
+2026-12-09,GC=F,"Or (once, $)",matieres,3811.8,0.39,-7.36,-13.51,49.8,33.0,678816012,neutre,
+2026-12-09,BZ=F,Pétrole Brent ($),matieres,88.16,-2.85,-4.76,-18.09,35.3,32.5,2190225,baisse,
+2026-12-09,BTC-EUR,Bitcoin (€),matieres,46653.05,7.17,-18.73,-37.25,36.1,79.9,2044042820227848,baisse,
+2026-12-09,ESE.PA,BNP Paribas Easy S&P 500,etf,33.89,0.63,-0.69,1.11,48.1,27.5,5040737,baisse,41.3
+2026-12-09,ETZ.PA,BNP Paribas Easy Stoxx Europe 600,etf,21.7,0.42,-0.18,2.97,57.2,16.9,1888875,hausse,65.0
+2026-12-09,PSP5.PA,Amundi PEA S&P 500,etf,58.74,0.56,-0.69,1.08,48.0,27.9,4771993,baisse,40.8
+2026-12-09,PE500.PA,Amundi PEA S&P 500 ESG,etf,53.34,0.49,-2.24,-2.34,44.4,30.0,818250,baisse,32.5
+2026-12-09,PUST.PA,Amundi PEA Nasdaq-100,etf,98.97,1.24,-0.64,-2.86,48.4,43.4,6140423,neutre,40.0
+2026-12-09,PANX.PA,Amundi PEA Nasdaq-100 (PANX),etf,74.38,1.2,-4.21,-7.77,43.9,51.9,1302930,baisse,24.0
+2026-12-09,CW8.PA,Amundi MSCI World (CW8),etf,696.92,0.61,-0.35,1.16,49.7,25.0,5296861,neutre,50.1
+2026-12-09,DCAM.PA,Amundi PEA Monde MSCI World,etf,6.225,0.61,-0.32,1.27,49.9,24.9,9957546,neutre,51.2
+2026-12-09,EWLD.PA,Amundi PEA MSCI World (EWLD),etf,40.85,0.62,-0.35,1.16,49.8,24.9,835636,neutre,50.1
+2026-12-09,WPEA.PA,iShares MSCI World Swap PEA,etf,7.03,0.59,-0.33,1.28,49.8,25.2,5703867,neutre,50.9
+2026-12-09,PAEEM.PA,Amundi PEA MSCI Emerging Markets,etf,33.63,1.33,-0.28,-7.53,49.8,47.3,2333407,neutre,37.8
+2026-12-09,PTPXE.PA,Amundi PEA Japan Topix,etf,39.1,0.85,2.14,-1.6,51.9,24.8,489457,neutre,51.9
+2026-12-09,RS2K.PA,Amundi Russell 2000 PEA,etf,378.02,0.91,-0.23,0.28,50.7,23.3,743520,neutre,54.0
+2026-12-09,CAC.PA,Amundi CAC 40,etf,82.75,0.8,1.43,3.11,63.4,15.6,3709868,hausse,64.8
+2026-12-09,C40.PA,Amundi CAC 40 ESG,etf,147.78,0.75,0.93,3.36,62.5,16.3,463113,hausse,65.6
+2026-12-09,MSE.PA,Amundi Euro Stoxx 50,etf,71.05,0.59,-1.72,-1.36,53.6,20.9,4826418,neutre,52.7
+2026-12-09,PCEU.PA,Amundi PEA MSCI Europe,etf,40.72,0.43,-0.06,3.12,57.3,16.7,872932,hausse,65.8
+2026-12-09,PLEM.PA,Amundi PEA Emerging ESG,etf,22.5,1.21,0.6,1.1,59.8,20.5,110920,hausse,64.2
+2026-12-09,GPEA.PA,Amundi PEA Global (MSCI ACWI),etf,5.018,0.73,-0.3,0.2,49.9,27.1,1507409,neutre,43.2
+2026-12-09,PAASI.PA,Amundi PEA Asie Émergente (MSCI EM Asia),etf,35.99,1.11,-0.99,-9.05,48.9,56.4,1376951,neutre,28.2
+2026-12-09,PAEJ.PA,Amundi PEA Asie Pacifique hors Japon,etf,25.36,0.81,-0.78,-7.04,49.5,49.4,295859,neutre,31.3
+2026-12-09,PINR.PA,Amundi PEA Inde (MSCI India),etf,26.2,0.15,5.73,18.39,74.0,13.1,558273,neutre,87.7
+2026-12-09,PMEH.PA,Amundi PEA Immobilier Europe (FTSE EPRA/NAREIT),etf,12.82,0.23,1.18,4.4,63.9,12.0,53698,hausse,68.2
+2026-12-09,OBLI.PA,Amundi PEA Euro Court Terme (monétaire),etf,9.859,0.02,0.2,0.62,77.8,0.4,979253,neutre,54.4
+2026-12-09,CACC.PA,"Amundi CAC 40 (capitalisation, CACC)",etf,42.78,0.8,1.51,3.1,63.6,15.2,3588938,hausse,65.2
+2026-12-09,C50.PA,Amundi Core Euro Stoxx 50,etf,167.6,0.58,-1.82,-1.37,53.4,21.1,2139291,neutre,51.7
+2026-12-09,ETDD.PA,BNP Paribas Easy Euro Stoxx 50,etf,20.52,0.54,-1.82,-1.49,53.5,21.1,802759,neutre,51.4
+2026-12-09,DAX.PA,Amundi DAX II,etf,236.35,0.9,-1.36,1.63,54.9,19.6,321435,hausse,62.2
+2026-12-09,CG1.PA,Amundi DAX (CG1),etf,458.95,0.86,-1.47,1.61,54.7,19.8,209901,hausse,61.3
+2026-12-09,CD8.PA,Amundi MSCI EMU High Dividend,etf,227.7,0.18,1.27,6.48,62.2,13.3,564017,hausse,70.8
+2026-12-09,MMS.PA,Amundi MSCI EMU Small Cap ESG,etf,423.85,0.5,0.26,-0.71,58.4,17.9,1142453,neutre,58.2
+2026-12-09,PABZ.PA,Amundi MSCI EMU Climate Paris Aligned,etf,93.47,0.16,-1.6,-0.04,53.7,19.5,314183,hausse,54.7
+2026-12-09,TNO.PA,Amundi Stoxx Europe 600 Technologie,etf,109.94,-0.09,-5.44,-4.76,46.1,36.4,511487,neutre,41.6
+2026-12-09,HLT.PA,Amundi Stoxx Europe 600 Santé,etf,176.5,-0.16,3.39,22.06,66.7,15.8,2124392,hausse,83.3
+2026-12-09,BNK.PA,Amundi Stoxx Europe 600 Banques,etf,67.72,1.33,-4.61,-10.4,49.3,26.5,2170988,baisse,28.8
+2026-12-09,INS.PA,Amundi Stoxx Europe 600 Assurance,etf,105.58,0.46,2.37,9.57,64.1,14.0,428386,hausse,77.1
+2026-12-09,FOO.PA,Amundi Stoxx Europe 600 Consommation de base,etf,105.68,-0.51,1.34,15.78,56.7,16.7,46851,hausse,
+2026-12-09,TRV.PA,Amundi Stoxx Europe 600 Consommation discrétionnaire,etf,27.22,0.46,0.07,6.25,58.9,14.2,73746,hausse,70.1
+2026-12-09,CHM.PA,Amundi Stoxx Europe 600 Matériaux de base,etf,202.05,0.37,-2.11,-3.19,54.2,23.6,58866,neutre,47.0
+2026-12-09,IND.PA,Amundi Stoxx Europe 600 Industrie,etf,151.2,0.56,1.44,1.31,58.7,25.0,345168,hausse,62.5
+2026-12-09,UTI.PA,Amundi Stoxx Europe 600 Services aux collectivités,etf,110.8,-0.27,2.2,11.12,61.3,14.4,741956,hausse,75.0
+2026-12-09,EEMU.PA,BNP Paribas Easy MSCI EMU Min TE,etf,20.4,0.57,-1.43,-0.92,54.2,20.0,534239,neutre,55.1
+2026-12-09,E40.PA,BNP Paribas Easy CAC 40 ESG,etf,13.13,0.81,1.06,3.2,62.6,16.2,166972,hausse,65.4
+2026-12-09,50E.PA,HSBC Euro Stoxx 50,etf,65.85,0.89,-1.41,-0.87,55.1,20.8,334412,neutre,55.9
+2026-12-09,MFE.PA,Amundi Core MSCI EMU (Dist),etf,80.75,0.72,-1.52,-0.59,55.1,20.4,4128141,neutre,55.8
+2026-12-09,S6EW.PA,Ossiam STOXX Europe 600 ESG Equal Weight,etf,163.74,0.59,-0.28,5.08,59.5,15.0,37237,hausse,
+2026-12-09,CU2.PA,Amundi PEA MSCI USA ESG Selection,etf,828.82,0.46,-0.85,1.26,47.9,29.6,324794,baisse,41.8
+2026-12-09,USVE.PA,Amundi PEA MSCI USA Value Advanced,etf,15.31,0.71,-0.62,1.93,48.6,19.9,59825,baisse,48.3
+2026-12-09,LVC.PA,Amundi CAC 40 Daily (2x) Leveraged,etf,46.05,1.49,2.11,4.24,62.2,31.0,4827419,hausse,
+2026-12-09,LQQ.PA,Amundi Nasdaq-100 Daily (2x) Leveraged,etf,8.087,2.65,-5.24,-14.59,46.2,84.0,8223266,baisse,
+2026-12-09,CL2.PA,Amundi MSCI USA Daily (2x) Leveraged,etf,31.28,1.08,-2.02,0.26,47.4,55.5,2075313,baisse,
+2026-12-09,BX4.PA,Amundi CAC 40 Daily (-2x) Inverse,etf,0.5955,-1.52,-2.52,-5.18,37.2,30.5,4638305,baisse,
+2026-12-09,STLAM.MI,Stellantis,actions,2.995,0.89,-21.81,-35.87,32.9,55.5,174013996,baisse,5.2
+2026-12-09,AI.PA,Air Liquide,actions,192.96,-0.46,1.38,15.88,63.6,9.1,183762697,hausse,77.2
+2026-12-09,AIR.PA,Airbus,actions,201.7,2.5,-3.15,1.15,54.5,36.0,211825903,hausse,49.4
+2026-12-09,ALO.PA,Alstom,actions,9.056,0.67,-13.34,-42.95,33.9,54.5,27156561,baisse,8.8
+2026-12-09,MT.AS,ArcelorMittal,actions,57.92,1.54,-0.78,-9.78,58.3,49.2,86543064,neutre,45.1
+2026-12-09,CS.PA,AXA,actions,47.54,-0.06,3.17,10.07,65.2,17.7,139489209,hausse,79.8
+2026-12-09,BNP.PA,BNP Paribas,actions,94.79,0.97,-0.91,-5.6,58.1,24.1,201291719,hausse,46.9
+2026-12-09,EN.PA,Bouygues,actions,45.79,0.64,4.93,4.12,67.9,20.2,31853928,hausse,70.8
+2026-12-09,CAP.PA,Capgemini,actions,130.1,0.58,5.6,26.43,64.6,30.9,62600235,hausse,88.6
+2026-12-09,CA.PA,Carrefour,actions,13.72,-0.8,-1.51,-15.67,43.7,16.7,32771920,baisse,27.8
+2026-12-09,ACA.PA,Crédit Agricole,actions,15.84,0.35,-0.31,-11.9,54.1,14.7,68096460,hausse,44.9
+2026-12-09,BN.PA,Danone,actions,68.34,0.95,0.03,11.34,53.8,18.7,100588619,neutre,59.6
+2026-12-09,DSY.PA,Dassault Systèmes,actions,23.53,-0.34,-6.85,16.25,51.0,32.4,69840127,neutre,57.4
+2026-12-09,EDEN.PA,Edenred,actions,25.0,-1.15,-3.44,-10.71,46.4,27.1,13566115,baisse,30.5
+2026-12-09,ENGI.PA,Engie,actions,26.23,0.15,6.45,9.38,68.5,18.1,101129075,hausse,73.1
+2026-12-09,EL.PA,EssilorLuxottica,actions,173.4,1.76,-7.57,18.44,50.4,23.9,114384535,neutre,56.5
+2026-12-09,ERF.PA,Eurofins,actions,92.36,-0.73,5.24,30.64,70.6,20.1,29010148,neutre,91.4
+2026-12-09,RMS.PA,Hermès,actions,1247.0,-0.8,-7.32,-10.9,39.6,27.1,121880920,baisse,18.0
+2026-12-09,KER.PA,Kering,actions,171.92,-0.14,-9.28,-27.95,35.8,29.7,71784194,baisse,12.5
+2026-12-09,OR.PA,L'Oréal,actions,464.45,-0.09,4.64,22.27,72.8,11.9,162122863,neutre,89.4
+2026-12-09,LR.PA,Legrand,actions,133.1,1.37,-1.84,-6.17,52.9,40.3,82401868,neutre,43.8
+2026-12-09,MC.PA,LVMH,actions,395.85,0.2,0.11,-3.34,52.4,22.5,229741194,hausse,51.8
+2026-12-09,ML.PA,Michelin,actions,32.83,1.23,-2.64,-1.88,57.9,19.0,50210695,neutre,58.5
+2026-12-09,ORA.PA,Orange,actions,15.49,0.19,2.86,1.67,63.9,18.4,70766390,hausse,68.9
+2026-12-09,RI.PA,Pernod Ricard,actions,72.16,0.08,3.37,25.53,65.4,18.8,59879366,hausse,87.8
+2026-12-09,PUB.PA,Publicis,actions,108.9,1.63,4.76,12.5,70.3,20.1,41435499,neutre,85.1
+2026-12-09,RNO.PA,Renault,actions,26.04,-0.46,-11.55,-11.97,39.5,39.0,42534399,neutre,14.0
+2026-12-09,SAF.PA,Safran,actions,317.0,3.63,1.38,-4.0,59.2,30.2,162816056,hausse,56.6
+2026-12-09,SGO.PA,Saint-Gobain,actions,75.92,1.63,-0.55,6.15,61.9,20.7,79705070,hausse,64.5
+2026-12-09,SAN.PA,Sanofi,actions,98.89,0.06,15.06,34.98,72.7,42.6,322302409,neutre,79.2
+2026-12-09,SU.PA,Schneider Electric,actions,229.9,1.34,-2.32,-21.02,46.3,36.6,244575827,baisse,18.5
+2026-12-09,GLE.PA,Société Générale,actions,68.55,0.97,1.6,-7.21,58.9,35.1,124852719,hausse,50.1
+2026-12-09,STLAP.PA,Stellantis,actions,2.994,1.01,-21.91,-36.0,33.0,56.4,19143395,baisse,4.9
+2026-12-09,STMPA.PA,STMicroelectronics,actions,37.81,1.45,-5.71,-15.18,45.8,79.0,103774374,baisse,13.2
+2026-12-09,TEP.PA,Teleperformance,actions,65.88,-3.57,-4.55,-4.6,43.0,41.3,14692953,baisse,36.6
+2026-12-09,HO.PA,Thales,actions,266.2,1.53,14.9,17.89,78.7,26.6,75102705,neutre,74.1
+2026-12-09,TTE.PA,TotalEnergies,actions,80.89,0.53,3.44,3.89,53.6,20.2,242655464,neutre,68.1
+2026-12-09,VIE.PA,Veolia,actions,36.4,0.41,6.15,15.78,72.3,15.2,53752143,neutre,79.9
+2026-12-09,DG.PA,Vinci,actions,118.8,0.34,3.53,7.7,64.2,19.1,102973693,hausse,67.0
+2026-12-09,ENX.PA,Euronext,actions,178.9,0.22,9.69,13.08,63.7,20.3,43558948,hausse,83.6
+2026-12-09,BVI.PA,Bureau Veritas,actions,32.57,0.0,8.71,17.07,71.0,27.1,43094773,neutre,80.7
+2026-12-09,AC.PA,Accor,actions,50.68,1.56,-3.36,10.01,58.5,28.6,39658587,hausse,65.6
+2026-12-09,AM.PA,Dassault Aviation,actions,345.0,2.62,10.44,23.74,78.6,27.4,15742394,neutre,80.4
+2026-12-09,FGR.PA,Eiffage,actions,112.4,-0.27,3.31,4.66,63.7,20.5,23137039,hausse,63.8
+2026-12-09,BOL.PA,Bolloré,actions,3.89,1.04,5.48,4.63,69.7,15.8,3915906,neutre,75.0
+2026-12-09,GTT.PA,GTT,actions,202.2,2.43,11.66,-4.45,66.5,24.9,23357302,neutre,65.6
+2026-12-09,ELIS.PA,Elis,actions,24.74,-0.16,0.73,8.99,62.9,15.7,7582445,hausse,66.8
+2026-12-09,NEX.PA,Nexans,actions,98.6,-20.61,-22.73,-30.66,30.1,84.3,26006546,baisse,4.1
+2026-12-09,RXL.PA,Rexel,actions,34.06,1.34,-5.55,-6.71,50.0,36.6,25034333,baisse,28.1
+2026-12-09,SPIE.PA,Spie,actions,48.24,1.09,4.82,8.86,69.7,21.9,12102527,hausse,73.2
+2026-12-09,SOI.PA,Soitec,actions,107.5,3.46,11.05,-23.84,51.2,97.3,36950642,neutre,49.3
+2026-12-09,VK.PA,Vallourec,actions,16.15,3.13,-16.95,-12.89,44.2,62.5,22646945,baisse,22.8
+2026-12-09,ATE.PA,Alten,actions,90.6,-0.82,5.1,30.08,63.5,24.3,3514080,hausse,90.3
+2026-12-09,SOP.PA,Sopra Steria,actions,194.8,-2.31,-0.92,22.21,52.2,28.3,7224042,hausse,69.3
+2026-12-09,AF.PA,Air France-KLM,actions,14.61,0.65,1.46,25.57,61.7,29.4,18859923,hausse,75.2
+2026-12-09,ETL.PA,Eutelsat,actions,1.74,1.99,-4.94,-7.08,52.4,85.8,2646375,neutre,35.1
+2026-12-09,UBI.PA,Ubisoft,actions,3.02,0.07,-33.01,-42.15,26.7,87.1,3023268,neutre,11.1
+2026-12-09,VIRI.PA,Viridien,actions,107.4,5.6,13.95,18.81,70.4,41.7,2511847,neutre,81.7
+2026-12-09,ASML.AS,ASML,actions,1200.0,-1.88,-11.83,-18.72,42.1,66.0,996382794,baisse,14.4
+2026-12-09,ADYEN.AS,Adyen,actions,843.9,-1.15,-3.3,-9.13,46.6,33.8,97724425,baisse,21.3
+2026-12-09,PRX.AS,Prosus,actions,32.01,2.12,-14.6,-9.43,47.4,45.2,145845425,neutre,31.7
+2026-12-09,INGA.AS,ING,actions,27.85,1.16,-6.51,-13.2,46.5,28.0,171147531,baisse,24.8
+2026-12-09,PHIA.AS,Philips,actions,26.94,0.04,-0.44,27.44,54.3,19.9,50722367,neutre,67.2
+2026-12-09,SAP.DE,SAP,actions,193.22,1.19,-7.97,9.0,47.4,34.2,464457768,baisse,50.0
+2026-12-09,SIE.DE,Siemens,actions,267.05,0.79,-1.66,0.91,52.5,36.7,272905732,neutre,51.7
+2026-12-09,ALV.DE,Allianz,actions,472.2,0.47,1.88,6.76,61.3,16.3,260735713,hausse,73.8
+2026-12-09,DTE.DE,Deutsche Telekom,actions,26.96,-0.52,4.01,-5.7,52.3,19.2,177384241,hausse,53.4
+2026-12-09,RHM.DE,Rheinmetall,actions,789.6,2.41,-7.47,-20.29,46.2,41.8,187813031,neutre,28.6
+2026-12-09,IFX.DE,Infineon,actions,46.22,1.01,-5.76,-21.06,46.6,65.8,227864964,baisse,19.9
+2026-12-09,ENEL.MI,Enel,actions,10.04,1.56,2.24,12.14,67.7,16.8,158430867,hausse,75.0
+2026-12-09,ISP.MI,Intesa Sanpaolo,actions,5.803,2.08,-5.7,-11.77,49.8,27.5,249687932,neutre,32.1
+2026-12-09,RACE.MI,Ferrari,actions,379.5,0.65,1.93,6.54,58.9,23.3,143410521,hausse,75.3
+2026-12-09,ITX.MC,Inditex,actions,59.78,0.34,-0.6,12.39,59.5,17.8,97514192,hausse,74.2
+2026-12-09,IBE.MC,Iberdrola,actions,23.14,-1.62,0.65,14.78,52.4,17.4,204049936,neutre,65.5
+2026-12-09,SAN.MC,Banco Santander,actions,10.76,1.38,-4.42,-15.51,48.4,33.3,232879048,neutre,22.5
+2026-12-09,NOVO-B.CO,Novo Nordisk,actions,285.15,1.19,5.03,3.15,59.5,25.1,1341985563,hausse,67.7
+2026-12-09,NOKIA.HE,Nokia,actions,7.334,1.69,-1.4,-22.95,50.0,71.9,106868296,neutre,26.1
+2026-12-09,AKE.PA,Arkema,actions,57.0,0.26,-1.47,0.0,57.0,23.4,14900134,hausse,55.9
+2026-12-09,AMUN.PA,Amundi,actions,100.1,1.01,3.09,5.87,67.2,22.0,16862337,hausse,75.1
+2026-12-09,BB.PA,Bic,actions,65.1,0.0,0.46,-2.4,54.3,13.0,1785866,neutre,63.6
+2026-12-09,BIM.PA,bioMérieux,actions,92.4,0.71,0.82,31.25,56.6,18.2,15053873,hausse,78.2
+2026-12-09,COFA.PA,Coface,actions,15.98,0.38,-1.11,0.44,53.2,11.1,1719364,hausse,57.6
+2026-12-09,DBG.PA,Derichebourg,actions,8.145,-1.09,-0.18,-12.28,57.1,39.2,1435662,neutre,46.4
+2026-12-09,DEC.PA,JCDecaux,actions,27.4,0.66,-0.58,12.57,55.1,26.9,5668258,neutre,65.8
+2026-12-09,DIM.PA,Sartorius Stedim Biotech,actions,236.8,-0.5,6.0,26.7,64.8,23.8,16277839,hausse,89.5
+2026-12-09,ERA.PA,Eramet,actions,16.79,0.96,-32.52,-62.87,27.0,84.7,4417206,neutre,5.5
+2026-12-09,FNAC.PA,Fnac Darty,actions,26.0,0.0,-25.39,-24.53,18.6,59.9,668482,neutre,5.3
+2026-12-09,FR.PA,Valeo,actions,11.51,0.13,3.51,-22.34,50.6,38.2,8728761,neutre,42.8
+2026-12-09,GET.PA,Getlink,actions,20.88,0.1,3.16,13.17,67.3,11.2,15102018,hausse,80.8
+2026-12-09,IPN.PA,Ipsen,actions,176.7,-1.67,6.45,12.48,64.5,20.7,17134271,hausse,72.4
+2026-12-09,IPS.PA,Ipsos,actions,35.76,0.73,-0.22,1.19,55.9,25.5,1938525,neutre,64.4
+2026-12-09,MF.PA,Wendel,actions,88.95,0.34,2.09,10.0,60.0,21.8,3153845,hausse,67.7
+2026-12-09,NK.PA,Imerys,actions,25.4,-0.39,0.55,8.36,61.6,24.5,1202182,hausse,69.8
+2026-12-09,RCO.PA,Rémy Cointreau,actions,60.25,1.26,14.65,42.98,70.0,52.6,5945804,neutre,88.4
+2026-12-09,RF.PA,Eurazeo,actions,51.0,1.59,3.16,7.05,61.5,20.7,3270443,hausse,77.0
+2026-12-09,RUI.PA,Rubis,actions,37.02,-0.27,4.87,2.95,61.1,18.1,4567156,hausse,77.0
+2026-12-09,SCR.PA,SCOR,actions,37.9,0.05,8.1,16.19,71.2,20.1,13309838,neutre,88.6
+2026-12-09,SK.PA,SEB,actions,53.4,0.95,-8.01,-5.9,48.8,30.3,3003179,neutre,43.1
+2026-12-09,SW.PA,Sodexo,actions,64.6,-0.62,4.79,14.54,71.8,15.7,15616050,neutre,87.3
+2026-12-09,TE.PA,Technip Energies,actions,35.3,2.8,-0.11,19.82,62.6,31.1,9958975,hausse,69.7
+2026-12-09,TFI.PA,TF1,actions,6.47,-0.61,0.08,-4.36,60.6,17.7,1073693,hausse,56.5
+2026-12-09,TRI.PA,Trigano,actions,128.4,-0.16,-5.52,-10.53,51.4,23.1,2406636,neutre,43.1
+2026-12-09,VCT.PA,Vicat,actions,66.7,0.91,-2.2,7.75,60.4,27.2,3590793,hausse,61.0
+2026-12-09,VIRP.PA,Virbac,actions,374.0,0.94,4.62,20.06,71.7,22.7,1482450,neutre,87.6
+2026-12-09,VIV.PA,Vivendi,actions,1.634,0.12,-1.03,6.94,55.0,26.4,2230483,hausse,54.0
+2026-12-09,WLN.PA,Worldline,actions,10.2,2.0,-10.05,-24.07,50.9,83.8,5217286,neutre,23.5
+2026-12-09,EXA.PA,Exail Technologies,actions,129.9,1.09,3.42,4.42,86.9,4.7,3069088,neutre,69.5
+2026-12-09,AYV.PA,Ayvens,actions,10.15,-2.03,2.47,-6.11,60.6,26.9,8843143,hausse,57.8
+2026-12-09,PLX.PA,Pluxee,actions,11.98,-2.2,-3.85,-20.56,39.2,26.4,1597513,baisse,22.6
+2026-12-09,OPM.PA,OPmobility,actions,9.685,0.99,2.22,-20.16,53.6,31.2,1056878,neutre,44.0
+2026-12-09,FRVIA.PA,Forvia,actions,8.9,2.11,2.89,-7.2,54.3,57.0,8149260,neutre,46.1
+2026-12-09,TKO.PA,Tikehau Capital,actions,16.64,0.48,-1.54,-1.42,55.4,27.3,3468115,neutre,43.2
+2026-12-09,ANTIN.PA,Antin Infrastructure Partners,actions,7.54,0.53,-1.95,-1.96,51.6,24.2,390662,neutre,39.2
+2026-12-09,VU.PA,Vusion,actions,140.6,-1.19,-0.99,17.85,47.7,57.2,10298932,neutre,53.5
+2026-12-09,ADP.PA,Aéroports de Paris (ADP),actions,119.9,-0.58,1.52,10.1,57.8,24.8,19109122,hausse,69.3
+2026-12-09,ELIOR.PA,Elior,actions,1.696,-1.57,-12.76,-13.78,41.9,50.5,1044947,baisse,12.6
+2026-12-09,EXENS.PA,Exosens,actions,65.4,2.75,21.56,19.34,67.7,72.4,7085327,neutre,77.3
+2026-12-09,AD.AS,Ahold Delhaize,actions,35.4,-1.34,1.03,14.97,55.0,19.2,84223621,hausse,70.6
+2026-12-09,WKL.AS,Wolters Kluwer,actions,94.32,1.09,7.89,42.39,67.7,29.1,72932602,hausse,91.0
+2026-12-09,HEIA.AS,Heineken,actions,86.26,-0.71,2.37,22.74,62.4,14.9,57852002,hausse,81.0
+2026-12-09,UCG.MI,UniCredit,actions,80.8,2.28,0.57,-1.35,60.3,32.7,460837378,hausse,58.6
+2026-12-09,ENI.MI,Eni,actions,24.66,0.59,2.65,7.06,53.9,19.8,149213859,neutre,71.6
+2026-12-09,ITP.PA,Interparfums,actions,36.78,0.22,0.6,30.15,60.4,11.0,2324632,hausse,82.1
+2026-12-09,CLARI.PA,Clariane,actions,4.63,0.04,34.67,15.58,75.0,127.5,9903426,neutre,70.4
+2026-12-09,TIT.MI,Telecom Italia,petites,5.571,0.38,-3.25,-26.84,49.1,23.4,12810030,neutre,31.2
+2026-12-09,DBV.PA,DBV Technologies,petites,1.449,-0.21,-27.77,-30.93,36.2,89.2,2988136,baisse,3.3
+2026-12-09,ALSEN.PA,Sensorion,petites,6.78,-3.46,-15.88,-40.53,34.4,57.2,68250,baisse,5.1
+2026-12-09,NANO.PA,Nanobiotix,petites,28.5,-5.38,-1.79,-8.95,53.5,66.0,3177579,hausse,30.6
+2026-12-09,GNFT.PA,Genfit,petites,11.16,-6.53,5.08,-14.29,51.1,66.7,3088194,hausse,39.9
+2026-12-09,VLA.PA,Valneva,petites,2.327,-0.81,-10.19,-19.43,40.0,36.5,1050506,baisse,11.8
+2026-12-09,ALBPS.PA,Biophytis,petites,0.0309,-0.96,-25.18,-41.14,44.2,109.3,624568,baisse,7.5
+2026-12-09,ALHPI.PA,Hopium,petites,0.0021,0.0,-16.0,-40.0,30.1,70.1,14643,baisse,
+2026-12-09,ALMKT.PA,Mauna Kea Technologies,petites,0.0874,2.82,-6.62,-42.95,42.6,62.7,40629,baisse,
+2026-12-09,ALTHE.PA,Theranexus,petites,0.564,0.71,-11.87,-13.5,41.1,47.7,32279,baisse,
+2026-12-09,ALAFY.PA,Afyren,petites,2.19,0.46,-1.35,-19.04,55.3,52.1,21717,neutre,
+2026-12-09,ALCLS.PA,Cellectis,petites,0.777,-1.46,-25.93,-70.5,31.6,77.2,379385,baisse,1.8
+2026-12-09,ALEO2.PA,Eo2,petites,2.64,-1.49,-0.75,-2.94,51.5,71.2,456,neutre,
+2026-12-09,ALDNE.PA,Don't Nod,petites,0.065,-0.61,-1.52,-83.71,32.6,118.2,1262,neutre,
+2026-12-09,ALPAT.PA,Plant Advanced Technologies,petites,3.42,-1.16,-14.07,-20.83,21.0,23.3,2914,neutre,
+2026-12-09,ALNFL.PA,NFL Biosciences,petites,0.3205,-0.47,-18.03,-61.85,33.2,42.2,18439,baisse,
+2026-12-09,ALCJ.PA,Crossject,petites,1.162,-4.44,-13.54,-15.8,31.1,31.2,142229,baisse,12.1
+2026-12-09,ALCOX.PA,Nicox,petites,0.237,-1.25,-17.71,-31.1,18.9,18.0,40424,neutre,
+2026-12-09,IVA.PA,Inventiva,petites,0.4545,-84.62,-86.47,-86.63,17.3,309.0,2165584,neutre,0.4
+2026-12-09,ALMDG.PA,MDxHealth,petites,6.91,-0.14,-7.25,-30.34,25.4,14.7,43425,neutre,
+2026-12-09,ALQGC.PA,Quantum Genomics,petites,0.0721,0.0,0.0,0.0,50.0,0.0,0,neutre,
+2026-12-09,ALVAL.PA,Valbiotis,petites,0.606,-1.62,-0.49,-22.31,47.9,73.7,63947,neutre,22.8
+2026-12-09,ALNOV.PA,Novacyt,petites,0.391,-0.76,-8.86,-22.73,38.5,40.1,67228,baisse,10.6
+2026-12-09,ALBOO.PA,Boostheat,petites,0.418,0.72,16.11,-33.01,68.0,110.3,485,neutre,
+2026-12-09,ALLHB.PA,Les Hôtels Baverez,petites,75.0,0.0,4.9,3.45,74.0,10.2,10035,neutre,
+2026-12-09,ALENT.PA,Entech,petites,0.352,0.57,-28.16,-44.13,25.8,48.5,14879,neutre,
+2026-12-09,ALWEC.PA,We.Connect,petites,25.1,0.4,2.45,1.21,56.2,29.7,55508,hausse,53.2
+2026-12-09,ALKAL.PA,Kalray,petites,3.01,0.33,-13.01,-48.63,40.1,81.7,332002,baisse,4.2
+2026-12-09,ALOKW.PA,Okwind,petites,0.1595,6.33,-6.73,-36.96,43.6,66.8,2083,baisse,
+2026-12-09,ALLPL.PA,Lepermislibre,petites,0.0364,0.55,-33.09,-36.14,36.7,98.4,2579,baisse,
+2026-12-09,ALHRS.PA,Hydrogen Refueling Solutions,petites,0.552,0.0,-10.39,-47.92,22.4,11.1,7595,neutre,
+2026-12-09,ALMCE.PA,McPhy,petites,4.96,0.81,-7.29,-11.43,40.8,26.4,7108,baisse,
+2026-12-09,ALNXT.PA,Nextedia,petites,0.244,-2.01,-2.4,-26.51,45.1,60.8,10162,baisse,
+2026-12-09,ALVIA.PA,Visiativ,petites,9.35,0.0,55.83,10.0,74.1,149.5,351,neutre,
+2026-12-09,ALDLT.PA,Delta Drone,petites,26.1,3.16,15.49,-17.67,63.1,55.3,86717,hausse,56.4
+2026-12-09,ALSPW.PA,Spineway,petites,0.0891,2.18,-4.6,-26.49,41.0,33.5,3142,baisse,
+2026-12-09,ALUVI.PA,Uv Germi,petites,2.17,-1.81,-6.47,-22.5,32.4,39.9,2342,baisse,
+2026-12-09,ALEUP.PA,Europlasma,petites,0.9,-7.22,-55.0,-77.5,19.7,113.2,8416,neutre,
+2026-12-09,ALVDM.PA,Voluntis,petites,180.0,0.0,0.0,0.56,68.0,1.0,2564098,hausse,63.4
+2026-12-09,ALBIO.PA,Biosynex,petites,0.752,-0.27,-10.26,-16.63,42.8,47.2,5714,baisse,
+2026-12-09,ALTXC.PA,Texcell,petites,9.1,0.0,0.0,1.11,56.3,4.9,6774,hausse,
+2026-12-09,ALDBT.PA,DBT,petites,0.053,-5.36,15.22,-35.37,49.4,118.5,290738,neutre,37.2
+2026-12-09,ALSAF.PA,Safe,petites,0.64,0.0,0.0,0.0,51.0,0.0,0,neutre,
+2026-12-09,ALIMP.PA,Implanet,petites,0.1292,-0.46,-0.62,-23.91,44.8,118.2,22456,baisse,
+2026-12-09,ADOC.PA,Adocia,petites,3.146,-4.55,-17.21,-13.76,44.5,78.3,1690171,neutre,14.8
+2026-12-09,ALHEX.PA,Hexaom,petites,21.8,0.93,5.83,-6.44,58.7,32.4,102899,neutre,57.8
+2026-12-09,SAB.MC,Banco de Sabadell,petites,3.551,0.54,-5.73,-4.85,48.4,26.4,49957401,neutre,30.3
+2026-12-09,SPM.MI,Saipem,petites,5.256,3.06,22.72,21.86,73.6,43.4,82076170,neutre,86.1
+2026-12-09,BMPS.MI,Monte dei Paschi,petites,11.02,1.72,-4.97,-8.0,51.1,25.7,73814916,neutre,36.8
+2026-12-09,ENR.DE,Siemens Energy,petites,128.7,1.76,7.39,-10.79,52.2,57.1,317468698,neutre,44.8
+2026-12-09,ALPHA.AT,Alpha Bank,petites,4.412,1.33,-6.38,-6.59,50.7,40.3,35712563,hausse,36.1
+2026-12-09,EUROB.AT,Eurobank,petites,4.933,0.88,3.67,7.46,59.9,35.5,63834896,hausse,68.2
+2026-12-09,ETE.AT,Banque nationale de Grèce,petites,16.92,1.68,-0.6,-0.91,54.9,33.2,49571907,hausse,50.3
+2026-12-09,MAU.PA,Maurel & Prom,petites,6.54,-0.15,-7.76,-19.66,33.7,22.8,827536,baisse,16.2
+2026-12-09,ATO.PA,Atos,petites,23.74,-1.74,-3.96,-4.35,54.7,45.9,2876888,neutre,45.9
+2026-12-09,CRI.PA,Chargeurs,petites,7.23,-1.77,-6.47,-13.1,42.6,21.4,52901,baisse,22.9
+2026-12-09,ALLIX.PA,Wallix,petites,25.5,3.45,11.84,19.16,70.0,34.8,313099,neutre,87.9
+2026-12-09,EKI.PA,Ekinops,petites,2.865,0.53,23.23,21.66,73.3,69.7,282774,neutre,82.7
+2026-12-09,ALNRG.PA,Energisme,petites,3.9,3.72,14.37,2.63,60.1,60.2,11245,hausse,
+2026-12-09,ALPRI.PA,Prismaflex,petites,6.12,0.0,-19.69,-36.78,11.5,24.8,1894,neutre,
+2026-12-09,ALGIL.PA,Groupe Guillin,petites,19.6,0.26,-1.75,-5.31,49.1,18.0,66296,neutre,39.4
+2026-12-09,ALSGD.PA,Smart Good Things,petites,0.0781,-0.13,-11.25,-20.39,37.2,41.8,30062,baisse,
+2026-12-09,ALMOU.PA,Moulinvest,petites,21.7,6.9,6.37,-3.56,67.0,27.9,13718,neutre,
+2026-12-09,MLHK.PA,Hunyvers,petites,27.4,-2.14,-7.74,-21.49,41.5,67.9,18438,baisse,
+2026-12-09,ALAGO.PA,e-Pango,petites,0.1285,-5.58,-23.15,-26.57,44.5,101.4,92833,baisse,18.9
+2026-12-09,ALDEL.PA,Delfingen,petites,35.7,-0.56,2.0,21.02,61.4,31.7,47470,hausse,
+2026-12-09,ALTUV.PA,Tuvalu,petites,0.882,-0.9,10.8,-32.15,60.7,42.4,19558,neutre,

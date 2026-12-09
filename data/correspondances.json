@@ -898,7 +898,7 @@
   "boursorama": "1rPALTXC",
   "ft": "ALTXC:PAR",
   "echecs": {
-   "boursorama": 2
+   "boursorama": 3
   }
  },
  "VIRP.PA": {
@@ -924,6 +924,11 @@
  "COFA.PA": {
   "boursorama": "1rPCOFA",
   "ft": "COFA:PAR",
+  "echecs": {}
+ },
+ "ALMDG.PA": {
+  "boursorama": "1rPALMDG",
+  "ft": "ALMDG:PAR",
   "echecs": {}
  }
 }
