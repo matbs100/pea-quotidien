@@ -42,7 +42,10 @@ Une leçon par ligne, datée, 60 lignes au plus. Relue chaque nuit avant de trav
 - 2026-12-07 · Nuit sans changement ; études (a) GitHub et (b) AdminLTE faites sur liens vus en recherche (pas de 404). (c) pages Claude et (d) Shopify à faire demain.
 - 2026-12-08 · Regarder aussi 1280 px : une ellipse coupait le badge « n sources » (D-20261208-1) ; retour à la ligne plutôt que troncature. Devoirs : en-têtes collants Top 30, (c)(d)(a).
 
+- 2026-12-09 · Nuit sans changement ; devoir 126 rejeté avec preuve dans le code. Études (c), (d), (a) à faire en premier demain.
+
 ## Ce qui a été annulé, et pourquoi
+- 2026-12-09 · En-têtes collants Top 30 rejetés : cellules déjà étiquetées (« 1 mois »…), aucune colonne sans nom.
 
 ## Erreurs à ne plus refaire
 - 2026-11-15 · Ma capture cliquait sur la bulle de risque au lieu d'ouvrir la fiche : ouvrir une fiche par l'adresse #code.
