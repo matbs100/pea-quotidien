@@ -1,14 +1,14 @@
 {
- "maj": "2026-12-02",
+ "maj": "2026-12-09",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPALBIO/",
   "isin": "FR0011005933",
   "pea_bourso": true,
   "secteur": "Équipement médical",
-  "valorisation": "15 MEUR",
+  "valorisation": "14 MEUR",
   "per_annee": "2026",
   "nb_titres": "18 748 031",
-  "capitalisation": "14,66 MEUR",
+  "capitalisation": "14,25 MEUR",
   "marche": "Euronext Growth Paris",
   "site": "https://www.biosynex.com/",
   "pays": "France"
