@@ -352,5 +352,77 @@
   "jour": "2026-12-08",
   "preuve": "Boursorama (page 1rTCACC) ouverte à 12 h 35 : la page affiche une valeur datée du 08/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur liquidative connue (04/12), décalage normal d'un ETF peu échangé à l'ouverture.",
   "le": "2026-12-08"
+ },
+ {
+  "alerte": "HLT.PA : cours daté du 2026-12-07",
+  "jour": "2026-12-09",
+  "preuve": "Boursorama (page 1rTHLT) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
+  "le": "2026-12-09"
+ },
+ {
+  "alerte": "UTI.PA : cours daté du 2026-12-07",
+  "jour": "2026-12-09",
+  "preuve": "Boursorama (page 1rTUTI) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
+  "le": "2026-12-09"
+ },
+ {
+  "alerte": "PINR.PA : cours daté du 2026-12-07",
+  "jour": "2026-12-09",
+  "preuve": "Boursorama (page 1rTPINR) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
+  "le": "2026-12-09"
+ },
+ {
+  "alerte": "INS.PA : cours daté du 2026-12-07",
+  "jour": "2026-12-09",
+  "preuve": "Boursorama (page 1rTINS) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
+  "le": "2026-12-09"
+ },
+ {
+  "alerte": "CD8.PA : cours daté du 2026-12-07",
+  "jour": "2026-12-09",
+  "preuve": "Boursorama (page 1rTCD8) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
+  "le": "2026-12-09"
+ },
+ {
+  "alerte": "TRV.PA : cours daté du 2026-12-07",
+  "jour": "2026-12-09",
+  "preuve": "Boursorama (page 1rTTRV) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
+  "le": "2026-12-09"
+ },
+ {
+  "alerte": "CACC.PA : cours daté du 2026-12-07",
+  "jour": "2026-12-09",
+  "preuve": "Boursorama (page 1rTCACC) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
+  "le": "2026-12-09"
+ },
+ {
+  "alerte": "ETZ.PA : cours daté du 2026-12-07",
+  "jour": "2026-12-09",
+  "preuve": "Boursorama (page 1rTETZ) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
+  "le": "2026-12-09"
+ },
+ {
+  "alerte": "ALTXC.PA : cours daté du 2026-12-07",
+  "jour": "2026-12-09",
+  "preuve": "Boursorama (page 1rPALTXC) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
+  "le": "2026-12-09"
+ },
+ {
+  "alerte": "ALNXT.PA : cours daté du 2026-12-07",
+  "jour": "2026-12-09",
+  "preuve": "Boursorama (page 1rPALNXT) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
+  "le": "2026-12-09"
+ },
+ {
+  "alerte": "CRI.PA : cours daté du 2026-12-07",
+  "jour": "2026-12-09",
+  "preuve": "Boursorama (page 1rPCRI) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
+  "le": "2026-12-09"
+ },
+ {
+  "alerte": "ALIMP.PA : cours daté du 2026-12-07",
+  "jour": "2026-12-09",
+  "preuve": "Boursorama (page 1rPALIMP) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
+  "le": "2026-12-09"
  }
 ]
