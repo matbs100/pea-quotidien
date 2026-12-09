@@ -1727,6 +1727,11 @@ function notePetitPrix(m) {
   const cts = Math.abs(m.prix - m.prix / (1 + m.var_1j / 100));
   return `<p class="aide-pp">Petit prix : pour un titre sous 1 €, un écart de ${fr(cts, 3)} € suffit à faire ${pct(m.var_1j)}. Le pourcentage paraît fort, le montant reste faible.</p>`;
 }
+// mention « ETF d'un seul secteur » (D-20261209-1) : un fonds limité à un secteur est moins diversifié, d'où un risque plus élevé
+function noteSecteur(m) {
+  if (m.categorie !== "etf" || !/Technologie|Santé|Banques|Assurance|Consommation|Matériaux|Industrie|Services aux collectivités|Immobilier/i.test(m.nom || "")) return "";
+  return `<p class="aide-pp">ETF d'un seul secteur : il ne réunit que des entreprises d'une même branche, donc il est moins diversifié qu'un ETF sur un grand indice et son niveau de risque est souvent plus élevé (voir « Risque » plus bas). Information, pas un conseil.</p>`;
+}
 function ouvrir(t, pousser = true) {
   const m = TOUS[t]; if (!m) return;
   FICHE = m;
@@ -1746,6 +1751,7 @@ function ouvrir(t, pousser = true) {
   const devise = det.devise || deviseDe(m);
   H.push(`<div class="f-prix"><span class="big">${fr(m.prix, dec(m.prix))}${devise ? ` <small style="font-size:1rem;color:var(--muted)">${devise}</small>` : ""}</span><span class="num ${sens(m.var_1j)}">${pct(m.var_1j)} ${estFonds(m) ? "depuis la valeur précédente" : "sur la dernière séance"}</span>${vf(m)}</div>`);
   H.push(notePetitPrix(m));
+  H.push(noteSecteur(m));
   const etf = m.categorie === "indices" ? etfIndice(t) : null;
   if (etf) H.push(`<p class="note" style="margin-top:10px">Un indice ne s'achète pas directement. Une part d'un ETF éligible au PEA qui le suit coûte :</p>
     <button type="button" class="f-etf" data-ouvrir="${esc(etf.ticker)}">${fr(etf.prix, dec(etf.prix))}\u00a0€ <small>${esc(etf.nom)} · ${esc(etf.ticker)}${etf.date_cours && etf.date_cours !== D.date ? " · cours du " + dateCourte(etf.date_cours) : ""} ›</small></button>`);

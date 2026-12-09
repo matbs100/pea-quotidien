@@ -1724,6 +1724,27 @@ console.log(el.innerHTML);
 
 
 @test
+def note_secteur():
+    """D-20261209-1 : la mention « ETF d'un seul secteur » n'apparaît que pour un ETF sectoriel ; texte neutre, sans conseil."""
+    modele = (SCRIPTS / "modele.html").read_text(encoding="utf-8")
+    bloc = re.search(r"function noteSecteur\(m\) \{.*?\n\}\n", modele, re.S)
+    assert bloc, "fonction introuvable"
+    node = shutil.which("node")
+    if not node:
+        REMARQUES.append("node absent : note secteur non exécutée")
+        return
+    essai = bloc.group(0) + """
+console.log(JSON.stringify([noteSecteur({categorie: "etf", nom: "Amundi Stoxx Europe 600 Banques"}), noteSecteur({categorie: "etf", nom: "Amundi PEA Nasdaq-100"}), noteSecteur({categorie: "actions", nom: "Banques Populaires"})]));
+"""
+    r = subprocess.run([node, "-e", essai], capture_output=True, text=True, timeout=60)
+    assert r.returncode == 0, r.stderr[-300:]
+    a, b, c = json.loads(r.stdout)
+    assert "seul secteur" in a and "pas un conseil" in a, a
+    assert b == c == "", (b, c)
+    assert not re.search(r"achet|vend|conseill", a, re.I), a
+
+
+@test
 def note_petit_prix():
     """D-20261203-1 : « petit prix » seulement sous 1 € avec plus de 25 % d'écart ; texte neutre, sans conseil."""
     modele = (SCRIPTS / "modele.html").read_text(encoding="utf-8")

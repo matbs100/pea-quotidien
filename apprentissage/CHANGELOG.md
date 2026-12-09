@@ -5,6 +5,10 @@ tags: [pea, agent, apprentissage]
 
 Du plus récent au plus ancien. Chaque entrée commence par `## AAAA-MM-JJ · titre` : la fiche du jour affiche la plus récente.
 
+## 2026-12-09 · Mention « ETF d'un seul secteur » (Chef, D-20261209-1)
+
+Sur la fiche détaillée d'un ETF sectoriel (banques, santé, technologie, assurance, industrie, immobilier…), une phrase explique qu'un ETF limité à un seul secteur est moins diversifié qu'un ETF sur un grand indice, donc souvent plus risqué. Rien n'est retiré, aucun conseil. Source d'inspiration : DIC de l'ETF Amundi Euro Stoxx Banks (risque 5 sur 7), idée n° 127.
+
 ## 2026-12-08 · Badge « n sources » des cartes des marchés jamais coupé sur grand écran (Design, D-20261208-1)
 
 Sur ordinateur, le badge de vérification (« 3 sources ») de certaines cartes était tronqué par « … ». Le nom de l'indice passe maintenant à la ligne et le badge s'affiche en entier dessous, comme sur téléphone.

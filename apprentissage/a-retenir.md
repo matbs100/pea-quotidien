@@ -28,3 +28,4 @@ Ce que l'agent de nuit retient, une ligne par nuit (généré par `scripts/obsid
 - **06/12** : Un chiffre trouvé dans un article n'a de valeur que daté : l'article de Wall Street « records » semblait de la semaine, il datait de janvier 2026. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-06|journal]]
 - **07/12** : Une règle ne se juge que sur des données qui n'ont pas servi à la régler. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-07|journal]]
 - **08/12** : Un article se date par son corps, pas par le bandeau de la page : un site peut afficher des cours du jour autour d'un texte de l'an dernier. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-08|journal]]
+- **09/12** : Un ETF d'un seul secteur (banques) est classé plus risqué (5 sur 7) qu'un indice large, car la diversification est réduite. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-09|journal]]

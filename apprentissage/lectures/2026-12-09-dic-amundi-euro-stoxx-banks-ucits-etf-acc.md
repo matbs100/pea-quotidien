@@ -6,7 +6,7 @@ url: https://www.amundietf.fr/pdfDocuments/kid-priips/LU1829219390/FRA/FRA
 publie_le: 2026-09-30
 lu_le: 2026-12-09
 lu_par: nuit
-statut: ⏳ à vérifier
+statut: ✅ relue le 2026-12-09
 ---
 # 📄 DIC Amundi Euro Stoxx Banks UCITS ETF Acc
 
@@ -25,4 +25,4 @@ Ce document d'informations clés (DIC) présente un ETF qui suit l'indice des gr
 - Piste « nouveaux fonds » : BNKE.PA dans `pilotage/candidats.md` ; idée n° 127 (secteur unique : rappeler que le risque 5/7 tient à la concentration).
 
 ## Vérification du chef
-- (le chef relit : le lien ouvre bien ce PDF, le résumé est fidèle, rien n'est copié)
+- ✅ relue le 2026-12-09 : PDF ouvert (pypdf) ; PEA ≥ 75 % d actions UE, risque 5 sur 7, aucun coût d entrée, 0,30 % par an : chiffres retrouvés, résumé en mots propres. Le ticker BNKE vient de la fiche mensuelle, pas du DIC : bien signalé.
