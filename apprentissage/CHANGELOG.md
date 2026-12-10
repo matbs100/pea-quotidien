@@ -5,6 +5,10 @@ tags: [pea, agent, apprentissage]
 
 Du plus récent au plus ancien. Chaque entrée commence par `## AAAA-MM-JJ · titre` : la fiche du jour affiche la plus récente.
 
+## 2026-12-10 · Les moyennes mobiles du graphique sont expliquées (Design, D-20261210-1)
+
+Une phrase simple apparaît sous la légende quand on active « Moyennes mobiles ». Rien n'est retiré.
+
 ## 2026-12-09 · Mention « ETF d'un seul secteur » (Chef, D-20261209-1)
 
 Sur la fiche détaillée d'un ETF sectoriel (banques, santé, technologie, assurance, industrie, immobilier…), une phrase explique qu'un ETF limité à un seul secteur est moins diversifié qu'un ETF sur un grand indice, donc souvent plus risqué. Rien n'est retiré, aucun conseil. Source d'inspiration : DIC de l'ETF Amundi Euro Stoxx Banks (risque 5 sur 7), idée n° 127.

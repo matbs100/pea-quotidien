@@ -242,6 +242,7 @@ body.fige { overflow: hidden; }
 .g-info b { color: var(--ink); font-weight: 500; }
 .g-leg { font-size: 12px; color: var(--muted); padding: 4px 10px 6px; }
 .onglets select.chip { max-width: 100%; appearance: auto; }
+.g-aide { display: block; margin-top: 4px; font-size: 13px; line-height: 1.4; }
 .g-leg i { display: inline-block; width: 18px; border-top: 2px dashed; vertical-align: middle; margin-right: 4px; }
 dl.kv { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap: 8px; margin: 0; }
 dl.kv div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; }
@@ -1480,7 +1481,7 @@ function graphe(zone, det) {
       mms = [[moyenne(base, n1).slice(i0), "var(--amber)", l1, "6 3", "dashed"], [moyenne(base, n2).slice(i0), "var(--muted)", l2, "1.5 3", "dotted"]];
       mms.forEach(([l]) => l.forEach((v) => { if (v != null) ys.push(v); }));
       leg.hidden = false;
-      leg.innerHTML = mms.map(([, c, l, , st]) => `<span style="margin-right:14px"><i style="border-color:${c};border-top-style:${st}"></i>moyenne ${l}</span>`).join("");
+      leg.innerHTML = mms.map(([, c, l, , st]) => `<span style="margin-right:14px"><i style="border-color:${c};border-top-style:${st}"></i>moyenne ${l}</span>`).join("") + `<span class="g-aide">Une moyenne mobile est la moyenne des derniers prix : elle lisse les à-coups et montre la tendance.</span>`;
     } else leg.hidden = true;
     const mn = Math.min(...ys), mx = Math.max(...ys), marge = (mx - mn) * 0.08 || Math.abs(mx) * 0.01 || 1;
     const y0 = mn - marge, y1 = mx + marge;
