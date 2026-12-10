@@ -930,5 +930,10 @@
   "boursorama": "1rPALMDG",
   "ft": "ALMDG:PAR",
   "echecs": {}
+ },
+ "RF.PA": {
+  "boursorama": "1rPRF",
+  "ft": "RF:PAR",
+  "echecs": {}
  }
 }
