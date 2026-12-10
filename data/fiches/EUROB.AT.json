@@ -1,13 +1,6 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-10",
  "infos": {
-  "secteur": "Financial Services",
-  "pays": "Greece",
-  "site": "https://www.eurobank.gr",
-  "source_infos": "Yahoo Finance",
-  "valorisation": "16 642 MEUR",
-  "per": "11,63",
-  "rendement": "2,83%",
-  "effectif": "12 274"
+  "source_infos": "Yahoo Finance"
  }
 }
