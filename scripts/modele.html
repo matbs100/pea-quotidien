@@ -1646,10 +1646,9 @@ function blocCaract(m, inf, det, t) {
   if (m.categorie === "etf") L.push(["Risque de change", "Le prix est en euros, mais si l'ETF suit des actions étrangères (américaines, japonaises, émergentes…), sa valeur monte ou baisse aussi avec leurs devises face à l'euro, sauf s'il est couvert contre le change (« Hedged » dans son nom)."]);
   else if (devise && devise !== "EUR" && PLACEMENT.includes(m.categorie)) L.push(["Risque de change", `Cotée en ${esc(devise)} : sa valeur en euros dépend aussi du taux de change.`]);
   if (m.categorie === "etf") {
-    const synth = (inf.replication || "").toLowerCase().startsWith("synth");
     const capi = (inf.affectation || "").toLowerCase().startsWith("capi");
     L.push(["Société de gestion", inf.societe], ["Catégorie Morningstar", inf.categorie_ms], ["Classe d'actifs", inf.classe], ["Zone géographique", inf.zone],
-      ["Réplication", inf.replication && (inf.replication + (synth ? " : l'ETF détient des actions européennes et échange leur performance contre celle de l'indice, ce qui le rend éligible au PEA" : " : l'ETF détient directement les titres de l'indice"))],
+      ["Réplication", inf.replication && (inf.replication + texteReplication(inf.replication))],
       ["Dividendes", inf.affectation && (inf.affectation + (capi ? " : réinvestis automatiquement dans l'ETF" : " : versés sur ton compte"))],
       ["Date de création", inf.creation], ["Actif net (taille du fonds)", inf.actif_net && esc(inf.actif_net)], ["Forme juridique", inf.forme]);
   } else if (PLACEMENT.includes(m.categorie)) {
@@ -1729,6 +1728,12 @@ function notePetitPrix(m) {
   return `<p class="aide-pp">Petit prix : pour un titre sous 1 €, un écart de ${fr(cts, 3)} € suffit à faire ${pct(m.var_1j)}. Le pourcentage paraît fort, le montant reste faible.</p>`;
 }
 // mention « ETF d'un seul secteur » (D-20261209-1) : un fonds limité à un secteur est moins diversifié, d'où un risque plus élevé
+// Phrase d'explication du mode de réplication d'un ETF ; la réplication synthétique ajoute le risque de contrepartie (DIC Amundi, p. 2).
+function texteReplication(r) {
+  if (!r) return "";
+  if (String(r).toLowerCase().startsWith("synth")) return r + " : l'ETF détient des actions européennes et échange leur performance contre celle de l'indice, ce qui le rend éligible au PEA. Ce contrat d'échange est conclu avec une banque : si elle faillit, l'ETF peut en souffrir (risque de contrepartie)";
+  return r + " : l'ETF détient directement les titres de l'indice";
+}
 function noteSecteur(m) {
   if (m.categorie !== "etf" || !/Technologie|Santé|Banques|Assurance|Consommation|Matériaux|Industrie|Services aux collectivités|Immobilier/i.test(m.nom || "")) return "";
   return `<p class="aide-pp">ETF d'un seul secteur : il ne réunit que des entreprises d'une même branche, donc il est moins diversifié qu'un ETF sur un grand indice et son niveau de risque est souvent plus élevé (voir « Risque » plus bas). Information, pas un conseil.</p>`;

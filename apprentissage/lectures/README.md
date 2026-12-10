@@ -8,7 +8,8 @@ Ce fichier est refait par `python scripts/lectures.py index`.
 
 | Lu le | Fiche de lecture | Organisme | Document | Statut |
 |---|---|---|---|---|
-| 2026-12-09 | [[2026-12-09-dic-amundi-euro-stoxx-banks-ucits-etf-acc\|DIC Amundi Euro Stoxx Banks UCITS ETF Acc]] | Amundi ETF | [PDF](https://www.amundietf.fr/pdfDocuments/kid-priips/LU1829219390/FRA/FRA) | ⏳ à vérifier |
+| 2026-12-10 | [[2026-12-10-dic-amundi-pea-s-p-500-ucits-etf-eur-hedged-acc\|DIC Amundi PEA S&P 500 UCITS ETF EUR Hedged Acc]] | Amundi ETF | [PDF](https://www.amundietf.fr/pdfDocuments/kid-priips/FR0011871136/FRA/FRA) | ⏳ à vérifier |
+| 2026-12-09 | [[2026-12-09-dic-amundi-euro-stoxx-banks-ucits-etf-acc\|DIC Amundi Euro Stoxx Banks UCITS ETF Acc]] | Amundi ETF | [PDF](https://www.amundietf.fr/pdfDocuments/kid-priips/LU1829219390/FRA/FRA) | ✅ relue le 2026-12-09 |
 | 2026-12-08 | [[2026-12-08-bulletin-economique-de-la-bce-numero-5-2026\|Bulletin économique de la BCE, numéro 5 / 2026]] | Banque centrale européenne | [PDF](https://www.ecb.europa.eu/pub/pdf/ecbu/eb202605.fr.pdf) | ✅ relue le 2026-12-08 |
 | 2026-12-07 | [[2026-12-07-algorithmic-trading-strategy-development-and-optimisation-pr\|Algorithmic Trading Strategy Development and Optimisation (projet étudiant, S&P 500)]] | arXiv (Singapore Institute of Technology) | [PDF](https://arxiv.org/pdf/2603.15848) | ✅ relue le 2026-12-07 |
 | 2026-12-06 | [[2026-12-06-stoxx-index-methodology-guide-portfolio-based-indices-aout-2\|STOXX Index Methodology Guide (portfolio based indices), août 2024]] | STOXX | [PDF](https://www.stoxx.com/document/News/2024/August/stoxx_index_guide_4518232612.pdf) | ⏳ à vérifier |

@@ -47,6 +47,7 @@ Ce dossier fait partie du dépôt GitHub, et il arrive dans Obsidian avec la fic
 - Il n'exécute jamais de code téléchargé.
 
 ## Journaux
+- [2026-12-10](journal/2026-12-10.md) : éligibilité 250 oui, presse des 8-9/12 et Fed, DIC PSPH, risque de contrepartie des ETF synthétiques (D-20261210-2)
 - [2026-12-09](journal/2026-12-09.md) : éligibilité 250 oui (Chargeurs tranché), presse des 7-8/12, DIC Amundi Banks, aucun changement de code
 - [2026-12-08](journal/2026-12-08.md) : éligibilité 249 oui (Siemens Energy tranché), presse du 04/12 recoupée, lecture BCE n° 5, 3 pistes de fonds ; aucune modification du programme
 - [2026-12-07](journal/2026-12-07.md) : éligibilité 248 oui (Eiffage, Telekom, Sabadell), Siemens Energy devenue Omterra, presse du 04/12, lecture arXiv ; aucune modification du programme

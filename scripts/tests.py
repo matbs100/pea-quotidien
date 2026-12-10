@@ -1745,6 +1745,28 @@ console.log(JSON.stringify([noteSecteur({categorie: "etf", nom: "Amundi Stoxx Eu
 
 
 @test
+def texte_replication():
+    """D-20261210-2 : la réplication synthétique mentionne le risque de contrepartie, la physique non ; texte neutre."""
+    modele = (SCRIPTS / "modele.html").read_text(encoding="utf-8")
+    bloc = re.search(r"function texteReplication\(r\) \{.*?\n\}\n", modele, re.S)
+    assert bloc, "fonction introuvable"
+    assert "const synth" not in modele
+    node = shutil.which("node")
+    if not node:
+        REMARQUES.append("node absent : texte réplication non exécuté")
+        return
+    essai = bloc.group(0) + """
+console.log(JSON.stringify([texteReplication("Synthétique"), texteReplication("Physique"), texteReplication("")]));
+"""
+    r = subprocess.run([node, "-e", essai], capture_output=True, text=True, timeout=60)
+    assert r.returncode == 0, r.stderr[-300:]
+    a, b, c = json.loads(r.stdout)
+    assert "contrepartie" in a and "PEA" in a, a
+    assert "contrepartie" not in b and "directement" in b and c == "", (b, c)
+    assert not re.search(r"achet|vend|conseill", a, re.I), a
+
+
+@test
 def note_petit_prix():
     """D-20261203-1 : « petit prix » seulement sous 1 € avec plus de 25 % d'écart ; texte neutre, sans conseil."""
     modele = (SCRIPTS / "modele.html").read_text(encoding="utf-8")

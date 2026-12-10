@@ -5,6 +5,10 @@ tags: [pea, agent, apprentissage]
 
 Du plus récent au plus ancien. Chaque entrée commence par `## AAAA-MM-JJ · titre` : la fiche du jour affiche la plus récente.
 
+## 2026-12-10 · Risque de contrepartie expliqué pour les ETF synthétiques (Nuit, D-20261210-2)
+
+Sur la fiche détaillée d'un ETF à réplication synthétique, la ligne « Réplication » ajoute que le contrat d'échange est conclu avec une banque, et que l'ETF peut en souffrir si elle faillit. Les ETF à réplication physique ne changent pas. Source d'inspiration : DIC Amundi PEA S&P 500 Hedged, p. 2 (lu le 2026-12-10). Aucun conseil.
+
 ## 2026-12-10 · Les moyennes mobiles du graphique sont expliquées (Design, D-20261210-1)
 
 Une phrase simple apparaît sous la légende quand on active « Moyennes mobiles ». Rien n'est retiré.
