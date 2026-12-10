@@ -1,15 +1,15 @@
 {
- "genere_le": "2026-12-09T12:38+01:00",
- "fiche": "2026-12-09 (ouverture)",
+ "genere_le": "2026-12-10T05:12+01:00",
+ "fiche": "2026-12-09 (cloture)",
  "lieu": "cloud",
- "etat": "vert",
- "resume": "Tout est en ordre. 75/75 tests, 34/34 liens valides, site à jour.",
+ "etat": "orange",
+ "resume": "À surveiller. 76/76 tests, 8/8 prix revérifiés, 32/32 liens valides, site à jour. Points à voir : cohérence des données.",
  "controles": [
   {
    "nom": "tests",
    "titre": "Tests garde-fous",
    "niveau": "ok",
-   "resume": "75/75 tests réussis",
+   "resume": "76/76 tests réussis",
    "details": [
     "• nouvelles dépendances à justifier dans le journal : pypdf",
     "• Playwright absent : glissement tactile non exécuté"
@@ -21,63 +21,52 @@
    "niveau": "ok",
    "resume": "la dernière fiche est bien celle attendue",
    "details": [
-    "dernière fiche : 2026-12-09 (ouverture), générée le 2026-12-09T09:19+01:00",
-    "fiche attendue à cette heure : 2026-12-09 (ouverture)"
+    "dernière fiche : 2026-12-09 (cloture), générée le 2026-12-09T17:59+01:00",
+    "fiche attendue à cette heure : 2026-12-09 (cloture)"
    ]
   },
   {
    "nom": "donnees",
    "titre": "Cohérence des données",
-   "niveau": "ok",
-   "resume": "59 cours examinés, 0 problème(s), 0 alerte(s) ; entre sources : 74 confirmés, 1 écart(s) ; 12 vérifiée(s) par le chef",
+   "niveau": "alerte",
+   "resume": "59 cours examinés, 0 problème(s), 1 alerte(s) ; entre sources : 79 confirmés, 0 écart(s)",
    "details": [
-    "✔ vérifié par le chef le 2026-12-09 : HLT.PA : cours daté du 2026-12-07, pas du 2026-12-09 — Boursorama (page 1rTHLT) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
-    "✔ vérifié par le chef le 2026-12-09 : UTI.PA : cours daté du 2026-12-07, pas du 2026-12-09 — Boursorama (page 1rTUTI) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
-    "✔ vérifié par le chef le 2026-12-09 : PINR.PA : cours daté du 2026-12-07, pas du 2026-12-09 — Boursorama (page 1rTPINR) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
-    "✔ vérifié par le chef le 2026-12-09 : INS.PA : cours daté du 2026-12-07, pas du 2026-12-09 — Boursorama (page 1rTINS) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
-    "✔ vérifié par le chef le 2026-12-09 : CD8.PA : cours daté du 2026-12-07, pas du 2026-12-09 — Boursorama (page 1rTCD8) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
-    "✔ vérifié par le chef le 2026-12-09 : TRV.PA : cours daté du 2026-12-07, pas du 2026-12-09 — Boursorama (page 1rTTRV) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
-    "✔ vérifié par le chef le 2026-12-09 : CACC.PA : cours daté du 2026-12-07, pas du 2026-12-09 — Boursorama (page 1rTCACC) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
-    "✔ vérifié par le chef le 2026-12-09 : ETZ.PA : cours daté du 2026-12-07, pas du 2026-12-09 — Boursorama (page 1rTETZ) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
-    "✔ vérifié par le chef le 2026-12-09 : ALTXC.PA : cours daté du 2026-12-07, pas du 2026-12-09 — Boursorama (page 1rPALTXC) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
-    "✔ vérifié par le chef le 2026-12-09 : ALNXT.PA : cours daté du 2026-12-07, pas du 2026-12-09 — Boursorama (page 1rPALNXT) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
-    "✔ vérifié par le chef le 2026-12-09 : CRI.PA : cours daté du 2026-12-07, pas du 2026-12-09 — Boursorama (page 1rPCRI) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
-    "✔ vérifié par le chef le 2026-12-09 : ALIMP.PA : cours daté du 2026-12-07, pas du 2026-12-09 — Boursorama (page 1rPALIMP) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture."
+    "CRI.PA : cours daté du 2026-12-08, pas du 2026-12-09"
    ]
   },
   {
    "nom": "analyse",
    "titre": "Analyse du jour",
    "niveau": "ok",
-   "resume": "363 mots, 0 remarque(s)",
+   "resume": "404 mots, 0 remarque(s)",
    "details": []
   },
   {
    "nom": "page",
    "titre": "Page du dépôt (docs/index.html)",
    "niveau": "ok",
-   "resume": "régénérée avec la fiche du 2026-12-09 (ouverture)",
+   "resume": "régénérée avec la fiche du 2026-12-09 (cloture)",
    "details": []
   },
   {
    "nom": "prix",
    "titre": "Prix revérifiés après coup",
-   "niveau": "non_verifiable",
-   "resume": "une séance a eu lieu depuis la fiche : rien de comparable",
+   "niveau": "ok",
+   "resume": "8/8 prix identiques sur Boursorama",
    "details": []
   },
   {
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "34/34 liens valides sur 8 titres, 7 non ouverts (robots.txt), 1 injoignables d'ici",
+   "resume": "32/32 liens valides sur 8 titres, 9 non ouverts (robots.txt), 1 injoignables d'ici",
    "details": []
   },
   {
    "nom": "site",
    "titre": "Site en ligne",
    "niveau": "ok",
-   "resume": "le site affiche la fiche du 2026-12-09 (ouverture)",
+   "resume": "le site affiche la fiche du 2026-12-09 (cloture)",
    "details": []
   },
   {
@@ -86,7 +75,7 @@
    "niveau": "ok",
    "resume": "tout est documenté et rangé",
    "details": [
-    "84 connaissance(s) en attente de vérification (⏳)",
+    "86 connaissance(s) en attente de vérification (⏳)",
     "14 connaissance(s) non vérifiable(s) (❔)"
    ]
   },
@@ -96,45 +85,47 @@
    "niveau": "ok",
    "resume": "16 commit(s), 0 problème(s), 0 alerte(s)",
    "details": [
+    "fdee1a4 [code] Code : gain de l'idée 132 recalculé (2,95)",
+    "6618887 [code] Code : rapport du 2026-12-10 (vert)",
+    "4081254 [nuit] Amélioration : risque de contrepartie des ETF synthétiques [D-20261210",
+    "c46790b [design] Design : restaure data/taux_bce.json (modifié par erreur par les tests",
+    "bc7b617 [design] Design : moyennes mobiles expliquées [D-20261210-1]",
+    "fd5cdc4 [fiche] Matin PEA 2026-12-09 (cloture)",
+    "cffa0f1 [chef] Chef : vérification des journaux du 2026-12-09, 16 h 30 (17 confirmées",
+    "aab4d5b [journaux] Journaux : collecte du 2026-12-09, 16 h (585 articles, 20 journaux)",
+    "e07c9db [chef] Chef : passage de mi-journée du 2026-12-09 (vert)",
     "88b797c [fiche] Matin PEA 2026-12-09 (ouverture)",
     "c3af6b0 [chef] Chef : vérification des journaux du 2026-12-09, 8 h 30 (7 confirmées, ",
     "1b670ed [journaux] Journaux : collecte du 2026-12-09, 8 h (364 articles, 20 journaux)",
     "ca25d16 [chef] Chef : rapport du 2026-12-09 (vert) ; mention « ETF d'un seul secteur ",
     "2357732 [code] Code : rapport du 2026-12-09 (vert)",
     "38685e4 [nuit] Veille : indicateurs et méthodes, éligibilité CRI.PA, piste BNKE.PA",
-    "333fdf5 [design] Design : étude du 2026-12-09",
-    "76927d8 [fiche] Matin PEA 2026-12-08 (cloture) : notification à renvoyer",
-    "a4d8548 [fiche] Matin PEA 2026-12-08 (cloture)",
-    "3890bd9 [chef] Chef : vérification des journaux du 2026-12-08, 16 h 30 (34 confirmées",
-    "6a6a1ad [journaux] Journaux : collecte du 2026-12-08, 16 h (587 articles, 21 journaux)",
-    "6d88a67 [chef] Chef : passage de mi-journée du 2026-12-08 (vert)",
-    "828dce5 [fiche] Matin PEA 2026-12-08 (ouverture)",
-    "783ed8b [chef] Chef : date de relevé des taux BCE mise à jour (2026-12-08)",
-    "9bf2463 [chef] Chef : vérification des journaux du 2026-12-08, 8 h 30 (24 confirmées,",
-    "479af6d [journaux] Journaux : collecte du 2026-12-08, 8 h (380 articles, 20 journaux)"
+    "333fdf5 [design] Design : étude du 2026-12-09"
    ]
   },
   {
    "nom": "design",
    "titre": "Design : aucune information retirée de la page",
    "niveau": "ok",
-   "resume": "1 changement(s) de la page, 0 retrait(s), 0 point(s) à revoir",
+   "resume": "3 changement(s) de la page, 0 retrait(s), 0 point(s) à revoir",
    "details": [
-    "ca25d16 « Chef : rapport du 2026-12-09 (vert) ; mention « ET » : rien de retiré"
+    "ca25d16 « Chef : rapport du 2026-12-09 (vert) ; mention « ET » : rien de retiré",
+    "bc7b617 « Design : moyennes mobiles expliquées [D-20261210-1 » : rien de retiré",
+    "4081254 « Amélioration : risque de contrepartie des ETF synt » : rien de retiré"
    ]
   },
   {
    "nom": "decisions",
    "titre": "Méthode de décision",
    "niveau": "ok",
-   "resume": "98 décisions, 5 à réaliser, 0 point(s) à voir",
+   "resume": "101 décisions, 5 à réaliser, 0 point(s) à voir",
    "details": []
   },
   {
    "nom": "lectures",
    "titre": "Lectures des agents (PDF de sources vérifiées)",
    "niveau": "ok",
-   "resume": "27 lecture(s), 1 à relire par le chef, 0 point(s) à voir",
+   "resume": "28 lecture(s), 1 à relire par le chef, 0 point(s) à voir",
    "details": []
   },
   {
@@ -150,7 +141,7 @@
    "nom": "eligibilite",
    "titre": "Éligibilité au PEA (contrôle quotidien)",
    "niveau": "ok",
-   "resume": "250 oui, 4 à vérifier, 0 non ; contrôle du 2026-12-09 (232 pages Boursorama lues)",
+   "resume": "250 oui, 4 à vérifier, 0 non ; contrôle du 2026-12-10 (231 pages Boursorama lues)",
    "details": [
     "4 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : ALTXC.PA, ALPHA.AT, EUROB.AT, ETE.AT"
    ]

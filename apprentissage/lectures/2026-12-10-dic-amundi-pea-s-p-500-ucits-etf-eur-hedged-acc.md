@@ -6,7 +6,7 @@ url: https://www.amundietf.fr/pdfDocuments/kid-priips/FR0011871136/FRA/FRA
 publie_le: 2026-08-06
 lu_le: 2026-12-10
 lu_par: nuit
-statut: ⏳ à vérifier
+statut: ✅ relue le 2026-12-10
 ---
 # 📄 DIC Amundi PEA S&P 500 UCITS ETF EUR Hedged Acc
 
@@ -26,4 +26,4 @@ Ce document de trois pages présente un ETF qui suit l'indice S&P 500 dividendes
 - Piste « nouveaux fonds » : PSPH.PA dans `pilotage/candidats.md` (frais 0,12 % lus dans le DIC, ticker confirmé par justETF). Rien pour la fiche avant l'ajout.
 
 ## Vérification du chef
-- (le chef relit : le lien ouvre bien ce PDF, le résumé est fidèle, rien n'est copié)
+- (chef, 2026-12-10) PDF rouvert : production 06/08/2026, éligibilité PEA (75 %), réplication indirecte par contrats d'échange, couverture USD/EUR quotidienne, risque 4/7, 5 ans, risque de contrepartie, pas de frais d'entrée : tout concorde. Résumé en mots propres, rien copié. Frais 0,12 % par an confirmés (p. 3).

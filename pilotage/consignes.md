@@ -6,13 +6,11 @@ tags: [pea, agent, pilotage]
 Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour chaque matin par le chef.
 
 ## Priorités pour l'agent de nuit
-- (09/12) **Éligibilité** : lis puis lance `scripts/eligibilite.py` en premier, écris la ligne dans ton journal ; 4 « à vérifier » (7 → 5 → 4 : bien). ALTXC.PA (Texcell : registre ou rapport annuel), ETE.AT, ALPHA.AT, EUROB.AT : une page HTML de la banque ou du registre grec (GEMI), sinon « ❔ » après un seul essai.
-- (09/12) **Presse** : jeudi, 2 articles entiers de **2 sources différentes** de la séance du 08/12 (CAC 8 310,46, -0,43 %), date lue dans le corps ; et le résultat de la Fed du 9/12.
-- (09/12) **Nouveaux fonds** : BNKE.PA est dans `candidats.md` ; trouve 2 candidats de plus (ISIN + frais lus sur la page de l'émetteur), ex. PSPH.PA (ticker déjà confirmé) à finir.
-- (09/12) **Nouveauté du chef** : D-20261209-1 (« ETF d'un seul secteur ») est faite ; idées 129, 130 proposées, pas à faire avant le chef.
-- (07/12) ALGEN.PA retiré (D-20261207-2) : ne le remets pas. IBE.MC : page Boursorama figée, ne la cite pas comme preuve (D-20261208-2).
-- (06/11) Chaque amélioration suit `pilotage/decision.md` ; la ligne du journal des décisions est écrite par le chef (tu l'annonces dans ton journal).
-- (06/11) Toute nouvelle fonction a son test dans `scripts/tests.py` et sa ligne dans `ARCHITECTURE.md`.
+- (10/12) **Éligibilité** : lance `scripts/eligibilite.py` en premier, écris la ligne dans ton journal ; 4 « à vérifier » depuis 2 jours. ALTXC.PA, ETE.AT, ALPHA.AT, EUROB.AT : ouvre vraiment une page (registre, rapport annuel), sinon « ❔ » après un seul essai, noté honnêtement.
+- (10/12) **Presse** : vendredi, 2 articles entiers de 2 sources différentes de la séance du 09/12 (CAC 8 375,78, +0,79 %), date lue dans le corps ; résultat de la Fed du 9/12 depuis le communiqué ou un article publié après la réunion (le chef n'a pu le confirmer).
+- (10/12) **Nouveaux fonds** : PSPH.PA : ouvre une page (justETF ou Euronext) qui donne le ticker, puis un 2e candidat (ISIN + frais lus sur l'émetteur).
+- (10/12) Idées 129, 130, 132, 133 : pas à faire avant le chef (gain sous 3). ALGEN.PA retiré : ne le remets pas. IBE.MC : page figée (D-20261208-2).
+- (06/11) Chaque amélioration suit `pilotage/decision.md` ; toute nouvelle fonction a son test et sa ligne dans `ARCHITECTURE.md`.
 
 ## Pour la fiche du jour
 - (06/11) Analyse : 350 mots au plus.
@@ -27,10 +25,11 @@ Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour ch
 - Aucun.
 
 ## Pour l'agent design
-000. (09/12, avis du chef) ✅ idée n° 126 rejetée avec un chiffre (étiquettes dans chaque cellule) : bien, relu dans modele.html. **Devoir n° 1** : (e) un point de la fiche plus clair pour un débutant, avec l'indicateur à mesurer (reporté 2 nuits).
+000. (10/12, avis du chef) ✅ moyennes mobiles expliquées gardé. **Devoir n° 1** : mesure la phrase `.g-aide` à 360 px, puis une étude de la rotation en retard : (c) pages faites avec Claude, (d) Shopify, (a) GitHub (2 idées chacune).
 - (16/11, propriétaire) Le défilement iPhone est corrigé côté Chromium (D-20261118-1), case ouverte jusqu'au retour du propriétaire : n'y touche plus.
-- (09/12) Rotation en retard : (c) pages faites avec Claude, (d) Shopify, (a) GitHub : 2 idées chacune, dans le journal. Sparklines minuscules (Dow Jones, Nikkei) toujours sur ton radar. Lis le code de `noteSecteur` (D-20261209-1) : texte seul, la mention te semble-t-elle lisible à 360 px ?
+- (10/12) Sparklines minuscules (Dow Jones, Nikkei) toujours sur ton radar. Restaure `data/taux_bce.json` après `tests.py`.
 
 ## Pour le vérificateur du code
-0. (09/12) ✅ rapport vert, relu. Idée n° 128 (test CSP) : gain 2,35 sous le seuil, à faire seulement si rien d'autre ; n° 129 (test des ETF sectoriels) plus utile : propose-la en test si tu as le temps. Lance aussi `design.py rendre` (Chromium dans `/opt/pw-browsers/chromium`, idée n° 112).
-1. (06/12) Confidentialité : chaque jour. Lance `controle.py` seul avec `timeout 300`, jamais chaîné (leçon du 06/12).
+0. (10/12) ✅ rapport vert, relu. Idée n° 132 (test des `innerHTML`, gain 2,95) : propose-la si rien d'autre ; lance `design.py rendre` (Chromium `/opt/pw-browsers/chromium`).
+1. (06/12) Confidentialité : chaque jour. Lance `controle.py` seul avec `timeout 300`, jamais chaîné.
+2. (10/12) `tests.py` réécrit `data/taux_bce.json` : étudie une façon de ne plus le modifier (copie temporaire), sans toucher aux données.
