@@ -10,6 +10,7 @@ dans [[Finance/PEA Quotidien/pilotage/sources-verifiees|les sources vérifiées]
 vérifier » jusqu'à la relecture du chef.
 
 ## Journal
+- [2026-12-10](2026-12-10.md)
 - [[Finance/PEA Quotidien/apprentissage/code/2026-12-09|2026-12-09]] : CSP stricte (OWASP), requests 2.34.2
 - [[2026-12-08]] : requests 2.34.2, journaux sans données sensibles (OWASP)
 - [2026-12-07](2026-12-07.md) : validation des entrées (OWASP)
