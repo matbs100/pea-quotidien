@@ -22,8 +22,8 @@ définitifs, qui sont la référence. Tu travailles dans ce dépôt Git. Tout es
    Lance tous les scripts avec `$PY` (jamais `python` ou `pip` seuls : ils peuvent viser une autre
    version de Python). Lis aussi `pilotage/consignes.md` (consignes du chef d'orchestre) et applique sa
    partie « Pour la fiche du jour », sans jamais déroger aux règles ci-dessous.
-1 bis. **À la clôture seulement (reprend l'ancien passage de mi-journée du chef, supprimé le 12/12/2026,
-   D-20261212-1), 5 minutes au plus :** `$PY scripts/controle.py --hors-ligne`. Si la fiche d'ouverture du jour
+1 bis. **À la clôture seulement (filet en plus du chef de mi-journée, qui ne travaille que si le contrôle de
+   12 h 30 est orange ou rouge ; D-20261212-1 et -2), 5 minutes au plus :** `$PY scripts/controle.py --hors-ligne`. Si la fiche d'ouverture du jour
    manque ou si les tests échouent, trouve la cause et applique le filet de sécurité ci-dessous (annulation
    d'un commit d'agent de moins de 24 h) ou la plus petite correction testée, avant de faire la fiche de clôture.
    Pas d'embellissement ni de nouvelle fonctionnalité.
