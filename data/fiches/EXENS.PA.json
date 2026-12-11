@@ -1,18 +1,18 @@
 {
- "maj": "2026-12-02",
+ "maj": "2026-12-11",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPEXENS/",
   "isin": "FR001400Q9V2",
   "pea_bourso": true,
   "secteur": "Composants électroniques et fabrication",
   "indice": "SBF 120",
-  "valorisation": "3 291 MEUR",
-  "rendement": "0,72%",
-  "per": "27,99",
+  "valorisation": "3 Md EUR",
+  "rendement": "0,61%",
+  "per": "32,81",
   "dernier_dividende": "0,30 EUR (27/05/26)",
   "per_annee": "2026",
   "nb_titres": "50 936 749",
-  "capitalisation": "3 290,51 MEUR",
+  "capitalisation": "3,36 Md EUR",
   "marche": "Compartiment A",
   "site": "https://www.exosens.com/fr/investors",
   "pays": "France"

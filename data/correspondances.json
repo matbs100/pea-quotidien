@@ -22,9 +22,7 @@
  "^FTSE": {
   "boursorama": "UKX",
   "ft": "FTSE:FSI",
-  "echecs": {
-   "boursorama": 1
-  }
+  "echecs": {}
  },
  "^GSPC": {
   "boursorama": null,
@@ -506,7 +504,7 @@
   "boursorama": "FF55-SAB",
   "ft": "SAB:MCE",
   "echecs": {
-   "boursorama": 2
+   "boursorama": 3
   }
  },
  "ALDBT.PA": {
@@ -941,6 +939,11 @@
  "ALDLT.PA": {
   "boursorama": "1rPALDLT",
   "ft": "ALDLT:PAR",
+  "echecs": {}
+ },
+ "ALSEN.PA": {
+  "boursorama": "1rPALSEN",
+  "ft": "ALSEN:PAR",
   "echecs": {}
  }
 }
