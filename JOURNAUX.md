@@ -1,8 +1,9 @@
-# Consigne de l'agent « Journaux » (8 h et 16 h) et de la vérification du chef (8 h 30 et 16 h 30)
+# Consigne de l'agent « Journaux » et de la vérification du chef (8 h et 16 h, même routine)
 
-Demande du propriétaire du 27 novembre 2026 (D-20261127-2). Deux routines cloud, chaque jour (week-end compris),
-lisent ce fichier : « Matin PEA — Journaux » vers 8 h et 16 h, puis « Matin PEA — Chef : vérification des
-journaux » vers 8 h 30 et 16 h 30 (le second passage suit l'actualité de la journée, demande du 27/11). La fiche de 9 h 15 (jours de bourse) affiche le résultat dans l'onglet « Actualité », juste sous la
+Demande du propriétaire du 27 novembre 2026 (D-20261127-2). Une routine cloud, chaque jour (week-end compris),
+lit ce fichier vers 8 h et 16 h : elle fait d'abord la partie « Agent Journaux » (commit « Journaux : »), puis
+la partie « Chef : vérification des journaux » (commit « Chef : ») ; regroupement du 12/12/2026 (D-20261212-1),
+les deux routines d'avant (8 h / 8 h 30 et 16 h / 16 h 30) n'en font plus qu'une. Le second passage suit l'actualité de la journée (demande du 27/11). La fiche de 9 h 15 (jours de bourse) affiche le résultat dans l'onglet « Actualité », juste sous la
 bande des indices. Les agents ne modifient pas ce fichier : seul le propriétaire le change.
 
 ---
@@ -45,7 +46,7 @@ bande des indices. Les agents ne modifient pas ce fichier : seul le propriétair
    `data/journaux/$JOUR.json`, puis `git push origin HEAD:claude/pea` (en cas de refus : `git pull --rebase`
    puis push). 10 minutes au plus en tout.
 
-## Chef : vérification des journaux (8 h 30 et 16 h 30)
+## Chef : vérification des journaux (juste après la collecte, 8 h et 16 h)
 
 Tu es le **chef d'orchestre**. Tu repasses derrière l'agent Journaux et tu vérifies les sources.
 

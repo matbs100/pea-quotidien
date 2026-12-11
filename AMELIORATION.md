@@ -1,4 +1,4 @@
-# Consigne de l'agent cloud « Veille et amélioration » (chaque nuit à 3 h)
+# Consigne de l'agent cloud « Veille et amélioration » (chaque nuit à 2 h, 2e partie du passage de nuit, après le design)
 
 Texte envoyé chaque nuit à l'agent Claude dans le cloud (routine claude.ai). Les agents ne
 modifient pas ce fichier : seul le propriétaire le change, avec la routine.

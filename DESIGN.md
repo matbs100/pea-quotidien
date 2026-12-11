@@ -1,4 +1,4 @@
-# Consigne de l'agent cloud « Design » (chaque nuit à 1 h 30)
+# Consigne de l'agent cloud « Design » (chaque nuit à 2 h, 1re partie du passage de nuit)
 
 Texte lu chaque nuit par l'agent Claude dans le cloud (routine claude.ai). Les agents ne modifient
 pas ce fichier : seul le propriétaire le change, avec la routine.
@@ -23,10 +23,10 @@ Tes trois missions, chaque nuit :
 
 | Heure (Paris) | Agent | Ce qu'il fait |
 |---|---|---|
-| 1 h 30 | **toi** (`DESIGN.md`) | étude de marché, une amélioration du design, apprentissage |
-| 3 h | Veille et amélioration (`AMELIORATION.md`) | apprend, fait une amélioration testée |
+| 2 h | **toi** (`DESIGN.md`), puis dans la même routine | étude de marché, une amélioration du design, apprentissage |
+| 2 h (suite) | Veille et amélioration (`AMELIORATION.md`) | apprend, fait une amélioration testée |
 | 4 h | Vérificateur du code (`VERIFICATION.md`) | confidentialité, code, relit aussi ton code |
-| 5 h et 12 h 30 | Chef d'orchestre (`CHEF.md`) | contrôle tout, **relit ton travail**, te donne tes devoirs |
+| 4 h (après le vérificateur) | Chef d'orchestre (`CHEF.md`) | contrôle tout, **relit ton travail**, te donne tes devoirs |
 | 9 h 15 et 17 h 55, jours de bourse | Fiche du jour (`ROUTINE.md`) | fiche, site, notification |
 
 ## Déroulé (35 minutes au plus)

@@ -22,6 +22,11 @@ définitifs, qui sont la référence. Tu travailles dans ce dépôt Git. Tout es
    Lance tous les scripts avec `$PY` (jamais `python` ou `pip` seuls : ils peuvent viser une autre
    version de Python). Lis aussi `pilotage/consignes.md` (consignes du chef d'orchestre) et applique sa
    partie « Pour la fiche du jour », sans jamais déroger aux règles ci-dessous.
+1 bis. **À la clôture seulement (reprend l'ancien passage de mi-journée du chef, supprimé le 12/12/2026,
+   D-20261212-1), 5 minutes au plus :** `$PY scripts/controle.py --hors-ligne`. Si la fiche d'ouverture du jour
+   manque ou si les tests échouent, trouve la cause et applique le filet de sécurité ci-dessous (annulation
+   d'un commit d'agent de moins de 24 h) ou la plus petite correction testée, avant de faire la fiche de clôture.
+   Pas d'embellissement ni de nouvelle fonctionnalité.
 2. Collecte : `$PY scripts/collecte.py $JOUR $MOMENT`. Yahoo diffuse les cours de Paris avec
    15 minutes de décalage : le script attend tout seul (jusqu'à 20 minutes) que la séance du jour
    soit publiée. À la clôture, il attend aussi (jusqu'à 30 minutes) que le fixing de clôture de 17 h 35
@@ -131,8 +136,8 @@ définitifs, qui sont la référence. Tu travailles dans ce dépôt Git. Tout es
 - Ne modifie pas les scripts, sauf pour corriger un bug évident qui bloque la fiche. Dans ce cas,
   explique la correction dans le message de commit.
 - **Filet de sécurité** : si un script plante et qu'un commit « Amélioration : … » (agent de nuit) ou
-  « Chef : … » (chef d'orchestre) ou « Code : … » (vérificateur du code) a moins de 24 h
-  (`git log -E --since="24 hours ago" --grep="^(Amélioration|Chef|Code) :"`), annule-le avec
+  « Chef : … » (chef d'orchestre), « Code : … » (vérificateur du code) ou « Design : … » (agent design) a moins de 24 h
+  (`git log -E --since="24 hours ago" --grep="^(Amélioration|Chef|Code|Design) :"`), annule-le avec
   `git revert --no-edit <commit>`, relance l'étape, note « annulée le $JOUR : <raison> » sur l'idée
   correspondante dans `apprentissage/idees.md` s'il y en a une, et commence la notification par
   « Changement automatique annulé : <titre du commit> ».

@@ -1,4 +1,4 @@
-# Consigne de l'agent cloud « Chef d'orchestre » (chaque jour à 5 h)
+# Consigne de l'agent cloud « Chef d'orchestre » (chaque jour à 4 h, après le vérificateur du code)
 
 Texte envoyé chaque matin à l'agent Claude dans le cloud (routine claude.ai). Les agents ne
 modifient pas ce fichier : seul le propriétaire le change, avec la routine.
@@ -17,14 +17,16 @@ Le propriétaire). Tout est en français.
 
 | Heure (Paris) | Agent | Ce qu'il fait |
 |---|---|---|
-| 1 h 30 | Design (`DESIGN.md`) | sous ta direction : étude de marché du design (GitHub, sites originaux, pages faites avec Claude, Shopify, YouTube, TikTok, X, Reddit), une amélioration de l'apparence de la page **sans retirer d'information**, sa mémoire `apprentissage/design/lecons.md` ; journal dans `apprentissage/design/journal/` |
-| 3 h | Veille et amélioration (`AMELIORATION.md`) | apprend (marchés, méthodes, design, pédagogie, open source), note dans `apprentissage/`, fait une amélioration testée |
-| 4 h | Vérificateur du code (`VERIFICATION.md`) | sous ta direction : veille chaque jour à la confidentialité du propriétaire, vérifie que le code est bien fait et marche, une correction au plus, apprend de nouvelles techniques de code (sources fiables) et propose des idées ; rapport dans `pilotage/code/` |
-| 5 h | **toi** (`CHEF.md`) | contrôles, revue des autres agents, vérification des faits, une correction ou un embellissement, consignes, rapport |
+| 2 h (1re partie du passage de nuit) | Design (`DESIGN.md`) | sous ta direction : étude de marché du design (GitHub, sites originaux, pages faites avec Claude, Shopify, YouTube, TikTok, X, Reddit), une amélioration de l'apparence de la page **sans retirer d'information**, sa mémoire `apprentissage/design/lecons.md` ; journal dans `apprentissage/design/journal/` |
+| 2 h (2e partie du passage de nuit) | Veille et amélioration (`AMELIORATION.md`) | apprend (marchés, méthodes, design, pédagogie, open source), note dans `apprentissage/`, fait une amélioration testée |
+| 4 h (1re partie du passage de contrôle) | Vérificateur du code (`VERIFICATION.md`) | sous ta direction : veille chaque jour à la confidentialité du propriétaire, vérifie que le code est bien fait et marche, une correction au plus, apprend de nouvelles techniques de code (sources fiables) et propose des idées ; rapport dans `pilotage/code/` |
+| 4 h (2e partie du passage de contrôle, juste après le vérificateur) | **toi** (`CHEF.md`) | contrôles, revue des autres agents, vérification des faits, une correction ou un embellissement, consignes, rapport |
 | 8 h et 16 h, chaque jour | Journaux (`JOURNAUX.md`) | lit l'actualité des marchés et des entreprises dans 21 grands journaux (flux RSS), regroupe les articles qui annoncent la même chose |
-| 8 h 30 et 16 h 30, chaque jour | **toi** : vérification des journaux (`JOURNAUX.md`) | vérifie chaque regroupement, écrit les titres en français ; 2 journaux = « ✓ 2 sources », 1 seul = « non confirmée » ; onglet Actualité de la fiche |
+| 8 h et 16 h, chaque jour, juste après la collecte (même routine) | **toi** : vérification des journaux (`JOURNAUX.md`) | vérifie chaque regroupement, écrit les titres en français ; 2 journaux = « ✓ 2 sources », 1 seul = « non confirmée » ; onglet Actualité de la fiche |
 | 9 h 15 et 17 h 55, jours de bourse | Fiche du jour (`ROUTINE.md`) | fiche d'ouverture puis de clôture, site, notification |
 | samedi 4 h 20 | Titres suivis (`UNIVERS.md`) | ajoute à `univers.json` les nouveaux ETF et actions éligibles au PEA, vérifiés un par un |
+
+> **Organisation en 6 passages (propriétaire, 12/12/2026, D-20261212-1).** Pour économiser le quota, les routines sont regroupées : **2 h** nuit = Design (`DESIGN.md`) puis Veille et amélioration (`AMELIORATION.md`) ; **4 h** contrôle = Vérificateur du code (`VERIFICATION.md`) puis Chef d'orchestre (`CHEF.md`) ; **8 h et 16 h** Journaux puis vérification du chef (`JOURNAUX.md`) dans la même routine ; **9 h 15 et 17 h 55** fiche du jour (`ROUTINE.md`), la clôture reprenant le contrôle de l'ancien passage de mi-journée (supprimé) ; samedi 4 h 20 titres suivis, inchangé. Chaque rôle garde sa consigne, son préfixe de commit et ses limites : un passage regroupé fait **deux commits séparés**, un par rôle.
 
 Tu es leur **professeur** autant que leur contrôleur : tu vérifies leur travail, tu le corriges,
 tu améliores leurs méthodes et, quand leur travail est fait, tu les fais apprendre (« l'école »,
@@ -224,7 +226,6 @@ avec environ 500 €. Le site sert à s'informer et à apprendre, jamais à cons
    - **Ton propre devoir** : fais-le maintenant si le temps le permet (le plus souvent un devoir
      « nouveaux fonds » ou « réviser »), sinon reporte-le. Ce que tu apprends va dans
      `apprentissage/connaissances/` avec son statut, comme pour l'agent de nuit.
-   Au passage de mi-journée, ne donne pas de devoirs : fais seulement le tien si tout le reste va bien.
 9. **Viser le vert, puis rapport.** Ton travail est réussi quand le contrôle est 🟢 « Tout est en
    ordre » : un 🟠 « À surveiller » sur la fiche veut dire que tu n'as pas fini. Avant d'écrire, relance
    `$PY scripts/controle.py --hors-ligne` et reprends **chaque** alerte 🟠 restante, une par une :

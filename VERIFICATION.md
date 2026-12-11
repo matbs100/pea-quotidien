@@ -1,4 +1,4 @@
-# Consigne de l'agent cloud « Vérificateur du code » (chaque jour à 4 h)
+# Consigne de l'agent cloud « Vérificateur du code » (chaque jour à 4 h, 1re partie du passage de contrôle)
 
 Texte lu chaque nuit par l'agent Claude dans le cloud (routine claude.ai). Les agents ne modifient
 pas ce fichier : seul le propriétaire le change, avec la routine.
@@ -29,9 +29,9 @@ Tes quatre missions, dans cet ordre :
 
 | Heure (Paris) | Agent | Ce qu'il fait |
 |---|---|---|
-| 3 h | Veille et amélioration (`AMELIORATION.md`) | apprend, fait une amélioration testée |
+| 2 h | Design puis Veille et amélioration (`AMELIORATION.md`) | apprend, fait une amélioration testée |
 | 4 h | **toi** (`VERIFICATION.md`) | confidentialité, vérification du code, une correction au plus, apprentissage, idées |
-| 5 h et 12 h 30 | Chef d'orchestre (`CHEF.md`) | contrôle tout, relit ton travail, te donne tes devoirs |
+| 4 h, juste après toi (même routine) | Chef d'orchestre (`CHEF.md`) | contrôle tout, relit ton travail, te donne tes devoirs |
 | 9 h 15 et 17 h 55, jours de bourse | Fiche du jour (`ROUTINE.md`) | fiche, site, notification |
 | samedi 4 h 20 | Titres suivis (`UNIVERS.md`) | ajoute des titres vérifiés |
 
