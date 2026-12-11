@@ -90,3 +90,7 @@ Notées par le chef d'orchestre et l'agent de nuit dans la semaine ; vérifiées
 ## Notes de la nuit du 10/12 (nouveaux fonds et éligibilité)
 - [ ] PSPH.PA · Amundi PEA S&P 500 UCITS ETF EUR Hedged Acc · FR0011871136 · DIC ouvert le 10/12 (amundietf.fr, produit le 06/08/2026, p. 1 à 3) : « éligible au PEA » (≥ 75 % d'actions UE), réplication indirecte par swap, couverture quotidienne USD/EUR, risque 4/7, frais 0,12 %, aucun coût d'entrée ni de sortie de l'émetteur, capitalisant. Le ticker PSPH vient d'extraits de recherche (justETF, Boursorama) : à ouvrir avant ajout. Attention : certaines pages tierces affichent 0,15 % (frais de gestion maximum) ; le DIC fait foi à 0,12 %.
 - Éligibilité : ALTXC.PA, ETE.AT, ALPHA.AT, EUROB.AT restent ❔ (une recherche chacune cette nuit, aucune page de banque ou de registre ouverte) ; aucun « non ».
+
+## Notes de la nuit du 11/12 (nouveaux fonds et éligibilité)
+- PSPH.PA · FR0011871136 · page justETF ouverte le 11/12 : ticker PSPH sur Euronext Paris (Reuters PSPH.PA), frais 0,12 %, swap (contrepartie Société Générale), capitalisant ; la page ne dit pas « éligible PEA » (le DIC l'a dit le 10/12). Ticker désormais lu sur une page ouverte : prêt pour la tâche du samedi. Pas de 2e candidat cette nuit (temps).
+- ALTXC.PA, ETE.AT, ALPHA.AT, EUROB.AT : sites de banques en 403/404 (Eurobank, Alpha, NBG) ; un seul essai chacun, restent ❔.

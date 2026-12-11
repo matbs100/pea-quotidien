@@ -1154,6 +1154,15 @@ function carteInflation(i) {  // inflation de la zone euro (Eurostat), pour situ
   const evol = typeof i.precedent === "number" ? ` (mois d'avant : ${fr(i.precedent)} %)` : "";
   return `<div class="card"><div class="val num">${fr(i.taux)} %</div><em>Inflation, zone euro · sur un an, ${MOIS_LONGS[+i.mois.slice(5) - 1]} ${i.mois.slice(0, 4)}${esc(evol)}${/^\d{4}-\d{2}-\d{2}$/.test(i.maj || "") ? esc(" · chiffre mis à jour par Eurostat le " + jourCourt(i.maj)) : ""}</em></div>`;
 }
+function prochaineRevisionStoxx(ajd) {  // 3e vendredi de mars, juin, septembre, décembre (guide STOXX) : premier dont le jour n'est pas passé, « AAAA-MM-JJ »
+  const an = +ajd.slice(0, 4);
+  for (let a = an; a <= an + 1; a++) for (const m of [2, 5, 8, 11]) {
+    const v = (5 - new Date(Date.UTC(a, m, 1)).getUTCDay() + 7) % 7 + 15;  // 1er vendredi + 14 jours
+    const iso = a + "-" + String(m + 1).padStart(2, "0") + "-" + String(v).padStart(2, "0");
+    if (iso >= ajd) return iso;
+  }
+  return "";
+}
 function phraseEcartReel(depot, i) {  // écart entre le taux de dépôt de la BCE et l'inflation sur un an : un constat, jamais un conseil
   if (!depot || typeof depot.taux !== "number" || !i || typeof i.taux !== "number" || !/^\d{4}-\d{2}$/.test(i.mois || "")) return "";
   const e = Math.round((depot.taux - i.taux) * 100) / 100;
@@ -1183,6 +1192,12 @@ if (cartesTaux) {
   if (fed) {
     n.appendChild(document.createTextNode(" · Prochaine réunion de la Fed (États-Unis) : décision le " + jourCourt(fed[1]) + " (" + dansJours(fed[1]) + ") "));
     const f = document.createElement("a"); f.href = "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"; f.target = "_blank"; f.rel = "noopener noreferrer"; f.textContent = "calendrier officiel"; n.appendChild(f);
+  }
+  // Révision trimestrielle des indices STOXX (STOXX Europe 600 et autres) : date calculée, changements effectifs le lundi suivant
+  const rev = prochaineRevisionStoxx(ajd);
+  if (rev) {
+    n.appendChild(document.createTextNode(" · Prochaine révision trimestrielle des indices STOXX (entrées et sorties de titres, effectives le lundi suivant) : " + jourCourt(rev) + " (" + dansJours(rev) + ") "));
+    const sx = document.createElement("a"); sx.href = "https://www.stoxx.com/index-updates"; sx.target = "_blank"; sx.rel = "noopener noreferrer"; sx.textContent = "annonces STOXX"; n.appendChild(sx);
   }
   // Prochains résultats annuels de sociétés du CAC 40 : dates publiées par les sociétés (taux.py, clé resultats)
   const resu = (Array.isArray(TX.resultats) ? TX.resultats : []).filter((r) => Array.isArray(r) && /^\d{4}-\d{2}-\d{2}$/.test(r[1] || "") && r[1] >= ajd && lienSur(r[2]));

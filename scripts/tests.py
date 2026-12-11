@@ -1724,6 +1724,19 @@ console.log(el.innerHTML);
 
 
 @test
+def revision_stoxx():
+    """Date de la prochaine révision trimestrielle STOXX (3e vendredi de mars, juin, septembre, décembre), exécutée avec node."""
+    modele = (SCRIPTS / "modele.html").read_text(encoding="utf-8")
+    assert "prochaineRevisionStoxx(ajd)" in modele and "stoxx.com/index-updates" in modele
+    nd = shutil.which("node")
+    if nd:
+        m = re.search(r"function prochaineRevisionStoxx.*?\n}\n", modele, re.S)
+        js = (m.group(0) + 'console.log(JSON.stringify(["2026-12-11","2026-12-18","2026-12-19","2027-01-05","2026-09-01"].map(prochaineRevisionStoxx)))')
+        r = subprocess.run([nd, "-e", js], capture_output=True, text=True, timeout=60)
+        assert json.loads(r.stdout) == ["2026-12-18", "2026-12-18", "2027-03-19", "2027-03-19", "2026-09-18"], r.stdout
+
+
+@test
 def note_secteur():
     """D-20261209-1 : la mention « ETF d'un seul secteur » n'apparaît que pour un ETF sectoriel ; texte neutre, sans conseil."""
     modele = (SCRIPTS / "modele.html").read_text(encoding="utf-8")
