@@ -6,7 +6,7 @@ par des règles chiffrées), top 30 éligible PEA (actions européennes et ETF),
 de 2 €, et signaux techniques dont la fiabilité est mesurée dans le temps. Les prix viennent de Yahoo Finance et sont contrôlés avec Boursorama et le
 Financial Times.
 
-Des agents Claude travaillent dans le cloud, chacun avec sa consigne, regroupés en 6 passages par jour depuis le 12/12/2026 (nuit 2 h, contrôle 4 h, journaux 8 h et 16 h, fiches 9 h 15 et 17 h 55), plus un chef de mi-journée (12 h 30) qui ne travaille que si le contrôle est orange ou rouge :
+Des agents Claude travaillent dans le cloud, chacun avec sa consigne, regroupés en 6 passages par jour depuis le 12/12/2026 (nuit 2 h, contrôle 4 h, journaux 8 h et 16 h, fiches 9 h 15 et 17 h 55), plus un chef à 12 h 30 et à 18 h 45 qui ne travaille que si le contrôle est orange ou rouge :
 - **Fiche du jour** (`ROUTINE.md`), à 9 h 15 et 17 h 55 les jours de bourse : collecte, contrôle des prix, analyse, site, notification ;
 - **Veille et amélioration** (`AMELIORATION.md`), chaque nuit à 2 h, après l'agent Design (`DESIGN.md`) : apprend (marchés, méthodes, design, pédagogie, open source), note ce qu'il apprend dans `apprentissage/` avec ses sources, et améliore le programme par une petite modification testée ;
 - **Vérificateur du code** (`VERIFICATION.md`), chaque jour à 4 h, juste avant le chef dans la même routine : veille à la confidentialité du propriétaire (aucune information personnelle dans le dépôt ni sur le site), vérifie que le code est bien fait et marche, fait au plus une correction testée, apprend chaque jour une technique de code dans des sources fiables et propose des idées ;
