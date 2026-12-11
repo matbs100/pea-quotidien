@@ -45,6 +45,8 @@ Une leçon par ligne, datée, 60 lignes au plus. Relue chaque nuit avant de trav
 - 2026-12-09 · Nuit sans changement ; devoir 126 rejeté avec preuve dans le code. Études (c), (d), (a) à faire en premier demain.
 - 2026-12-10 · Moyennes mobiles expliquées sous la légende (D-20261210-1) ; rendu.py modifie data/ et archives : les restaurer avant de commiter. (a) GitHub en retard.
 
+- 2026-12-11 · Phrase d'aide des moyennes mobiles vérifiée à 360 px ✅ ; nuit sans changement. (c), (d) à faire demain.
+
 ## Ce qui a été annulé, et pourquoi
 - 2026-12-09 · En-têtes collants Top 30 rejetés : cellules déjà étiquetées (« 1 mois »…), aucune colonne sans nom.
 
