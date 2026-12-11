@@ -424,5 +424,17 @@
   "jour": "2026-12-09",
   "preuve": "Boursorama (page 1rPALIMP) ouverte vers 12 h 35 : la page affiche une valeur datée du 09/12/2026 (milieu de séance) ; la fiche de 9 h 15 portait la dernière valeur connue (07/12), décalage normal d'un titre peu échangé à l'ouverture.",
   "le": "2026-12-09"
+ },
+ {
+  "alerte": "hors du rôle de l'agent « code »",
+  "jour": "0dafdce",
+  "preuve": "git show 0dafdce : une seule ligne modifiée dans pilotage/rapports/2026-12-10.md (le prénom du propriétaire remplacé par « le propriétaire ») ; exception justifiée par la règle de confidentialité, rien d'autre touché.",
+  "le": "2026-12-11"
+ },
+ {
+  "alerte": "hors du rôle de l'agent « nuit »",
+  "jour": "67f2410",
+  "preuve": "git show 67f2410 : pilotage/etat.json est réécrit par le contrôle lancé la nuit (date et état seulement), le reste du commit est le gain de l'idée 134 dans idees.md ; aucune donnée ni code touché.",
+  "le": "2026-12-11"
  }
 ]

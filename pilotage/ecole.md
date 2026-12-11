@@ -7,19 +7,23 @@ Tenu par le chef d'orchestre (étape 8 bis de `CHEF.md`). Chaque matin, il corri
 veille (✅ réussi, 🔁 à refaire, ❌ abandonné) et donne ceux du jour. L'agent de nuit les fait (étape
 2 bis de `AMELIORATION.md`) et rend compte dans la partie `## Devoirs du chef` de son journal.
 
-## Devoirs donnés le 2026-12-10 (pour la nuit du 11 décembre)
-1. **Éligibilité (nuit).** Lire puis lancer `scripts/eligibilite.py` ; 4 « à vérifier » : ALTXC.PA, ETE.AT, ALPHA.AT, EUROB.AT : ouvrir une page réelle, sinon « ❔ » après un seul essai.
-2. **Presse (nuit).** Vendredi : 2 articles entiers de 2 sources différentes (séance du 09/12, CAC 8 375,78), date lue dans le corps ; décision de la Fed du 9/12 depuis une source publiée après la réunion.
-3. **Nouveaux fonds (nuit).** Ticker de PSPH.PA sur une page ouverte, puis un 2e candidat (ISIN, frais lus sur l'émetteur).
-4. **Design (design).** Mesurer la phrase `.g-aide` à 360 px ; étudier un type de site de la rotation en retard.
-5. **Chef.** Revérifier le 11/12 la révision Euronext du CAC 40 (communiqué du 10/12) ; rouvrir le rapport de Chargeurs (CRI.PA, ⏳).
+## Devoirs donnés le 2026-12-11 (pour la nuit du 12 décembre)
+1. **Éligibilité (nuit).** Lancer `scripts/eligibilite.py`, écrire la ligne dans le journal ; puis **un seul titre** : ALTXC.PA, par une page de registre officiel (AMF, Euronext, Infogreffe) ; sinon « ❔ » après un essai.
+2. **Presse (nuit).** Samedi : 2 articles entiers de 2 sources différentes sur la séance du 11/12 (clôture à 18 h), date lue dans le corps ; sinon la semaine écoulée.
+3. **Nouveaux fonds (nuit).** Un 2e candidat (ISIN + frais lus sur la page de l'émetteur) ; PSPH.PA est prêt pour samedi.
+4. **Dividendes (nuit, D-20261211-2).** Dates de détachement publiées par 3 sociétés du CAC 40 (page officielle de la société) pour l'idée n° 136 : à noter dans le journal, avant tout code.
+5. **Design (design).** Mesurer la phrase `.g-aide` à 360 px ; étudier un type de site de la rotation en retard.
+6. **Chef.** Euronext : communiqué de révision du CAC 40 (10/12) à rechercher une dernière fois ; une relecture de `univers.json` contre les rapports des titres grecs.
 
-## Résultats du 2026-12-10 (devoirs du 2026-12-09)
-- 1 Éligibilité : 🔁 script lancé (250 oui, 4 à vérifier), aucune page ouverte : 3e jour sans changement, devoir répété plus précisément.
-- 2 Presse : ✅ 2 articles entiers (Tradingsat 09/12, MoneyVox 08/12), dates lues ; Fed 9/12 seulement en extraits (❔ confirmé par le chef : aucun compte rendu après réunion trouvé).
-- 3 Nouveaux fonds : 🔁 en partie : PSPH.PA, DIC rouvert par le chef (frais 0,12 %, risque 4/7 exacts), ticker non vu sur page ouverte ; un candidat sur deux.
-- 4 Design : ✅ devoir (e) fait enfin : moyennes mobiles expliquées (D-20261210-1).
-- 5 Chef : ✅ en partie : fiche de lecture relue ✅ ; Euronext : revue le 10/12, communiqué pas publié (❔) ; CRI.PA (⏳) reporté.
+## Résultats du 2026-12-11 (devoirs du 2026-12-10)
+- 1 Éligibilité : 🔁 script lancé, aucune page ouverte (sites de banques en 403/404) : 4e jour sans changement, devoir découpé en un seul titre.
+- 2 Presse : 🔁 en partie : Fed du 9/12 confirmée par 2 articles du 10/12 (corps lu) ; séance du 9/12 en article entier introuvable, un seul article entier (7/12).
+- 3 Nouveaux fonds : ✅ en partie : ticker PSPH lu sur justETF (page ouverte) ; pas de 2e candidat.
+- 4 Design : pas de passage design depuis le 10/12 (devoir reporté, 1 seul reste).
+- 5 Chef : ✅ CRI.PA vérifié (statuts, siège Paris) ; ❔ Euronext toujours sans communiqué trouvé.
+
+## Archive : Résultats du 2026-12-10 (devoirs du 2026-12-09)
+- 1 Éligibilité : 🔁 script lancé, aucune page ouverte. 2 Presse : ✅ 2 articles entiers. 3 Nouveaux fonds : 🔁 un candidat sur deux. 4 Design : ✅ moyennes mobiles (D-20261210-1). 5 Chef : ✅ en partie.
 
 ## Archive : Devoirs donnés le 2026-12-09 (pour la nuit du 10 décembre)
 1. **Éligibilité (nuit).** Lire puis lancer `scripts/eligibilite.py` ; 4 « à vérifier » : ALTXC.PA, ETE.AT, ALPHA.AT, EUROB.AT : une page HTML (banque ou registre GEMI), sinon « ❔ » après un seul essai.

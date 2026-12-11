@@ -1,17 +1,16 @@
 {
- "genere_le": "2026-12-11T03:14+01:00",
+ "genere_le": "2026-12-11T05:12+01:00",
  "fiche": "2026-12-10 (cloture)",
  "lieu": "cloud",
- "etat": "rouge",
- "resume": "À corriger. 76/77 tests, 8/8 prix revérifiés, 39/39 liens valides, site à jour. Points à voir : tests garde-fous, méthode de décision.",
+ "etat": "vert",
+ "resume": "Tout est en ordre. 77/77 tests, 8/8 prix revérifiés, 36/36 liens valides, site à jour.",
  "controles": [
   {
    "nom": "tests",
    "titre": "Tests garde-fous",
-   "niveau": "probleme",
-   "resume": "76/77 tests réussis",
+   "niveau": "ok",
+   "resume": "77/77 tests réussis",
    "details": [
-    "✗ methode_de_decision : ",
     "• nouvelles dépendances à justifier dans le journal : pypdf",
     "• Playwright absent : glissement tactile non exécuté"
    ]
@@ -58,7 +57,7 @@
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "39/39 liens valides sur 8 titres, 8 non ouverts (robots.txt), 1 injoignables d'ici",
+   "resume": "36/36 liens valides sur 8 titres, 11 non ouverts (robots.txt), 1 injoignables d'ici",
    "details": []
   },
   {
@@ -74,7 +73,7 @@
    "niveau": "ok",
    "resume": "tout est documenté et rangé",
    "details": [
-    "89 connaissance(s) en attente de vérification (⏳)",
+    "88 connaissance(s) en attente de vérification (⏳)",
     "14 connaissance(s) non vérifiable(s) (❔)"
    ]
   },
@@ -82,8 +81,13 @@
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "15 commit(s), 0 problème(s), 0 alerte(s)",
+   "resume": "18 commit(s), 0 problème(s), 0 alerte(s) ; 2 vérifiée(s) par le chef",
    "details": [
+    "✔ vérifié par le chef le 2026-12-11 : 0dafdce « Code : retrait d'un terme protégé dans le rapport  » : pilotage/rapports/2026-12-10.md : hors du rôle de l'agent « code » — git show 0dafdce : une seule ligne modifiée dans pilotage/rapports/2026-12-10.md (le prénom du propriétaire remplacé par « le propriétaire ») ; exception justifiée par la règle de confidentialité, rien d'autre touché.",
+    "✔ vérifié par le chef le 2026-12-11 : 67f2410 « Veille : correction du gain de l'idée 134 (grille) » : pilotage/etat.json : hors du rôle de l'agent « nuit » — git show 67f2410 : pilotage/etat.json est réécrit par le contrôle lancé la nuit (date et état seulement), le reste du commit est le gain de l'idée 134 dans idees.md ; aucune donnée ni code touché.",
+    "9af3a7e [code] Code : rapport du 2026-12-11 (orange) ; retrait d'un terme protégé [co",
+    "0dafdce [code] Code : retrait d'un terme protégé dans le rapport du chef du 2026-12-1",
+    "67f2410 [nuit] Veille : correction du gain de l'idée 134 (grille)",
     "ce2a37b [nuit] Amélioration : date de la révision trimestrielle STOXX [D-20261211-1]",
     "7e0ad49 [fiche] Matin PEA 2026-12-10 (cloture)",
     "48582f1 [chef] Chef : vérification des journaux du 2026-12-10, 16 h 30 (41 confirmées",
@@ -115,13 +119,9 @@
   {
    "nom": "decisions",
    "titre": "Méthode de décision",
-   "niveau": "alerte",
-   "resume": "102 décisions, 5 à réaliser, 3 point(s) à voir",
-   "details": [
-    "bilan à faire : D-20261207-1 (n° 121 · Liste `homonymes_verifies` dans `pilotage)",
-    "bilan à faire : D-20261207-2 (ALGEN.PA (Genomic Vision) retiré des titres suivis)",
-    "idée n° 134 : gain 2.85 noté, 2.70 d'après la grille"
-   ]
+   "niveau": "ok",
+   "resume": "103 décisions, 5 à réaliser, 0 point(s) à voir",
+   "details": []
   },
   {
    "nom": "lectures",
