@@ -1,18 +1,18 @@
 {
- "maj": "2026-12-01",
+ "maj": "2026-12-11",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPTFI/",
   "isin": "FR0000054900",
   "pea_bourso": true,
   "secteur": "Services de médias et d'édition",
   "indice": "SBF 120",
-  "valorisation": "1 304 MEUR",
-  "rendement": "10,34%",
-  "per": "13,86",
+  "valorisation": "1 Md EUR",
+  "rendement": "9,91%",
+  "per": "14,47",
   "dernier_dividende": "0,63 EUR (21/04/26)",
   "per_annee": "2026",
   "nb_titres": "211 041 646",
-  "capitalisation": "1 304,24 MEUR",
+  "capitalisation": "1,40 Md EUR",
   "marche": "Compartiment A",
   "site": "https://www.groupe-tf1.fr",
   "pays": "France"

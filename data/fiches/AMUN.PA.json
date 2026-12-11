@@ -1,18 +1,18 @@
 {
- "maj": "2026-12-04",
+ "maj": "2026-12-11",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPAMUN/",
   "isin": "FR0004125920",
   "pea_bourso": true,
   "secteur": "Services d'investissement",
   "indice": "SBF 120",
-  "valorisation": "19 958 MEUR",
-  "rendement": "5,22%",
-  "per": "12,08",
+  "valorisation": "19 Md EUR",
+  "rendement": "5,08%",
+  "per": "12,43",
   "dernier_dividende": "4,25 EUR (09/06/26)",
   "per_annee": "2026",
   "nb_titres": "201 086 365",
-  "capitalisation": "19 927,66 MEUR",
+  "capitalisation": "19,14 Md EUR",
   "marche": "Compartiment A",
   "site": "https://legroupe.amundi.com/regulated-information",
   "pays": "France"

@@ -1,18 +1,18 @@
 {
- "maj": "2026-12-04",
+ "maj": "2026-12-11",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1zSAP/",
   "isin": "DE0007164600",
   "pea_bourso": false,
   "secteur": "Logiciels et conseils",
   "indice": "EURO STOXX 50",
-  "valorisation": "230 958 MEUR",
-  "rendement": "1,40%",
-  "per": "26,71",
+  "valorisation": "224 Md EUR",
+  "rendement": "1,39%",
+  "per": "26,86",
   "per_annee": "2026",
   "effectif": "111 397",
   "nb_titres": "1 228 500 000",
-  "capitalisation": "230 933,43 MEUR",
+  "capitalisation": "223,98 Md EUR",
   "marche": "Prime Standard",
   "site": "https://www.sap.com/investors",
   "pays": "Allemagne"
