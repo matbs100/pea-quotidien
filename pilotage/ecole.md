@@ -7,7 +7,21 @@ Tenu par le chef d'orchestre (étape 8 bis de `CHEF.md`). Chaque matin, il corri
 veille (✅ réussi, 🔁 à refaire, ❌ abandonné) et donne ceux du jour. L'agent de nuit les fait (étape
 2 bis de `AMELIORATION.md`) et rend compte dans la partie `## Devoirs du chef` de son journal.
 
-## Devoirs donnés le 2026-12-11 (pour la nuit du 12 décembre)
+## Devoirs donnés le 2026-12-12 (pour la nuit du 13 décembre)
+1. **Éligibilité (nuit).** Lancer `scripts/eligibilite.py` ; ALTXC.PA : clarifier le lien avec ABLD (Infogreffe ou AMF), sinon « ❔ ».
+2. **Dividendes (nuit, D-20261211-2).** Finir la 3e société : AXA (page « calendrier » ou communiqué), TotalEnergies bloqué : prendre une autre (Danone, L'Oréal) ; noter avant tout code.
+3. **Nouveaux fonds (nuit).** 1 candidat (ISIN + frais lus chez l'émetteur) dans `pilotage/candidats.md`.
+4. **Design.** Mesurer `.g-aide` à 360 px (devoir reporté).
+5. **Chef.** Relire `univers.json` contre les rapports des titres grecs (ETE, ALPHA, EUROB).
+
+## Résultats du 2026-12-12 (devoirs du 2026-12-11)
+- 1 Éligibilité : 🔁 ALTXC.PA : une seule source non officielle ; ❔ gardé.
+- 2 Presse : ✅ 2 articles entiers de 2 sources (ABC Bourse, MoneyVox), date lue dans le corps.
+- 3 Nouveaux fonds : ❌ pas de 2e candidat (2e jour de suite : à découper : un ISIN seulement).
+- 4 Dividendes : 🔁 Sanofi ✅ ; TotalEnergies 403 ; AXA sans date.
+- 5 Design : pas de passage ; 6 Chef : ❔ non fait (priorité aux bilans).
+
+## Archive : Devoirs donnés le 2026-12-11 (pour la nuit du 12 décembre)
 1. **Éligibilité (nuit).** Lancer `scripts/eligibilite.py`, écrire la ligne dans le journal ; puis **un seul titre** : ALTXC.PA, par une page de registre officiel (AMF, Euronext, Infogreffe) ; sinon « ❔ » après un essai.
 2. **Presse (nuit).** Samedi : 2 articles entiers de 2 sources différentes sur la séance du 11/12 (clôture à 18 h), date lue dans le corps ; sinon la semaine écoulée.
 3. **Nouveaux fonds (nuit).** Un 2e candidat (ISIN + frais lus sur la page de l'émetteur) ; PSPH.PA est prêt pour samedi.
@@ -21,22 +35,3 @@ veille (✅ réussi, 🔁 à refaire, ❌ abandonné) et donne ceux du jour. L'a
 - 3 Nouveaux fonds : ✅ en partie : ticker PSPH lu sur justETF (page ouverte) ; pas de 2e candidat.
 - 4 Design : pas de passage design depuis le 10/12 (devoir reporté, 1 seul reste).
 - 5 Chef : ✅ CRI.PA vérifié (statuts, siège Paris) ; ❔ Euronext toujours sans communiqué trouvé.
-
-## Archive : Résultats du 2026-12-10 (devoirs du 2026-12-09)
-- 1 Éligibilité : 🔁 script lancé, aucune page ouverte. 2 Presse : ✅ 2 articles entiers. 3 Nouveaux fonds : 🔁 un candidat sur deux. 4 Design : ✅ moyennes mobiles (D-20261210-1). 5 Chef : ✅ en partie.
-
-## Archive : Devoirs donnés le 2026-12-09 (pour la nuit du 10 décembre)
-1. **Éligibilité (nuit).** Lire puis lancer `scripts/eligibilite.py` ; 4 « à vérifier » : ALTXC.PA, ETE.AT, ALPHA.AT, EUROB.AT : une page HTML (banque ou registre GEMI), sinon « ❔ » après un seul essai.
-2. **Presse (nuit).** Jeudi : 2 articles entiers de 2 sources différentes (séance du 08/12, CAC 8 310,46), date lue dans le corps, plus la décision de la Fed du 9/12.
-3. **Nouveaux fonds (nuit).** 2 candidats de plus dans `pilotage/candidats.md` (ISIN et frais lus sur la page de l'émetteur) ; finir PSPH.PA.
-4. **Design (design).** (e) un point de la fiche plus clair pour un débutant, avec l'indicateur à mesurer.
-5. **Chef.** Recontrôler le 10/12 l'annonce Euronext sur la composition du CAC 40 (❔ aujourd'hui) ; rouvrir le rapport de Chargeurs (CRI.PA, ⏳).
-
-## Résultats du 2026-12-09 (devoirs du 2026-12-08)
-- 1 Éligibilité : ✅ en partie : CRI.PA « oui » (rapport semestriel p. 25) ; 5 → 4 « à vérifier » ; 4 titres restent ❔ (sites en 403) : honnête.
-- 2 Presse : ✅ 2 articles entiers (Boursorama 08/12, MoneyVox 07/12), CAC 8/12 recoupé par le chef (8 310,46, -0,43 %) ; le CAC du 7/12 reste en extraits.
-- 3 Nouveaux fonds : ✅ BNKE.PA (ISIN, frais 0,30 %, PEA) lu dans le DIC, que le chef a rouvert : exact.
-- 4 Design : ✅ idée n° 126 rejetée avec un chiffre vérifié ; (e) 🔁 reporté une 3e fois : devoir n° 1 de la prochaine nuit, découpé en un seul point.
-- 5 Chef : ✅ en partie : fiche de lecture relue, BNKE et CAC vérifiés ; Euronext 10/12 ❔.
-
-(Anciens devoirs et résultats : `pilotage/ecole-archive.md`.)

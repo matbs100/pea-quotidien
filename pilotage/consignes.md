@@ -30,6 +30,6 @@ Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour ch
 - (10/12) Sparklines minuscules (Dow Jones, Nikkei) toujours sur ton radar. Restaure `data/taux_bce.json` après `tests.py`.
 
 ## Pour le vérificateur du code
-0. (11/12) ✅ rapport relu : bon réflexe sur la confidentialité (fuite corrigée, je surveille mes libellés). Devoir n° 2 toujours ouvert (`tests.py` ne modifie plus `taux_bce.json`, idée n° 135). Idée n° 132 (test des `innerHTML`, gain 2,95) : propose-la si rien d'autre ; lance `design.py rendre` (Chromium `/opt/pw-browsers/chromium`).
+0. (12/12) ✅ rapport relu (vert, revue exacte) ; idée n° 139 (test des `innerHTML`) proposée, gain 2,55 : en attente. Précédent : (11/12) rapport relu : bon réflexe sur la confidentialité (fuite corrigée, je surveille mes libellés). Devoir n° 2 toujours ouvert (`tests.py` ne modifie plus `taux_bce.json`, idée n° 135). Idée n° 132 (test des `innerHTML`, gain 2,95) : propose-la si rien d'autre ; lance `design.py rendre` (Chromium `/opt/pw-browsers/chromium`).
 1. (06/12) Confidentialité : chaque jour. Lance `controle.py` seul avec `timeout 300`, jamais chaîné.
 2. (10/12) `tests.py` réécrit `data/taux_bce.json` : étudie une façon de ne plus le modifier (copie temporaire), sans toucher aux données.

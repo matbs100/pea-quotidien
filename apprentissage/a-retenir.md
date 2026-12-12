@@ -31,3 +31,4 @@ Ce que l'agent de nuit retient, une ligne par nuit (généré par `scripts/obsid
 - **09/12** : Un ETF d'un seul secteur (banques) est classé plus risqué (5 sur 7) qu'un indice large, car la diversification est réduite. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-09|journal]]
 - **10/12** : Un ETF à réplication synthétique dépend d'une banque qui lui verse la performance de l'indice : c'est le risque de contrepartie. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-10|journal]]
 - **11/12** : Un ETF « couvert » (Hedged) neutralise le risque dollar/euro par une opération de change, ce qui a un coût et ne protège pas du risque de l'indice lui-même. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-11|journal]]
+- **12/12** : Un cours de clôture se recoupe sur deux articles datés dans leur corps avant d'être noté. → [[Finance/PEA Quotidien/apprentissage/journal/2026-12-12|journal]]
