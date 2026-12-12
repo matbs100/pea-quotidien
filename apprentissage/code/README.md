@@ -10,6 +10,7 @@ dans [[Finance/PEA Quotidien/pilotage/sources-verifiees|les sources vérifiées]
 vérifier » jusqu'à la relecture du chef.
 
 ## Journal
+- [2026-12-12](2026-12-12.md) : veille PyPI, OWASP (textContent contre innerHTML)
 - [2026-12-11](2026-12-11.md)
 - [2026-12-10](2026-12-10.md)
 - [[Finance/PEA Quotidien/apprentissage/code/2026-12-09|2026-12-09]] : CSP stricte (OWASP), requests 2.34.2
