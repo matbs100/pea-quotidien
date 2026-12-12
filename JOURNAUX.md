@@ -1,7 +1,7 @@
 # Consigne de l'agent « Journaux » et de la vérification du chef (8 h et 16 h, même routine)
 
 Demande du propriétaire du 27 novembre 2026 (D-20261127-2). Une routine cloud, chaque jour (week-end compris),
-lit ce fichier vers 8 h et 16 h : elle fait d'abord la partie « Agent Journaux » (commit « Journaux : »), puis
+lit ce fichier vers 8 h (le passage de 16 h est supprimé depuis le 12/12/2026, D-20261212-5 ; ce qui est dit plus bas sur 16 h ne sert plus) : elle fait d'abord la partie « Agent Journaux » (commit « Journaux : »), puis
 la partie « Chef : vérification des journaux » (commit « Chef : ») ; regroupement du 12/12/2026 (D-20261212-1),
 les deux routines d'avant (8 h / 8 h 30 et 16 h / 16 h 30) n'en font plus qu'une. Le second passage suit l'actualité de la journée (demande du 27/11). La fiche de 9 h 15 (jours de bourse) affiche le résultat dans l'onglet « Actualité », juste sous la
 bande des indices. Les agents ne modifient pas ce fichier : seul le propriétaire le change.
