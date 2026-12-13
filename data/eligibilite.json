@@ -1,11 +1,11 @@
 {
- "maj": "2026-12-13T11:44+00:00",
+ "maj": "2026-12-13T16:20+00:00",
  "jour": "2026-12-13",
- "lecture": "Boursorama relu",
- "pages_lues": 229,
+ "lecture": "Boursorama relu, puis recalculé sans réseau",
+ "pages_lues": 228,
  "resume": {
-  "oui": 250,
-  "doute": 4,
+  "oui": 253,
+  "doute": 1,
   "non": 0
  },
  "titres": {
@@ -3737,8 +3737,7 @@
    "boursorama": true,
    "secteur": "Services d'accueil",
    "depuis": "2026-11-23",
-   "relu": "2026-12-12",
-   "non_relu": "2026-12-13"
+   "relu": "2026-12-13"
   },
   "ALBIO.PA": {
    "statut": "oui",
@@ -3769,8 +3768,7 @@
    "categorie": "petites",
    "boursorama": null,
    "secteur": "Industrials",
-   "depuis": "2026-11-23",
-   "non_relu": "2026-12-13"
+   "depuis": "2026-11-23"
   },
   "ALDBT.PA": {
    "statut": "oui",
@@ -3894,8 +3892,7 @@
    "boursorama": true,
    "secteur": "Énergie en amont",
    "depuis": "2026-11-23",
-   "relu": "2026-12-12",
-   "non_relu": "2026-12-13"
+   "relu": "2026-12-13"
   },
   "BMPS.MI": {
    "statut": "oui",
@@ -3913,8 +3910,7 @@
    "boursorama": true,
    "secteur": "Banque",
    "depuis": "2026-11-23",
-   "relu": "2026-12-12",
-   "non_relu": "2026-12-13"
+   "relu": "2026-12-13"
   },
   "ENR.DE": {
    "statut": "oui",
@@ -3933,43 +3929,49 @@
    "relu": "2026-12-13"
   },
   "ALPHA.AT": {
-   "statut": "doute",
+   "statut": "oui",
    "raisons": [
-    "ISIN inconnu : siège social non vérifié"
+    "vérifié à la main le 2026-12-13 : Société anonyme de droit grec (loi 4548/2018), siège 40 rue Stadiou à Athènes ; extraits de recherche, page non ouverte entière."
    ],
-   "sources": [],
+   "sources": [
+    "https://www.athexgroup.gr/sites/default/files/2025-06/ALPHA%20BANK_Listing%20Prospectus.pdf"
+   ],
    "isin": null,
    "nom": "Alpha Bank",
    "categorie": "petites",
    "boursorama": null,
    "secteur": "Financial Services",
-   "depuis": "2026-11-23"
+   "depuis": "2026-12-13"
   },
   "EUROB.AT": {
-   "statut": "doute",
+   "statut": "oui",
    "raisons": [
-    "ISIN inconnu : siège social non vérifié"
+    "vérifié à la main le 2026-12-13 : Société enregistrée à Athènes (8 rue Othonos), cotée à la Bourse d'Athènes, confirmée aussi par la fiche de la Bourse d'Athènes ; extraits de recherche."
    ],
-   "sources": [],
+   "sources": [
+    "https://www.eurobank.gr/en/group/annual-report/2021/strategic-report"
+   ],
    "isin": null,
    "nom": "Eurobank",
    "categorie": "petites",
    "boursorama": null,
    "secteur": "Financial Services",
-   "depuis": "2026-11-23"
+   "depuis": "2026-12-13"
   },
   "ETE.AT": {
-   "statut": "doute",
+   "statut": "oui",
    "raisons": [
-    "ISIN inconnu : siège social non vérifié"
+    "vérifié à la main le 2026-12-13 : Siège 86 rue Eolou à Athènes dans le rapport semestriel 2025 et les rapports annuels antérieurs ; extraits de recherche."
    ],
-   "sources": [],
+   "sources": [
+    "https://www.athexgroup.gr/sites/default/files/hermes_3/2025-08/en/8876ba53-a96e-45ae-b6ba-53a96ef5ae1b/Financial%20report%20NATIONAL%20BANK%20OF%20GREECE%20S.A.%20%282025%2CSix-Month%20Statement%2CConsolidated%29.pdf"
+   ],
    "isin": null,
    "nom": "Banque nationale de Grèce",
    "categorie": "petites",
    "boursorama": null,
    "secteur": "Financial Services",
-   "depuis": "2026-11-23"
+   "depuis": "2026-12-13"
   },
   "MAU.PA": {
    "statut": "oui",
@@ -4483,6 +4485,24 @@
    "source": "https://chargeurs.com/wp-content/uploads/2026/09/2026-09-10-Rapport-financier-semestriel-2026.pdf",
    "date": "2026-12-09",
    "raison": "Compagnie Chargeurs Invest : société anonyme dont le siège social est au 7 rue Kepler, Paris 16e (rapport financier semestriel 2026, p. 25 ; avis de mise à disposition du DEU 2025, p. 1), donc en France et soumise à l'impôt sur les sociétés ; le site chargeurs.com redirige désormais vers belgranogroup.com (changement de nom probable, non confirmé)"
+  },
+  "ALPHA.AT": {
+   "statut": "oui",
+   "source": "https://www.athexgroup.gr/sites/default/files/2025-06/ALPHA%20BANK_Listing%20Prospectus.pdf",
+   "date": "2026-12-13",
+   "raison": "Société anonyme de droit grec (loi 4548/2018), siège 40 rue Stadiou à Athènes ; extraits de recherche, page non ouverte entière."
+  },
+  "EUROB.AT": {
+   "statut": "oui",
+   "source": "https://www.eurobank.gr/en/group/annual-report/2021/strategic-report",
+   "date": "2026-12-13",
+   "raison": "Société enregistrée à Athènes (8 rue Othonos), cotée à la Bourse d'Athènes, confirmée aussi par la fiche de la Bourse d'Athènes ; extraits de recherche."
+  },
+  "ETE.AT": {
+   "statut": "oui",
+   "source": "https://www.athexgroup.gr/sites/default/files/hermes_3/2025-08/en/8876ba53-a96e-45ae-b6ba-53a96ef5ae1b/Financial%20report%20NATIONAL%20BANK%20OF%20GREECE%20S.A.%20%282025%2CSix-Month%20Statement%2CConsolidated%29.pdf",
+   "date": "2026-12-13",
+   "raison": "Siège 86 rue Eolou à Athènes dans le rapport semestriel 2025 et les rapports annuels antérieurs ; extraits de recherche."
   }
  }
 }
