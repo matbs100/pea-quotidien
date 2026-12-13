@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-13T12:49+01:00",
+ "genere_le": "2026-12-13T17:13+01:00",
  "fiche": "2026-12-11 (cloture)",
  "lieu": "cloud",
  "etat": "vert",
- "resume": "Tout est en ordre. 77/77 tests, 8/8 prix revérifiés, 37/37 liens valides, site à jour.",
+ "resume": "Tout est en ordre. 77/77 tests, 8/8 prix revérifiés, 40/40 liens valides, site à jour.",
  "controles": [
   {
    "nom": "tests",
@@ -57,7 +57,7 @@
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "37/37 liens valides sur 8 titres, 13 non ouverts (robots.txt), 2 injoignables d'ici",
+   "resume": "40/40 liens valides sur 8 titres, 10 non ouverts (robots.txt), 2 injoignables d'ici",
    "details": []
   },
   {
@@ -81,8 +81,11 @@
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "2 commit(s), 0 problème(s), 0 alerte(s)",
+   "resume": "5 commit(s), 0 problème(s), 0 alerte(s)",
    "details": [
+    "3117ff3 [design] Design : étude du 2026-12-13 (soir)",
+    "cd845f9 [chef] Chef : rapport du 2026-12-13 (vert) ; éligibilité PEA relancée",
+    "de81c55 [nuit] Veille : éligibilité et robustesse des sources (13/12)",
     "d01d29b [code] Code : rapport du 2026-12-13 (vert)",
     "6f92bb6 [design] Design : étude du 2026-12-13"
    ]
