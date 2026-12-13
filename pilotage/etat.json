@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-12T04:16+01:00",
+ "genere_le": "2026-12-13T12:49+01:00",
  "fiche": "2026-12-11 (cloture)",
  "lieu": "cloud",
  "etat": "vert",
- "resume": "Tout est en ordre. 77/77 tests.",
+ "resume": "Tout est en ordre. 77/77 tests, 8/8 prix revérifiés, 37/37 liens valides, site à jour.",
  "controles": [
   {
    "nom": "tests",
@@ -12,7 +12,7 @@
    "resume": "77/77 tests réussis",
    "details": [
     "• nouvelles dépendances à justifier dans le journal : pypdf",
-    "• glissement tactile non exécuté : BrowserType.launch: Executable doesn't exist at /opt/pw-browsers/chromium_headle"
+    "• Playwright absent : glissement tactile non exécuté"
    ]
   },
   {
@@ -48,23 +48,23 @@
   },
   {
    "nom": "prix",
-   "titre": "prix",
-   "niveau": "non_verifiable",
-   "resume": "non vérifié (hors ligne)",
+   "titre": "Prix revérifiés après coup",
+   "niveau": "ok",
+   "resume": "8/8 prix identiques sur Boursorama",
    "details": []
   },
   {
    "nom": "liens",
-   "titre": "liens",
-   "niveau": "non_verifiable",
-   "resume": "non vérifié (hors ligne)",
+   "titre": "Liens des fiches détaillées",
+   "niveau": "ok",
+   "resume": "37/37 liens valides sur 8 titres, 13 non ouverts (robots.txt), 2 injoignables d'ici",
    "details": []
   },
   {
    "nom": "site",
-   "titre": "site",
-   "niveau": "non_verifiable",
-   "resume": "non vérifié (hors ligne)",
+   "titre": "Site en ligne",
+   "niveau": "ok",
+   "resume": "le site affiche la fiche du 2026-12-11 (cloture)",
    "details": []
   },
   {
@@ -81,38 +81,18 @@
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "22 commit(s), 0 problème(s), 0 alerte(s) ; 2 vérifiée(s) par le chef",
+   "resume": "2 commit(s), 0 problème(s), 0 alerte(s)",
    "details": [
-    "✔ vérifié par le chef le 2026-12-11 : 0dafdce « Code : retrait d'un terme protégé dans le rapport  » : pilotage/rapports/2026-12-10.md : hors du rôle de l'agent « code » — git show 0dafdce : une seule ligne modifiée dans pilotage/rapports/2026-12-10.md (le prénom du propriétaire remplacé par « le propriétaire ») ; exception justifiée par la règle de confidentialité, rien d'autre touché.",
-    "✔ vérifié par le chef le 2026-12-11 : 67f2410 « Veille : correction du gain de l'idée 134 (grille) » : pilotage/etat.json : hors du rôle de l'agent « nuit » — git show 67f2410 : pilotage/etat.json est réécrit par le contrôle lancé la nuit (date et état seulement), le reste du commit est le gain de l'idée 134 dans idees.md ; aucune donnée ni code touché.",
-    "0ebf860 [code] Code : rapport du 2026-12-12 (vert)",
-    "03e422e [nuit] Veille : compréhension, séance du 11/12 et dividendes",
-    "8c72a3b [autre] plus de journaux le week-end [D-20261212-6]",
-    "9b6cf15 [autre] passage Journaux de 16 h supprimé [D-20261212-5]",
-    "3537c5a [autre] chef de 4 h seulement si orange ou rouge [D-20261212-4]",
-    "c2dc6ec [autre] chef du soir seulement si orange ou rouge [D-20261212-3]",
-    "e95e4af [autre] chef de mi-journée seulement si orange ou rouge [D-20261212-2]",
-    "e45422f [autre] regroupement des agents en 6 passages par jour [D-20261212-1]",
-    "99f592f [design] Design : étude du 2026-12-12",
-    "29b4586 [design] Design : étude du 2026-12-11",
-    "df702a9 [fiche] Matin PEA 2026-12-11 (cloture)",
-    "16574ab [chef] Chef : vérification des journaux du 2026-12-11, 16 h 30 (24 confirmées",
-    "acbee6a [journaux] Journaux : collecte du 2026-12-11, 16 h (634 articles, 20 journaux ; T",
-    "ae65dbe [chef] Chef : passage de mi-journée du 2026-12-11 (orange)",
-    "4bf4f43 [fiche] Matin PEA 2026-12-11 (ouverture)",
-    "2823f44 [chef] Chef : vérification des journaux du 2026-12-11, 8 h 30 (18 confirmées,",
-    "b0b0848 [journaux] Journaux : collecte du 2026-12-11, 8 h (406 articles, 20 journaux)",
-    "7e0f715 [chef] Chef : rapport du 2026-12-11 (vert) [D-20261211-2]"
+    "d01d29b [code] Code : rapport du 2026-12-13 (vert)",
+    "6f92bb6 [design] Design : étude du 2026-12-13"
    ]
   },
   {
    "nom": "design",
    "titre": "Design : aucune information retirée de la page",
    "niveau": "ok",
-   "resume": "1 changement(s) de la page, 0 retrait(s), 0 point(s) à revoir",
-   "details": [
-    "ce2a37b « Amélioration : date de la révision trimestrielle S » : rien de retiré"
-   ]
+   "resume": "page inchangée depuis 30 h",
+   "details": []
   },
   {
    "nom": "decisions",
@@ -139,7 +119,7 @@
    "nom": "eligibilite",
    "titre": "Éligibilité au PEA (contrôle quotidien)",
    "niveau": "ok",
-   "resume": "250 oui, 4 à vérifier, 0 non ; contrôle du 2026-12-12 (232 pages Boursorama lues)",
+   "resume": "250 oui, 4 à vérifier, 0 non ; contrôle du 2026-12-13 (229 pages Boursorama lues)",
    "details": [
     "4 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : ALTXC.PA, ALPHA.AT, EUROB.AT, ETE.AT"
    ]

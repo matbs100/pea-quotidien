@@ -6,6 +6,7 @@ tags: [pea, agent, pilotage]
 Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour chaque matin par le chef.
 
 ## Priorités pour l'agent de nuit
+- (13/12) **Éligibilité** : la nuit du 13/12, `eligibilite.py` n'a pas tourné et aucun commit de veille n'a été fait ; lance-le en premier, chaque nuit.
 - (11/12) **Éligibilité** : lance `scripts/eligibilite.py` en premier, écris la ligne dans ton journal ; 4 « à vérifier » depuis 3 jours. Un seul titre cette nuit : ALTXC.PA, par un registre officiel (AMF, Euronext, Infogreffe), sinon « ❔ » après un essai.
 - (11/12) **Dividendes (D-20261211-2, idée n° 136, à l'essai)** : date de détachement publiée par 3 sociétés du CAC 40 sur leur page officielle ; note-les d'abord dans ton journal, avant de coder (même mécanisme que les résultats annuels, D-20261127-1).
 - (11/12) **Presse** : samedi, 2 articles entiers de 2 sources sur la séance du 11/12, date lue dans le corps ; sinon écris « ❔ » et passe.
