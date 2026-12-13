@@ -47,6 +47,7 @@ Une leçon par ligne, datée, 60 lignes au plus. Relue chaque nuit avant de trav
 
 - 2026-12-11 · Phrase d'aide des moyennes mobiles vérifiée à 360 px ✅ ; nuit sans changement. (c), (d) à faire demain.
 - 2026-12-12 · Nuit sans changement ; (c), (d) faites par recherche (Baymard : nombre de résultats près des filtres). Photographier une fenêtre 390×844, pas la page entière.
+- 2026-12-13 · Nuit sans changement ; WebFetch indisponible : études par recherche seulement. (c), (d), (a) à rouvrir.
 
 ## Ce qui a été annulé, et pourquoi
 - 2026-12-09 · En-têtes collants Top 30 rejetés : cellules déjà étiquetées (« 1 mois »…), aucune colonne sans nom.
