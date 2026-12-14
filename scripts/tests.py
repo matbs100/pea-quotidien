@@ -1087,6 +1087,18 @@ def prochains_resultats():
 
 
 @test
+def derniers_dividendes():
+    """Les détachements de dividende affichés sont passés, triés du plus récent, sourcés par la société, sans date en dur dans la page."""
+    import taux
+    assert [d["nom"] for d in taux.derniers_dividendes("2026-12-14")] == ["AXA", "Sanofi", "Danone"]
+    assert taux.derniers_dividendes("2026-05-05") == [{"nom": "Danone", "date": "2026-05-04", "source": taux.DIVIDENDES[2][2]}]
+    assert taux.derniers_dividendes("2026-01-01") == []
+    assert all(r[2].startswith("https://") for r in taux.DIVIDENDES)
+    modele = (SCRIPTS / "modele.html").read_text(encoding="utf-8")
+    assert "TX.dividendes" in modele and "Dernier détachement de dividende" in modele and "2026-05-11" not in modele
+
+
+@test
 def decision_en_puce_signalee():
     """Une décision écrite seulement en puce est signalée ; celle du tableau ou une ancienne ne l'est pas."""
     import controle as c

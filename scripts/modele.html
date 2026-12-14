@@ -511,6 +511,7 @@ table.tab td:first-child { color: var(--muted); padding-right: 14px; width: 42%;
       <div class="stat" id="taux"></div>
       <p class="note" id="taux-note"></p>
       <p class="note" id="resultats-note" hidden></p>
+      <p class="note" id="dividendes-note" hidden></p>
     </section>
     <section id="sec-fisc">
       <div class="sec-head"><div><h2>PEA : fiscalité en un coup d'œil</h2><div class="sub">Chiffres relus le 13/11/2026 sur service-public.gouv.fr · à revérifier avant toute décision</div></div></div>
@@ -1208,6 +1209,17 @@ if (cartesTaux) {
       if (i) rn.appendChild(document.createTextNode(" · "));
       const a = document.createElement("a"); a.href = lienSur(r[2]); a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = String(r[0]);
       rn.appendChild(a); rn.appendChild(document.createTextNode(" " + jourCourt(r[1])));
+    });
+  }
+  // Dernier détachement de dividende de sociétés du CAC 40 : dates passées publiées par les sociétés (taux.py, clé dividendes)
+  const divs = (Array.isArray(TX.dividendes) ? TX.dividendes : []).filter((r) => Array.isArray(r) && /^\d{4}-\d{2}-\d{2}$/.test(r[1] || "") && r[1] < ajd && lienSur(r[2]));
+  if (divs.length) {
+    const dn = $("#dividendes-note"); dn.hidden = false;
+    dn.appendChild(document.createTextNode("Dernier détachement de dividende (dates annoncées par chaque société ; la suivante est publiée au printemps, rien n'est promis) : "));
+    divs.sort((a, b) => b[1].localeCompare(a[1])).forEach((r, i) => {
+      if (i) dn.appendChild(document.createTextNode(" · "));
+      const a = document.createElement("a"); a.href = lienSur(r[2]); a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = String(r[0]);
+      dn.appendChild(a); dn.appendChild(document.createTextNode(" " + jourCourt(r[1])));
     });
   }
   const ecart = phraseEcartReel(TX.depot, TX.inflation);

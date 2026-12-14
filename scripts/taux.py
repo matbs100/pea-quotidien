@@ -77,6 +77,16 @@ RESULTATS = [("Sanofi", "2027-01-28", "https://www.sanofi.com/en/investors/finan
              ("TotalEnergies", "2027-02-10", "https://totalenergies.com/en/media/colonne-3/info/calendar"),
              ("L'Oréal", "2027-02-11", "https://www.loreal-finance.com/eng/financial-calendar"),
              ("Danone", "2027-02-24", "https://www.danone.com/investors/publications-and-events/financial-calendar.html")]
+# Dernier détachement de dividende (exercice 2025) de sociétés du CAC 40 : (nom, date, page officielle de la société).
+# Dates lues les 12 et 13/12/2026 ; la société publie la date suivante au printemps 2027 (D-20261214-1).
+DIVIDENDES = [("Sanofi", "2026-05-05", "https://www.sanofi.com/en/investors/sanofi-share-and-adrs/dividend"),
+              ("AXA", "2026-05-11", "https://www.axa.com/press/press-releases/axa-announces-the-results-of-its-2026-shareholders-meeting"),
+              ("Danone", "2026-05-04", "https://www.danone.com/newsroom/press-releases/press-release-detail/danone-shareholders-meeting-2026.html")]
+
+
+def derniers_dividendes(jour, dividendes=DIVIDENDES):
+    """Détachements déjà passés (jour AAAA-MM-JJ), du plus récent au plus ancien ; les dates à venir en sont exclues."""
+    return [{"nom": n, "date": d, "source": u} for n, d, u in sorted(dividendes, key=lambda r: r[1], reverse=True) if d < jour]
 
 
 def prochains_resultats(jour, resultats=RESULTATS):
@@ -127,6 +137,7 @@ def mesurer(depuis="2023-01-01"):
         cache["reunions_fed"] = REUNIONS_FED
         cache["source_fed"] = PAGE_FED
         cache["resultats"] = RESULTATS
+        cache["dividendes"] = DIVIDENDES
         return cache
     res["inflation"] = infl or charger_cache().get("inflation")
     res["source"] = PAGE_BCE
@@ -135,6 +146,7 @@ def mesurer(depuis="2023-01-01"):
     res["reunions_fed"] = REUNIONS_FED
     res["source_fed"] = PAGE_FED
     res["resultats"] = RESULTATS
+    res["dividendes"] = DIVIDENDES
     try:
         CACHE.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     except OSError:

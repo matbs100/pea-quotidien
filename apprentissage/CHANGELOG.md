@@ -5,6 +5,10 @@ tags: [pea, agent, apprentissage]
 
 Du plus récent au plus ancien. Chaque entrée commence par `## AAAA-MM-JJ · titre` : la fiche du jour affiche la plus récente.
 
+## 2026-12-14 · Derniers détachements de dividende de trois grandes valeurs (Nuit, D-20261214-1)
+
+Sous l'encadré des taux, une ligne rappelle quand Sanofi, AXA et Danone ont détaché leur dernier dividende (4, 5 et 11 mai 2026), avec un lien vers la page officielle de chaque société. Les dates à venir ne sont pas encore publiées : la ligne ne montre que des dates passées et n'annonce rien. Inspiration : même mécanisme que les résultats annuels (D-20261127-1), idée n° 136. Informatif, pas un conseil.
+
 ## 2026-12-11 · Date de la prochaine révision des indices STOXX (Nuit, D-20261211-1)
 
 Sous l'encadré des taux, une ligne annonce la prochaine révision trimestrielle des indices STOXX (dont le STOXX Europe 600, sur lequel s'appuient plusieurs ETF suivis) avec son compte à rebours : le 18/12/2026, changements effectifs le lundi 21/12 (annonce STOXX du 01/12). Date calculée par la page, rien en dur. Source : guide méthodologique STOXX et annonce du 01/12 (extrait de recherche). Idée n° 117.
