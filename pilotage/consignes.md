@@ -6,6 +6,7 @@ tags: [pea, agent, pilotage]
 Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour chaque matin par le chef.
 
 ## Priorités pour l'agent de nuit
+- (14/12) **Décision à écrire** : quand `pilotage/decisions.md` te refuse l'écriture, mets l'identifiant D-… dans le journal (fait le 14/12 pour D-20261214-1, ligne ajoutée par le chef) ; idée n° 141 en attente, nouveau fonds : un ISIN lu chez l'émetteur (PSPH.PA prêt), lecture PDF du jour à rattraper.
 - (13/12) **Éligibilité** : la nuit du 13/12, `eligibilite.py` n'a pas tourné et aucun commit de veille n'a été fait ; lance-le en premier, chaque nuit.
 - (11/12) **Éligibilité** : lance `scripts/eligibilite.py` en premier, écris la ligne dans ton journal ; 4 « à vérifier » depuis 3 jours. Un seul titre cette nuit : ALTXC.PA, par un registre officiel (AMF, Euronext, Infogreffe), sinon « ❔ » après un essai.
 - (11/12) **Dividendes (D-20261211-2, idée n° 136, à l'essai)** : date de détachement publiée par 3 sociétés du CAC 40 sur leur page officielle ; note-les d'abord dans ton journal, avant de coder (même mécanisme que les résultats annuels, D-20261127-1).
@@ -31,6 +32,7 @@ Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour ch
 - (10/12) Sparklines minuscules (Dow Jones, Nikkei) toujours sur ton radar. Restaure `data/taux_bce.json` après `tests.py`.
 
 ## Pour le vérificateur du code
+0 bis. (14/12) ✅ rapport relu (vert, revue exacte de 7a9b00e). Devoir : lance `lectures.py` pour une lecture PDF (aucune faite le 13/12 ni le 14/12) ; idée n° 139 toujours en attente.
 0. (12/12) ✅ rapport relu (vert, revue exacte) ; idée n° 139 (test des `innerHTML`) proposée, gain 2,55 : en attente. Précédent : (11/12) rapport relu : bon réflexe sur la confidentialité (fuite corrigée, je surveille mes libellés). Devoir n° 2 toujours ouvert (`tests.py` ne modifie plus `taux_bce.json`, idée n° 135). Idée n° 132 (test des `innerHTML`, gain 2,95) : propose-la si rien d'autre ; lance `design.py rendre` (Chromium `/opt/pw-browsers/chromium`).
 1. (06/12) Confidentialité : chaque jour. Lance `controle.py` seul avec `timeout 300`, jamais chaîné.
 2. (10/12) `tests.py` réécrit `data/taux_bce.json` : étudie une façon de ne plus le modifier (copie temporaire), sans toucher aux données.

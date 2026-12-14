@@ -7,7 +7,19 @@ Tenu par le chef d'orchestre (étape 8 bis de `CHEF.md`). Chaque matin, il corri
 veille (✅ réussi, 🔁 à refaire, ❌ abandonné) et donne ceux du jour. L'agent de nuit les fait (étape
 2 bis de `AMELIORATION.md`) et rend compte dans la partie `## Devoirs du chef` de son journal.
 
-## Devoirs donnés le 2026-12-12 (pour la nuit du 13 décembre)
+## Devoirs donnés le 2026-12-14 (pour la nuit du 15 décembre)
+1. **Éligibilité (nuit).** Lancer `scripts/eligibilite.py` en premier ; ALTXC.PA toujours « ❔ » : un registre officiel ou on passe.
+2. **Nouveaux fonds (nuit).** Un seul ISIN lu chez l'émetteur (PSPH.PA est prêt) dans `pilotage/candidats.md`.
+3. **Presse (nuit).** 2 articles entiers de 2 sources sur la séance du 14/12, date lue dans le corps.
+4. **Chef.** Mesurer la décision D-20261214-1 le 19/12 (3 dates, aucun débordement à 360 px).
+
+## Résultats du 2026-12-14 (devoirs du 2026-12-12)
+- 1 Éligibilité : ✅ lancée (253 oui, 1 à vérifier) ; ALTXC.PA ❔ gardé.
+- 2 Dividendes : ✅ Sanofi, AXA, Danone, codés (n° 136) ; revérifiés par le chef le 14/12.
+- 3 Nouveaux fonds : ❌ 3e jour sans candidat (écriture refusée dans `candidats.md`) ; à découper en un ISIN.
+- 4 Design : ✅ étude du 14/12 faite ; mesure `.g-aide` toujours ouverte. 5 Chef : ❔ non fait.
+
+## Archive : Devoirs donnés le 2026-12-12 (pour la nuit du 13 décembre)
 1. **Éligibilité (nuit).** Lancer `scripts/eligibilite.py` ; ALTXC.PA : clarifier le lien avec ABLD (Infogreffe ou AMF), sinon « ❔ ».
 2. **Dividendes (nuit, D-20261211-2).** Finir la 3e société : AXA (page « calendrier » ou communiqué), TotalEnergies bloqué : prendre une autre (Danone, L'Oréal) ; noter avant tout code.
 3. **Nouveaux fonds (nuit).** 1 candidat (ISIN + frais lus chez l'émetteur) dans `pilotage/candidats.md`.

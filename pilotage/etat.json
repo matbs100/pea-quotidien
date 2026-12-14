@@ -1,15 +1,15 @@
 {
- "genere_le": "2026-12-13T17:13+01:00",
+ "genere_le": "2026-12-14T04:17+01:00",
  "fiche": "2026-12-11 (cloture)",
  "lieu": "cloud",
  "etat": "vert",
- "resume": "Tout est en ordre. 77/77 tests, 8/8 prix revérifiés, 40/40 liens valides, site à jour.",
+ "resume": "Tout est en ordre. 78/78 tests.",
  "controles": [
   {
    "nom": "tests",
    "titre": "Tests garde-fous",
    "niveau": "ok",
-   "resume": "77/77 tests réussis",
+   "resume": "78/78 tests réussis",
    "details": [
     "• nouvelles dépendances à justifier dans le journal : pypdf",
     "• Playwright absent : glissement tactile non exécuté"
@@ -48,23 +48,23 @@
   },
   {
    "nom": "prix",
-   "titre": "Prix revérifiés après coup",
-   "niveau": "ok",
-   "resume": "8/8 prix identiques sur Boursorama",
+   "titre": "prix",
+   "niveau": "non_verifiable",
+   "resume": "non vérifié (hors ligne)",
    "details": []
   },
   {
    "nom": "liens",
-   "titre": "Liens des fiches détaillées",
-   "niveau": "ok",
-   "resume": "40/40 liens valides sur 8 titres, 10 non ouverts (robots.txt), 2 injoignables d'ici",
+   "titre": "liens",
+   "niveau": "non_verifiable",
+   "resume": "non vérifié (hors ligne)",
    "details": []
   },
   {
    "nom": "site",
-   "titre": "Site en ligne",
-   "niveau": "ok",
-   "resume": "le site affiche la fiche du 2026-12-11 (cloture)",
+   "titre": "site",
+   "niveau": "non_verifiable",
+   "resume": "non vérifié (hors ligne)",
    "details": []
   },
   {
@@ -73,7 +73,7 @@
    "niveau": "ok",
    "resume": "tout est documenté et rangé",
    "details": [
-    "90 connaissance(s) en attente de vérification (⏳)",
+    "92 connaissance(s) en attente de vérification (⏳)",
     "14 connaissance(s) non vérifiable(s) (❔)"
    ]
   },
@@ -81,8 +81,13 @@
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "5 commit(s), 0 problème(s), 0 alerte(s)",
+   "resume": "10 commit(s), 0 problème(s), 0 alerte(s)",
    "details": [
+    "c43f905 [code] Code : rapport du 2026-12-14 (vert)",
+    "7a9b00e [nuit] Amélioration : derniers détachements de dividende de trois grandes val",
+    "9ade547 [design] Design : étude du 2026-12-14",
+    "da129b2 [nuit] Veille : éligibilité des banques grecques et dividendes (13/12, soir)",
+    "437a824 [chef] Chef : contrôle du 2026-12-13 vert, rien à faire",
     "3117ff3 [design] Design : étude du 2026-12-13 (soir)",
     "cd845f9 [chef] Chef : rapport du 2026-12-13 (vert) ; éligibilité PEA relancée",
     "de81c55 [nuit] Veille : éligibilité et robustesse des sources (13/12)",
@@ -94,14 +99,16 @@
    "nom": "design",
    "titre": "Design : aucune information retirée de la page",
    "niveau": "ok",
-   "resume": "page inchangée depuis 30 h",
-   "details": []
+   "resume": "1 changement(s) de la page, 0 retrait(s), 0 point(s) à revoir",
+   "details": [
+    "7a9b00e « Amélioration : derniers détachements de dividende  » : rien de retiré"
+   ]
   },
   {
    "nom": "decisions",
    "titre": "Méthode de décision",
    "niveau": "ok",
-   "resume": "109 décisions, 5 à réaliser, 0 point(s) à voir",
+   "resume": "110 décisions, 5 à réaliser, 0 point(s) à voir",
    "details": []
   },
   {
@@ -122,9 +129,9 @@
    "nom": "eligibilite",
    "titre": "Éligibilité au PEA (contrôle quotidien)",
    "niveau": "ok",
-   "resume": "250 oui, 4 à vérifier, 0 non ; contrôle du 2026-12-13 (229 pages Boursorama lues)",
+   "resume": "253 oui, 1 à vérifier, 0 non ; contrôle du 2026-12-14 (231 pages Boursorama lues)",
    "details": [
-    "4 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : ALTXC.PA, ALPHA.AT, EUROB.AT, ETE.AT"
+    "1 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : ALTXC.PA"
    ]
   }
  ]
