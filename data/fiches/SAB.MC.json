@@ -1,18 +1,15 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-14",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/FF55-SAB/",
   "isin": "ES0113860A34",
   "pea_bourso": false,
-  "secteur": "Banque",
   "indice": "IBEX 35",
-  "valorisation": "14 935 MEUR",
-  "rendement": "18,50%",
-  "per": "12,08",
-  "dernier_dividende": "0,50 EUR (27/05/26)",
+  "valorisation": "dernier échange",
   "per_annee": "2026",
   "effectif": "18 736",
-  "nb_titres": "0",
+  "nb_titres": "4 768 462 486",
+  "capitalisation": "14,93 Md EUR",
   "marche": "Mercado Continuo",
   "site": "https://www.grupbancsabadell.com/en/",
   "pays": "Espagne"

@@ -1,18 +1,18 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-14",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPHO/",
   "isin": "FR0000121329",
   "pea_bourso": true,
   "secteur": "Fabrication industrielle",
   "indice": "CAC 40",
-  "valorisation": "53 277 MEUR",
-  "rendement": "1,67%",
-  "per": "24,24",
+  "valorisation": "55 Md EUR",
+  "rendement": "1,58%",
+  "per": "25,70",
   "dernier_dividende": "1,05 EUR (02/12/26)",
   "per_annee": "2026",
   "nb_titres": "205 941 913",
-  "capitalisation": "53 174,20 MEUR",
+  "capitalisation": "55,44 Md EUR",
   "marche": "Compartiment A",
   "site": "https://www.thalesgroup.com/",
   "pays": "France"
