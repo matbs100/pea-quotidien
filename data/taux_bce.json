@@ -3,7 +3,7 @@
   "taux": 2.5,
   "depuis": "2026-09-16",
   "precedent": 2.25,
-  "releve": "2026-12-13"
+  "releve": "2026-12-14"
  },
  "refinancement": {
   "taux": 2.65,
@@ -122,6 +122,23 @@
    "Danone",
    "2027-02-24",
    "https://www.danone.com/investors/publications-and-events/financial-calendar.html"
+  ]
+ ],
+ "dividendes": [
+  [
+   "Sanofi",
+   "2026-05-05",
+   "https://www.sanofi.com/en/investors/sanofi-share-and-adrs/dividend"
+  ],
+  [
+   "AXA",
+   "2026-05-11",
+   "https://www.axa.com/press/press-releases/axa-announces-the-results-of-its-2026-shareholders-meeting"
+  ],
+  [
+   "Danone",
+   "2026-05-04",
+   "https://www.danone.com/newsroom/press-releases/press-release-detail/danone-shareholders-meeting-2026.html"
   ]
  ]
 }
