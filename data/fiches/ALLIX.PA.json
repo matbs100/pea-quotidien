@@ -1,15 +1,15 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-14",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPALLIX/",
   "isin": "FR0010131409",
   "pea_bourso": true,
   "secteur": "Logiciels et conseils",
-  "valorisation": "170 MEUR",
-  "per": "57,90",
+  "valorisation": "180 M EUR",
+  "per": "62,72",
   "per_annee": "2026",
   "nb_titres": "7 128 369",
-  "capitalisation": "170,01 MEUR",
+  "capitalisation": "180,35 M EUR",
   "marche": "Euronext Growth Paris",
   "site": "https://investors.wallix.com/",
   "pays": "France"
