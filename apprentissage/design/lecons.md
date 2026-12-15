@@ -49,6 +49,7 @@ Une leçon par ligne, datée, 60 lignes au plus. Relue chaque nuit avant de trav
 - 2026-12-12 · Nuit sans changement ; (c), (d) faites par recherche (Baymard : nombre de résultats près des filtres). Photographier une fenêtre 390×844, pas la page entière.
 - 2026-12-13 · Nuit sans changement ; WebFetch indisponible : études par recherche seulement. (c), (d), (a) à rouvrir.
 - 2026-12-14 · Nuit sans changement ; (d) Shopify et (a) GitHub faites par recherche. (c) pages Claude et fiche « doute » en capture à faire demain.
+- 2026-12-15 · Nuit sans changement ; fiche « doute » vue (note « à vérifier » présente), (c) faite. Installer playwright==1.63.0 avant rendre. Piste : libellé « PEA à vérifier » dans la fiche.
 
 ## Ce qui a été annulé, et pourquoi
 - 2026-12-09 · En-têtes collants Top 30 rejetés : cellules déjà étiquetées (« 1 mois »…), aucune colonne sans nom.
