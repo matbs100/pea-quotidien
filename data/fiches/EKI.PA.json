@@ -1,16 +1,16 @@
 {
- "maj": "2026-12-08",
+ "maj": "2026-12-15",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPEKI/",
   "isin": "FR0011466069",
   "pea_bourso": true,
   "secteur": "Matériel informatique",
   "indice": "CAC Mid & Small",
-  "valorisation": "77 MEUR",
+  "valorisation": "75 M EUR",
   "per_annee": "2026",
   "effectif": "577",
   "nb_titres": "27 034 997",
-  "capitalisation": "77,05 MEUR",
+  "capitalisation": "75,43 M EUR",
   "marche": "Compartiment C",
   "site": "https://www.ekinops.com/fr/",
   "pays": "France"

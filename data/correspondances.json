@@ -12,9 +12,7 @@
  "^STOXX": {
   "boursorama": "2cSXXP",
   "ft": "SXXP:STX",
-  "echecs": {
-   "boursorama": 1
-  }
+  "echecs": {}
  },
  "^GDAXI": {
   "boursorama": "5pDAX",
@@ -485,9 +483,7 @@
  "SW.PA": {
   "boursorama": "1rPSW",
   "ft": "SW:PAR",
-  "echecs": {
-   "boursorama": 1
-  }
+  "echecs": {}
  },
  "EUROB.AT": {
   "boursorama": null,
@@ -502,9 +498,7 @@
  "AMUN.PA": {
   "boursorama": "1rPAMUN",
   "ft": "AMUN:PAR",
-  "echecs": {
-   "boursorama": 1
-  }
+  "echecs": {}
  },
  "SAB.MC": {
   "boursorama": "FF55-SAB",
