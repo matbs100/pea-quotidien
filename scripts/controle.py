@@ -378,6 +378,8 @@ def verifier_lien(lib, url, info):
         return "injoignable", "site injoignable d'ici"
     if r.status_code in (404, 410):
         return "casse", f"page introuvable ({r.status_code})"
+    if r.status_code == 429:
+        return "injoignable", "limitation de débit passagère (429), lien non jugé"
     if r.status_code != 200:
         return "revoir", f"réponse {r.status_code}"
     isin = info.get("isin")
@@ -392,6 +394,17 @@ def verifier_lien(lib, url, info):
     if "justetf" in url and isin and isin not in r.text:
         return "revoir", f"la page ne mentionne pas l'ISIN {isin}"
     return "ok", "page valide"
+
+
+def lien_dic_deja_lu(url):
+    """Vrai si ce PDF d'Amundi (kid-priips) est l'adresse d'un DIC déjà lu par dic.py (data/dic.json)."""
+    if not url.startswith("https://www.amundietf.fr/pdfDocuments/kid-priips/"):
+        return False
+    try:
+        dic = json.loads(lire(RACINE / "data" / "dic.json"))
+    except (OSError, ValueError):
+        return False
+    return any(isinstance(v, dict) and v.get("page") == url and v.get("lu_le") for v in (dic.get("titres") or {}).values())
 
 
 def c_liens(d, k=8):
@@ -414,6 +427,9 @@ def c_liens(d, k=8):
                 # la page HTML de Yahoo répond 404 aux adresses du cloud, mais le symbole a bien donné
                 # un historique de cours à la collecte (et l'API de Yahoo est interdite par son robots.txt)
                 statut, pourquoi = "non_controle", "page Yahoo en 404 depuis le cloud, symbole valide (cours collectés)"
+            if statut == "casse" and lien_dic_deja_lu(url):
+                # le site d'Amundi répond 404 aux adresses du cloud pour ces PDF, déjà lus avec succès par dic.py
+                statut, pourquoi = "non_controle", "DIC Amundi en 404 depuis le cloud, déjà lu (data/dic.json)"
             compte[statut] = compte.get(statut, 0) + 1
             if statut in ("casse", "revoir"):
                 details.append(f"{t} · {lib} : {pourquoi} ({url})")

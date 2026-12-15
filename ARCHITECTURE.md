@@ -390,8 +390,9 @@ Code de sortie : 0 vert, 1 orange, 2 rouge.
 | `robots_autorise(url)` | respecte `robots.txt` avant d'ouvrir une page |
 | `cours_comparables(d, maintenant)` | vrai si aucune séance n'a eu lieu depuis la clôture de la fiche |
 | `c_prix(d, maintenant, n)` | revérifie 8 prix tirés au sort sur Boursorama |
-| `verifier_lien(lib, url, info)` | un lien de fiche : page existante, bon titre (ISIN ou symbole), robots.txt respecté |
-| `c_liens(d, k)` | tous les liens de 8 titres tirés au sort chaque jour (dont 4 ETF) ; un lien Yahoo en 404 depuis le cloud n'est pas « cassé » si le symbole a des cours collectés |
+| `verifier_lien(lib, url, info)` | un lien de fiche : page existante, bon titre (ISIN ou symbole), robots.txt respecté ; une réponse 429 (limitation de débit) est « injoignable », pas « à revoir » |
+| `c_liens(d, k)` | tous les liens de 8 titres tirés au sort chaque jour (dont 4 ETF) ; un lien Yahoo en 404 depuis le cloud n'est pas « cassé » si le symbole a des cours collectés ; idem un PDF DIC Amundi déjà lu (`lien_dic_deja_lu`, adresse présente dans `data/dic.json` avec `lu_le`) |
+| `lien_dic_deja_lu(url)` | vrai si l'adresse est un PDF `kid-priips` d'Amundi déjà lu par `dic.py` ; sert à ne pas compter en « cassé » un 404 propre au cloud |
 | `donnees_de_page(html)` | extrait les données JSON d'une page de la fiche |
 | `c_page_depot(d)` | `docs/index.html` montre-t-elle la dernière fiche ? |
 | `c_site(d)` | le site en ligne montre-t-il la dernière fiche ? |

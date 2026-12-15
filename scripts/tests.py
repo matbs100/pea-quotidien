@@ -623,6 +623,22 @@ def controle_du_chef():
     finally:
         c.verifier_lien = vrai
     assert any("KO.PA" in x for x in r3["details"]) and not any("OK.PA" in x for x in r3["details"]), r3
+    # DIC Amundi en 404 depuis le cloud : toléré seulement si dic.py l'a déjà lu (adresse de data/dic.json)
+    dic = json.loads((RACINE / "data" / "dic.json").read_text(encoding="utf-8"))
+    connu = next(v["page"] for v in dic["titres"].values() if isinstance(v, dict) and v.get("lu_le") and "amundietf.fr/pdfDocuments/kid-priips/" in v.get("page", ""))
+    assert c.lien_dic_deja_lu(connu) and not c.lien_dic_deja_lu(connu + "x") and not c.lien_dic_deja_lu("https://exemple.fr/a")
+    # réponse 429 (limitation de débit) : lien non jugé, pas « à revoir »
+    class _R:
+        def __init__(s, code): s.status_code, s.url, s.text = code, "", ""
+    sauve = (c.robots_autorise, c.telecharger)
+    try:
+        c.robots_autorise = lambda u: True
+        c.telecharger = lambda u: _R(429)
+        assert c.verifier_lien("Boursorama", "https://www.boursorama.com/cours/x/", {})[0] == "injoignable"
+        c.telecharger = lambda u: _R(500)
+        assert c.verifier_lien("Boursorama", "https://www.boursorama.com/cours/x/", {})[0] == "revoir"
+    finally:
+        c.robots_autorise, c.telecharger = sauve
     # page régénérée : la dernière fiche connue au moment du commit est permise, pas les plus anciennes
     jrs = ["2026-11-10", "2026-11-11", "2026-11-12"]
     assert c.jour_de_reference(jrs, "2026-11-12") == "2026-11-11"
