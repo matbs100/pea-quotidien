@@ -97,3 +97,7 @@ Notées par le chef d'orchestre et l'agent de nuit dans la semaine ; vérifiées
 
 ## Notes de la nuit du 13/12
 - ALTXC.PA, ETE.AT, ALPHA.AT, EUROB.AT : restent ❔ (sites de banques 404/403, Wikipédia seule source). Aucun « non ». Pas de nouveau fonds.
+
+## Notes de la nuit du 15/12 (nouveaux fonds et éligibilité)
+- ALTXC.PA : une recherche du 15/12 indique que le symbole ALTXC est celui de TXCOM (ISIN FR0010654087, Euronext Growth, page Euronext « IPO showcase » vue en extrait de recherche), alors que `univers.json` l'appelle « Texcell » : nom à vérifier. ISIN français, mais siège social non lu : reste ❔ (une seule source, pas de changement de statut).
+- PSPH.PA : DIC lu le 10/12 (éligible, FR0011871136) ; déjà noté plus haut, pas de second fonds cette nuit.

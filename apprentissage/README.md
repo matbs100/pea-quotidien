@@ -47,6 +47,7 @@ Ce dossier fait partie du dépôt GitHub, et il arrive dans Obsidian avec la fic
 - Il n'exécute jamais de code téléchargé.
 
 ## Journaux
+- [2026-12-15](journal/2026-12-15.md) : marchés (BCE, séances), lecture du bulletin de la BCE, éligibilité 253 oui / 1 à vérifier
 - [2026-12-14](journal/2026-12-14.md) : veille GitHub, dividendes passés de 3 sociétés affichés (D-20261214-1)
 - [2026-12-13 (soir)](journal/2026-12-13-soir.md) : éligibilité 253 oui / 1 à vérifier, dividendes AXA et Danone, aucun changement de code
 - [2026-12-13](journal/2026-12-13.md) : éligibilité 250 oui / 4 à vérifier, sites de banques bloqués, aucun changement de code
