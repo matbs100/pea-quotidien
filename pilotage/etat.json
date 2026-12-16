@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-16T12:35+01:00",
- "fiche": "2026-12-16 (ouverture)",
+ "genere_le": "2026-12-16T18:48+01:00",
+ "fiche": "2026-12-16 (cloture)",
  "lieu": "cloud",
  "etat": "orange",
- "resume": "À surveiller. 78/78 tests, 35/35 liens valides, site à jour. Points à voir : cohérence des données, méthode de décision.",
+ "resume": "À surveiller. 78/78 tests, 8/8 prix revérifiés, 38/38 liens valides, site à jour. Points à voir : méthode de décision.",
  "controles": [
   {
    "nom": "tests",
@@ -21,63 +21,50 @@
    "niveau": "ok",
    "resume": "la dernière fiche est bien celle attendue",
    "details": [
-    "dernière fiche : 2026-12-16 (ouverture), générée le 2026-12-16T09:19+01:00",
+    "dernière fiche : 2026-12-16 (cloture), générée le 2026-12-16T18:00+01:00",
     "fiche attendue à cette heure : 2026-12-16 (ouverture)"
    ]
   },
   {
    "nom": "donnees",
    "titre": "Cohérence des données",
-   "niveau": "alerte",
-   "resume": "59 cours examinés, 0 problème(s), 12 alerte(s) ; entre sources : 75 confirmés, 0 écart(s)",
-   "details": [
-    "PINR.PA : cours daté du 2026-12-14, pas du 2026-12-16",
-    "FOO.PA : cours daté du 2026-12-14, pas du 2026-12-16",
-    "PMEH.PA : cours daté du 2026-12-14, pas du 2026-12-16",
-    "PLEM.PA : cours daté du 2026-12-14, pas du 2026-12-16",
-    "TRV.PA : cours daté du 2026-12-14, pas du 2026-12-16",
-    "UTI.PA : cours daté du 2026-12-14, pas du 2026-12-16",
-    "HLT.PA : cours daté du 2026-12-14, pas du 2026-12-16",
-    "E40.PA : cours daté du 2026-12-14, pas du 2026-12-16",
-    "OBLI.PA : cours daté du 2026-12-14, pas du 2026-12-16",
-    "EUROB.AT : cours daté du 2026-12-14, pas du 2026-12-16",
-    "WPEA.PA : cours daté du 2026-12-14, pas du 2026-12-16",
-    "DCAM.PA : cours daté du 2026-12-14, pas du 2026-12-16"
-   ]
+   "niveau": "ok",
+   "resume": "59 cours examinés, 0 problème(s), 0 alerte(s) ; entre sources : 76 confirmés, 0 écart(s)",
+   "details": []
   },
   {
    "nom": "analyse",
    "titre": "Analyse du jour",
    "niveau": "ok",
-   "resume": "374 mots, 0 remarque(s)",
+   "resume": "397 mots, 0 remarque(s)",
    "details": []
   },
   {
    "nom": "page",
    "titre": "Page du dépôt (docs/index.html)",
    "niveau": "ok",
-   "resume": "régénérée avec la fiche du 2026-12-16 (ouverture)",
+   "resume": "régénérée avec la fiche du 2026-12-16 (cloture)",
    "details": []
   },
   {
    "nom": "prix",
    "titre": "Prix revérifiés après coup",
-   "niveau": "non_verifiable",
-   "resume": "une séance a eu lieu depuis la fiche : rien de comparable",
+   "niveau": "ok",
+   "resume": "8/8 prix identiques sur Boursorama",
    "details": []
   },
   {
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "35/35 liens valides sur 8 titres, 8 non ouverts (robots.txt), 1 injoignables d'ici",
+   "resume": "38/38 liens valides sur 8 titres, 9 non ouverts (robots.txt), 1 injoignables d'ici",
    "details": []
   },
   {
    "nom": "site",
    "titre": "Site en ligne",
    "niveau": "ok",
-   "resume": "le site affiche la fiche du 2026-12-16 (ouverture)",
+   "resume": "le site affiche la fiche du 2026-12-16 (cloture)",
    "details": []
   },
   {
@@ -94,8 +81,11 @@
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "15 commit(s), 0 problème(s), 0 alerte(s)",
+   "resume": "13 commit(s), 0 problème(s), 0 alerte(s)",
    "details": [
+    "66e6181 [fiche] Matin PEA 2026-12-16 (cloture) : exemple du prix moyen corrigé, notifi",
+    "55b1a84 [fiche] Matin PEA 2026-12-16 (cloture)",
+    "713a96a [chef] Chef : passage de mi-journée du 2026-12-16 (orange → orange)",
     "c45e344 [fiche] Matin PEA 2026-12-16 (ouverture)",
     "7a07bac [chef] Chef : date de relevé des taux BCE mise à jour par le rendu du 2026-12",
     "0e7c6f0 [chef] Chef : vérification des journaux du 2026-12-16, 8 h 30 (14 confirmées,",
@@ -105,12 +95,7 @@
     "e2342f8 [nuit] Veille : indicateurs et méthodes, éligibilité du 2026-12-16",
     "97cb0b8 [design] Design : étude du 2026-12-16",
     "bbee743 [chef] Chef : passage du soir du 2026-12-15 (orange → orange)",
-    "ad90ea9 [fiche] Matin PEA 2026-12-15 (cloture)",
-    "a98a8ed [chef] Chef : passage de mi-journée du 2026-12-15 (orange → orange)",
-    "1e6c1ec [fiche] Matin PEA 2026-12-15 (ouverture)",
-    "0c54722 [chef] Chef : date de relevé des taux BCE mise à jour par le rendu de la fich",
-    "dcd3d7d [chef] Chef : vérification des journaux du 2026-12-15, 8 h 30 (26 confirmées,",
-    "3c1a9d7 [journaux] Journaux : collecte du 2026-12-15, 8 h (390 articles, 21 journaux)"
+    "ad90ea9 [fiche] Matin PEA 2026-12-15 (cloture)"
    ]
   },
   {
