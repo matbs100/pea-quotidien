@@ -1,18 +1,18 @@
 {
- "maj": "2026-11-26",
+ "maj": "2026-12-16",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPELIS/",
   "isin": "FR0012435121",
   "pea_bourso": true,
   "secteur": "Services aux entreprises",
   "indice": "SBF 120",
-  "valorisation": "5 795 MEUR",
-  "rendement": "2,21%",
-  "per": "11,68",
+  "valorisation": "6 Md EUR",
+  "rendement": "2,08%",
+  "per": "12,39",
   "dernier_dividende": "0,48 EUR (26/05/26)",
   "per_annee": "2026",
   "nb_titres": "239 245 000",
-  "capitalisation": "5 794,51 MEUR",
+  "capitalisation": "5,96 Md EUR",
   "marche": "Compartiment A",
   "site": "https://fr.elis.com/fr/groupe/relations-investisseurs",
   "pays": "France"

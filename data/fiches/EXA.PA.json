@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-16",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPEXA/",
   "isin": "FR0000062671",
   "pea_bourso": true,
   "secteur": "Fabrication industrielle",
   "indice": "SBF 120",
-  "valorisation": "2 173 MEUR",
-  "per": "105,79",
+  "valorisation": "2 Md EUR",
+  "per": "106,28",
   "per_annee": "2026",
   "effectif": "2 259",
   "nb_titres": "17 044 747",
-  "capitalisation": "2 173,21 MEUR",
+  "capitalisation": "2,19 Md EUR",
   "marche": "Compartiment A",
   "site": "https://www.exail-technologies.com/fr/espace-investisseurs/",
   "pays": "France"
