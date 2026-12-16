@@ -51,6 +51,8 @@ Une leçon par ligne, datée, 60 lignes au plus. Relue chaque nuit avant de trav
 - 2026-12-14 · Nuit sans changement ; (d) Shopify et (a) GitHub faites par recherche. (c) pages Claude et fiche « doute » en capture à faire demain.
 - 2026-12-15 · Nuit sans changement ; fiche « doute » vue (note « à vérifier » présente), (c) faite. Installer playwright==1.63.0 avant rendre. Piste : libellé « PEA à vérifier » dans la fiche.
 
+- 2026-12-16 · Nuit sans changement ; (d), (a), (f) faites par recherche. Photographier une fenêtre 390×844.
+
 ## Ce qui a été annulé, et pourquoi
 - 2026-12-09 · En-têtes collants Top 30 rejetés : cellules déjà étiquetées (« 1 mois »…), aucune colonne sans nom.
 
