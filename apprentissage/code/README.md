@@ -10,6 +10,8 @@ dans [[Finance/PEA Quotidien/pilotage/sources-verifiees|les sources vérifiées]
 vérifier » jusqu'à la relecture du chef.
 
 ## Journal
+
+- [2026-12-16](2026-12-16.md) : veille PyPI, CSP selon l'OWASP
 - [2026-12-15](2026-12-15.md) : politique de sécurité du contenu (OWASP)
 - [[apprentissage/code/2026-12-14|14/12/2026]] : html.escape et ses limites
 - [2026-12-13](2026-12-13.md)
