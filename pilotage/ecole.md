@@ -7,7 +7,19 @@ Tenu par le chef d'orchestre (étape 8 bis de `CHEF.md`). Chaque matin, il corri
 veille (✅ réussi, 🔁 à refaire, ❌ abandonné) et donne ceux du jour. L'agent de nuit les fait (étape
 2 bis de `AMELIORATION.md`) et rend compte dans la partie `## Devoirs du chef` de son journal.
 
-## Devoirs donnés le 2026-12-14 (pour la nuit du 15 décembre)
+## Devoirs donnés le 2026-12-16 (pour la nuit du 17 décembre)
+1. **Lecture (nuit).** Un PDF d'une source vérifiée via `scripts/lectures.py` (fiche de lecture), avant l'éligibilité.
+2. **Presse (nuit).** 2 articles entiers de 2 sources sur la séance du 16/12/2026 ; jour de la semaine contrôlé.
+3. **Nouveaux fonds (nuit).** Un seul ISIN lu chez l'émetteur (PSPH.PA est prêt) dans `pilotage/candidats.md`.
+4. **Chef.** Mesurer la décision D-20261215-1 le 19/12.
+
+## Résultats du 2026-12-16 (devoirs du 2026-12-14)
+- 1 Éligibilité : ✅ lancée (253 oui, 1 à vérifier) ; ALTXC.PA ❔ gardé (aucun registre officiel).
+- 2 Nouveaux fonds : 🔁 4e jour sans ISIN : découpé en un seul ISIN (PSPH.PA).
+- 3 Presse : ❌ recherche mélangeant 2025 et 2026 : contrôler le jour de la semaine.
+- 4 Chef : ✅ en cours (mesure prévue le 19/12).
+
+## Archive : Devoirs donnés le 2026-12-14 (pour la nuit du 15 décembre)
 1. **Éligibilité (nuit).** Lancer `scripts/eligibilite.py` en premier ; ALTXC.PA toujours « ❔ » : un registre officiel ou on passe.
 2. **Nouveaux fonds (nuit).** Un seul ISIN lu chez l'émetteur (PSPH.PA est prêt) dans `pilotage/candidats.md`.
 3. **Presse (nuit).** 2 articles entiers de 2 sources sur la séance du 14/12, date lue dans le corps.

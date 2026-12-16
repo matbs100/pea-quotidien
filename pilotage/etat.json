@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-15T18:48+01:00",
+ "genere_le": "2026-12-16T04:23+01:00",
  "fiche": "2026-12-15 (cloture)",
  "lieu": "cloud",
  "etat": "orange",
- "resume": "À surveiller. 78/78 tests, 8/8 prix revérifiés, 34/34 liens valides, site à jour. Points à voir : cohérence des données, méthode de décision.",
+ "resume": "À surveiller. 78/78 tests, 8/8 prix revérifiés, 34/34 liens valides, site à jour. Points à voir : cohérence des données.",
  "controles": [
   {
    "nom": "tests",
@@ -22,7 +22,7 @@
    "resume": "la dernière fiche est bien celle attendue",
    "details": [
     "dernière fiche : 2026-12-15 (cloture), générée le 2026-12-15T18:00+01:00",
-    "fiche attendue à cette heure : 2026-12-15 (ouverture)"
+    "fiche attendue à cette heure : 2026-12-15 (cloture)"
    ]
   },
   {
@@ -75,16 +75,20 @@
    "niveau": "ok",
    "resume": "tout est documenté et rangé",
    "details": [
-    "95 connaissance(s) en attente de vérification (⏳)",
-    "14 connaissance(s) non vérifiable(s) (❔)"
+    "96 connaissance(s) en attente de vérification (⏳)",
+    "15 connaissance(s) non vérifiable(s) (❔)"
    ]
   },
   {
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "13 commit(s), 0 problème(s), 0 alerte(s)",
+   "resume": "15 commit(s), 0 problème(s), 0 alerte(s)",
    "details": [
+    "ee82cc5 [code] Code : rapport du 2026-12-16 (vert)",
+    "e2342f8 [nuit] Veille : indicateurs et méthodes, éligibilité du 2026-12-16",
+    "97cb0b8 [design] Design : étude du 2026-12-16",
+    "bbee743 [chef] Chef : passage du soir du 2026-12-15 (orange → orange)",
     "ad90ea9 [fiche] Matin PEA 2026-12-15 (cloture)",
     "a98a8ed [chef] Chef : passage de mi-journée du 2026-12-15 (orange → orange)",
     "1e6c1ec [fiche] Matin PEA 2026-12-15 (ouverture)",
@@ -95,9 +99,7 @@
     "d741299 [code] Code : correction du gain de l'idée 143 (test méthode de décision) [co",
     "3a3d13c [code] Code : rapport du 2026-12-15 (vert)",
     "9cde79c [nuit] Veille : marchés (BCE, séances), éligibilité du 2026-12-15",
-    "ca2f9a2 [design] Design : étude du 2026-12-15",
-    "40d5639 [chef] Chef : passage du soir du 2026-12-14 (orange → orange)",
-    "e89e1ed [fiche] Matin PEA 2026-12-14 (cloture)"
+    "ca2f9a2 [design] Design : étude du 2026-12-15"
    ]
   },
   {
@@ -110,12 +112,9 @@
   {
    "nom": "decisions",
    "titre": "Méthode de décision",
-   "niveau": "alerte",
-   "resume": "111 décisions, 5 à réaliser, 2 point(s) à voir",
-   "details": [
-    "bilan à faire : D-20261210-1 (Phrase d'explication des moyennes mobiles sous la )",
-    "bilan à faire : D-20261210-2 (n° 131 · Phrase du risque de contrepartie dans la )"
-   ]
+   "niveau": "ok",
+   "resume": "111 décisions, 5 à réaliser, 0 point(s) à voir",
+   "details": []
   },
   {
    "nom": "lectures",
@@ -129,15 +128,13 @@
    "titre": "Confidentialité (dépôt public)",
    "niveau": "ok",
    "resume": "aucune information personnelle trouvée",
-   "details": [
-    "termes protégés : vérifiés chaque jour par le vérificateur du code (clé absente ici)"
-   ]
+   "details": []
   },
   {
    "nom": "eligibilite",
    "titre": "Éligibilité au PEA (contrôle quotidien)",
    "niveau": "ok",
-   "resume": "253 oui, 1 à vérifier, 0 non ; contrôle du 2026-12-15 (229 pages Boursorama lues)",
+   "resume": "253 oui, 1 à vérifier, 0 non ; contrôle du 2026-12-16 (232 pages Boursorama lues)",
    "details": [
     "1 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : ALTXC.PA"
    ]
