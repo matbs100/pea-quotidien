@@ -8,6 +8,7 @@ d'orchestre, vérifie la confidentialité du propriétaire (aucune information p
 public ni sur le site), contrôle que le code est bien fait et marche, fait au plus une correction testée,
 apprend une technique de code dans une source fiable et propose une idée. Le chef relit son travail à 5 h.
 
+- [2026-12-17](2026-12-17.md) 🟢
 - [2026-12-16](2026-12-16.md) 🟢
 - [2026-12-15](2026-12-15.md) 🟢
 - [[pilotage/code/2026-12-14|14/12/2026]] 🟢

@@ -10,6 +10,7 @@ dans [[Finance/PEA Quotidien/pilotage/sources-verifiees|les sources vérifiées]
 vérifier » jusqu'à la relecture du chef.
 
 ## Journal
+- [[Finance/PEA Quotidien/apprentissage/code/2026-12-17|2026-12-17]] : CSP, empreintes et mode « Report-Only » (MDN)
 
 - [2026-12-16](2026-12-16.md) : veille PyPI, CSP selon l'OWASP
 - [2026-12-15](2026-12-15.md) : politique de sécurité du contenu (OWASP)
