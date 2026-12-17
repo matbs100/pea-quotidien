@@ -8,6 +8,7 @@ Ce fichier est refait par `python scripts/lectures.py index`.
 
 | Lu le | Fiche de lecture | Organisme | Document | Statut |
 |---|---|---|---|---|
+| 2026-12-17 | [[2026-12-17-guide-pour-ameliorer-la-lisibilite-des-documents-d-informati\|Guide pour améliorer la lisibilité des documents d'informations clés destinés aux épargnants]] | AMF | [PDF](https://www.amf-france.org/sites/institutionnel/files/private/2026-09/Guide_professionnel_Lisibilit%C3%A9_des_DIC_03092026_4decouv.pdf) | ⏳ à vérifier |
 | 2026-12-15 | [[2026-12-15-economic-bulletin-numero-5-2026\|Economic Bulletin, numéro 5 / 2026]] | Banque centrale européenne | [PDF](https://www.ecb.europa.eu/pub/pdf/ecbu/eb202605.en.pdf) | ⏳ à vérifier |
 | 2026-12-10 | [[2026-12-10-dic-amundi-pea-s-p-500-ucits-etf-eur-hedged-acc\|DIC Amundi PEA S&P 500 UCITS ETF EUR Hedged Acc]] | Amundi ETF | [PDF](https://www.amundietf.fr/pdfDocuments/kid-priips/FR0011871136/FRA/FRA) | ✅ relue le 2026-12-10 |
 | 2026-12-09 | [[2026-12-09-dic-amundi-euro-stoxx-banks-ucits-etf-acc\|DIC Amundi Euro Stoxx Banks UCITS ETF Acc]] | Amundi ETF | [PDF](https://www.amundietf.fr/pdfDocuments/kid-priips/LU1829219390/FRA/FRA) | ✅ relue le 2026-12-09 |

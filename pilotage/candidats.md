@@ -104,3 +104,5 @@ Notées par le chef d'orchestre et l'agent de nuit dans la semaine ; vérifiées
 
 ## Notes de la nuit du 16/12
 - ALTXC.PA : éligibilité relancée (253 oui, 1 à vérifier, 0 non) ; la recherche du 16/12 ne donne ni siège social ni registre officiel (sites de données tierces seulement) : reste ❔. Pas de nouveau fonds.
+
+- (nuit, 2026-12-17) PSPH.PA · FR0011871136 · page produit ouverte chez l'émetteur ([amundietf.fr](https://www.amundietf.fr/fr/particuliers/produits/equity/amundi-pea-sp-500-ucits-etf-eur-hedged-acc/fr0011871136), `robots.txt` permis) : titre « Amundi PEA S&P 500 UCITS ETF EUR Hedged Acc », ISIN confirmé ; le ticker PSPH n'est pas sur cette page (reste vu sur justETF et Trackinsight en extrait). Frais 0,12 % : DIC du 10/12, déjà noté.
