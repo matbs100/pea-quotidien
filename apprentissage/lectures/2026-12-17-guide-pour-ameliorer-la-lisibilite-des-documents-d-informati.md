@@ -6,7 +6,7 @@ url: https://www.amf-france.org/sites/institutionnel/files/private/2026-09/Guide
 publie_le: 2026-09-08
 lu_le: 2026-12-17
 lu_par: nuit
-statut: ⏳ à vérifier
+statut: ✅ relue le 2026-12-17
 ---
 # 📄 Guide pour améliorer la lisibilité des documents d'informations clés destinés aux épargnants
 
@@ -25,4 +25,4 @@ Ce guide de l'autorité des marchés financiers s'adresse aux créateurs de prod
 - Conforte la ligne éditoriale de la page : peu de jargon, présentation aérée, lecture sur téléphone, risque et frais mis en avant. Piste : définir en une phrase les termes techniques du DIC cités dans les fiches d'ETF (idée notée dans idees.md).
 
 ## Vérification du chef
-- (le chef relit : le lien ouvre bien ce PDF, le résumé est fidèle, rien n'est copié)
+- ✅ relue le 2026-12-17 : PDF ouvert via `lectures.py` (amf-france.org, source vérifiée) ; chiffres du baromètre (2 120 personnes, 29 %, 54 %, 70 %, 56 %, 82 %, 83 %, 86 %) retrouvés aux pages lues (5 et 6) ; résumé en mots propres, rien de copié.

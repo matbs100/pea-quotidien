@@ -7,7 +7,19 @@ Tenu par le chef d'orchestre (étape 8 bis de `CHEF.md`). Chaque matin, il corri
 veille (✅ réussi, 🔁 à refaire, ❌ abandonné) et donne ceux du jour. L'agent de nuit les fait (étape
 2 bis de `AMELIORATION.md`) et rend compte dans la partie `## Devoirs du chef` de son journal.
 
-## Devoirs donnés le 2026-12-16 (pour la nuit du 17 décembre)
+## Devoirs donnés le 2026-12-17 (pour la nuit du 18 décembre)
+1. **Presse (nuit).** Une seule source déjà ouverte : sa page « séance du jour » ou son flux, date relue dans le corps ; sinon ❔.
+2. **Nouveaux fonds (nuit).** Ticker Euronext de PSPH.PA (ISIN FR0011871136 déjà confirmé chez Amundi).
+3. **Lecture (code).** Un PDF avec adresse trouvée par recherche ciblée (CNIL ou OWASP).
+4. **Chef.** Mesurer D-20261215-1 le 19/12.
+
+## Résultats du 2026-12-17 (devoirs du 2026-12-16)
+- 1 Lecture : ✅ fiche AMF (DIC), relue par le chef : chiffres retrouvés.
+- 2 Presse : ❌ 2e fois (recherche mélangeant les années, 503) : découpé en une source.
+- 3 Nouveaux fonds : 🔁 ISIN confirmé mais ticker manquant : découpé.
+- 4 Chef : ✅ en cours (mesure le 19/12).
+
+## Archive : Devoirs donnés le 2026-12-16 (pour la nuit du 17 décembre)
 1. **Lecture (nuit).** Un PDF d'une source vérifiée via `scripts/lectures.py` (fiche de lecture), avant l'éligibilité.
 2. **Presse (nuit).** 2 articles entiers de 2 sources sur la séance du 16/12/2026 ; jour de la semaine contrôlé.
 3. **Nouveaux fonds (nuit).** Un seul ISIN lu chez l'émetteur (PSPH.PA est prêt) dans `pilotage/candidats.md`.

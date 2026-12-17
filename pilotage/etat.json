@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-16T18:48+01:00",
+ "genere_le": "2026-12-17T04:14+01:00",
  "fiche": "2026-12-16 (cloture)",
  "lieu": "cloud",
- "etat": "orange",
- "resume": "À surveiller. 78/78 tests, 8/8 prix revérifiés, 38/38 liens valides, site à jour. Points à voir : méthode de décision.",
+ "etat": "vert",
+ "resume": "Tout est en ordre. 78/78 tests, 8/8 prix revérifiés, 39/39 liens valides, site à jour.",
  "controles": [
   {
    "nom": "tests",
@@ -22,7 +22,7 @@
    "resume": "la dernière fiche est bien celle attendue",
    "details": [
     "dernière fiche : 2026-12-16 (cloture), générée le 2026-12-16T18:00+01:00",
-    "fiche attendue à cette heure : 2026-12-16 (ouverture)"
+    "fiche attendue à cette heure : 2026-12-16 (cloture)"
    ]
   },
   {
@@ -57,7 +57,7 @@
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "38/38 liens valides sur 8 titres, 9 non ouverts (robots.txt), 1 injoignables d'ici",
+   "resume": "39/39 liens valides sur 8 titres, 8 non ouverts (robots.txt), 1 injoignables d'ici",
    "details": []
   },
   {
@@ -73,7 +73,7 @@
    "niveau": "ok",
    "resume": "tout est documenté et rangé",
    "details": [
-    "96 connaissance(s) en attente de vérification (⏳)",
+    "97 connaissance(s) en attente de vérification (⏳)",
     "15 connaissance(s) non vérifiable(s) (❔)"
    ]
   },
@@ -81,8 +81,13 @@
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "13 commit(s), 0 problème(s), 0 alerte(s)",
+   "resume": "16 commit(s), 0 problème(s), 0 alerte(s)",
    "details": [
+    "9b2a76d [code] Code : rapport du 2026-12-17 (vert)",
+    "c9312f1 [nuit] Veille : éligibilité du 2026-12-17",
+    "8e9c119 [nuit] Veille : esthétique, lecture AMF sur le DIC",
+    "2128874 [design] Design : étude du 2026-12-17",
+    "3297a2c [chef] Chef : passage du soir du 2026-12-16 (orange → orange)",
     "66e6181 [fiche] Matin PEA 2026-12-16 (cloture) : exemple du prix moyen corrigé, notifi",
     "55b1a84 [fiche] Matin PEA 2026-12-16 (cloture)",
     "713a96a [chef] Chef : passage de mi-journée du 2026-12-16 (orange → orange)",
@@ -93,9 +98,7 @@
     "bf7bcf9 [chef] Chef : rapport du 2026-12-16 (orange)",
     "ee82cc5 [code] Code : rapport du 2026-12-16 (vert)",
     "e2342f8 [nuit] Veille : indicateurs et méthodes, éligibilité du 2026-12-16",
-    "97cb0b8 [design] Design : étude du 2026-12-16",
-    "bbee743 [chef] Chef : passage du soir du 2026-12-15 (orange → orange)",
-    "ad90ea9 [fiche] Matin PEA 2026-12-15 (cloture)"
+    "97cb0b8 [design] Design : étude du 2026-12-16"
    ]
   },
   {
@@ -108,17 +111,15 @@
   {
    "nom": "decisions",
    "titre": "Méthode de décision",
-   "niveau": "alerte",
-   "resume": "111 décisions, 5 à réaliser, 1 point(s) à voir",
-   "details": [
-    "bilan à faire : D-20261211-1 (n° 117 · Ligne « prochaine révision trimestrielle )"
-   ]
+   "niveau": "ok",
+   "resume": "111 décisions, 5 à réaliser, 0 point(s) à voir",
+   "details": []
   },
   {
    "nom": "lectures",
    "titre": "Lectures des agents (PDF de sources vérifiées)",
    "niveau": "ok",
-   "resume": "29 lecture(s), 2 à relire par le chef, 0 point(s) à voir",
+   "resume": "30 lecture(s), 2 à relire par le chef, 0 point(s) à voir",
    "details": []
   },
   {
@@ -126,15 +127,13 @@
    "titre": "Confidentialité (dépôt public)",
    "niveau": "ok",
    "resume": "aucune information personnelle trouvée",
-   "details": [
-    "termes protégés : vérifiés chaque jour par le vérificateur du code (clé absente ici)"
-   ]
+   "details": []
   },
   {
    "nom": "eligibilite",
    "titre": "Éligibilité au PEA (contrôle quotidien)",
    "niveau": "ok",
-   "resume": "253 oui, 1 à vérifier, 0 non ; contrôle du 2026-12-16 (232 pages Boursorama lues)",
+   "resume": "253 oui, 1 à vérifier, 0 non ; contrôle du 2026-12-17 (232 pages Boursorama lues)",
    "details": [
     "1 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : ALTXC.PA"
    ]

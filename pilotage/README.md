@@ -34,6 +34,7 @@ Les jours de bourse, un **second passage à 12 h 30** répare ce qui ne va pas a
 
 ## Rapports
 
+- [2026-12-17](2026-12-17.md)
 - [2026-12-16](rapports/2026-12-16.md) 🟠
 - [2026-12-15](2026-12-15.md) 🟢
 - [2026-12-14](rapports/2026-12-14.md) : vert

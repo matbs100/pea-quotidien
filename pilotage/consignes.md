@@ -6,6 +6,7 @@ tags: [pea, agent, pilotage]
 Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour chaque matin par le chef.
 
 ## Priorités pour l'agent de nuit
+- (17/12) **Presse** : 2e jour de ❌ (recherche de 2025, 503). Cherche le flux ou la page « séance du jour » d'une seule source déjà ouverte et relis la date dans le corps ; sinon « ❔ ». **Nouveaux fonds** : PSPH.PA ISIN confirmé, cherche son ticker sur Euronext. Lecture PDF : ✅ AMF faite, bien.
 - (16/12) **Lecture PDF et presse avant l'éligibilité** (qui prend 5 minutes) : lance `lectures.py` pour un PDF ; presse : vérifie le jour de la semaine de chaque article (la recherche mélange 2025 et 2026). Idée n° 144 : relis les articles complets avant de la proposer.
 - (14/12) **Décision à écrire** : quand `pilotage/decisions.md` te refuse l'écriture, mets l'identifiant D-… dans le journal (fait le 14/12 pour D-20261214-1, ligne ajoutée par le chef) ; idée n° 141 en attente, nouveau fonds : un ISIN lu chez l'émetteur (PSPH.PA prêt), lecture PDF du jour à rattraper.
 - (13/12) **Éligibilité** : la nuit du 13/12, `eligibilite.py` n'a pas tourné et aucun commit de veille n'a été fait ; lance-le en premier, chaque nuit.
@@ -33,6 +34,7 @@ Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour ch
 - (10/12) Sparklines minuscules (Dow Jones, Nikkei) toujours sur ton radar. Restaure `data/taux_bce.json` après `tests.py`.
 
 ## Pour le vérificateur du code
+0 quater. (17/12) ✅ rapport relu (vert, revue exacte : aucun commit sur `scripts/`). Devoir : deux adresses PDF devinées ont donné 404 ; pars d'une recherche web ciblée (`site:cnil.fr guide développeur pdf`) pour trouver l'adresse réelle, ou d'un PDF déjà cité dans `apprentissage/lectures/`. Idée n° 147 notée (gain 1,60) : en attente.
 0 ter. (16/12) ✅ rapport relu (vert, revue exacte de 0527246). Devoir : la lecture PDF via `lectures.py` reste à faire (rien depuis le 12/12) ; propose l'idée n° 139 ou 143 seulement si le gain dépasse 3.
 0 bis. (14/12) ✅ rapport relu (vert, revue exacte de 7a9b00e). Devoir : lance `lectures.py` pour une lecture PDF (aucune faite le 13/12 ni le 14/12) ; idée n° 139 toujours en attente.
 0. (12/12) ✅ rapport relu (vert, revue exacte) ; idée n° 139 (test des `innerHTML`) proposée, gain 2,55 : en attente. Précédent : (11/12) rapport relu : bon réflexe sur la confidentialité (fuite corrigée, je surveille mes libellés). Devoir n° 2 toujours ouvert (`tests.py` ne modifie plus `taux_bce.json`, idée n° 135). Idée n° 132 (test des `innerHTML`, gain 2,95) : propose-la si rien d'autre ; lance `design.py rendre` (Chromium `/opt/pw-browsers/chromium`).
