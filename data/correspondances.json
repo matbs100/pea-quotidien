@@ -950,5 +950,10 @@
   "boursorama": "1rTE40",
   "ft": "E40:PAR:EUR",
   "echecs": {}
+ },
+ "STMPA.PA": {
+  "boursorama": "1rPSTMPA",
+  "ft": "STMPA:PAR",
+  "echecs": {}
  }
 }

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10",
+ "maj": "2026-12-17",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPAM/",
   "isin": "FR0014004L86",
@@ -7,13 +7,13 @@
   "secteur": "Fabrication industrielle",
   "indice": "SBF 120",
   "valorisation": "27 Md EUR",
-  "rendement": "1,65%",
-  "per": "21,23",
+  "rendement": "1,48%",
+  "per": "23,57",
   "dernier_dividende": "4,78 EUR (15/05/26)",
   "per_annee": "2026",
   "effectif": "14 838",
   "nb_titres": "77 193 609",
-  "capitalisation": "27,08 Md EUR",
+  "capitalisation": "27,03 Md EUR",
   "marche": "Compartiment A",
   "site": "https://www.dassault-aviation.com/fr/groupe/finance/",
   "pays": "France"
