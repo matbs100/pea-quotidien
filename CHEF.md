@@ -263,6 +263,12 @@ avec environ 500 €. Le site sert à s'informer et à apprendre, jamais à cons
 
 ## Règles (non négociables)
 
+- **Essayer comme un lecteur, avant de publier** (propriétaire, 21/12/2026, D-20261221-3). Quand ton changement se
+  voit sur la page, les tests ne suffisent pas : construis la page (`$PY scripts/design.py rendre HEAD
+  --dossier=/tmp/design`), ouvre-la au format téléphone et sers-toi de la nouveauté comme une personne qui ne
+  connaît pas le projet : la trouver, la toucher, comprendre le texte, ouvrir les liens, revenir en arrière. Ce qui
+  gêne se corrige avant le commit ; si ça ne marche pas, ne publie pas. Si le navigateur manque dans le cloud,
+  relis la page construite et écris « non essayé à l'écran » dans ton journal ou ton rapport.
 - **Protéger d'abord.** Ne supprime jamais de fichier ni de donnée. N'annule qu'avec `git revert`, jamais
   de `push --force` ni de réécriture de l'historique.
 - **Ne modifie pas** : `ROUTINE.md`, `AMELIORATION.md`, `CHEF.md`, `DESIGN.md`, `UNIVERS.md`, `VERIFICATION.md`, `config.json`, `univers.json` (la tâche du samedi s'en charge), les données des jours

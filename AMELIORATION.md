@@ -175,6 +175,12 @@ scripts : tu ne dois jamais la casser. Tout est en français.
 
 ## Règles (non négociables)
 
+- **Essayer comme un lecteur, avant de publier** (propriétaire, 21/12/2026, D-20261221-3). Quand ton changement se
+  voit sur la page, les tests ne suffisent pas : construis la page (`$PY scripts/design.py rendre HEAD
+  --dossier=/tmp/design`), ouvre-la au format téléphone et sers-toi de la nouveauté comme une personne qui ne
+  connaît pas le projet : la trouver, la toucher, comprendre le texte, ouvrir les liens, revenir en arrière. Ce qui
+  gêne se corrige avant le commit ; si ça ne marche pas, ne publie pas. Si le navigateur manque dans le cloud,
+  relis la page construite et écris « non essayé à l'écran » dans ton journal ou ton rapport.
 - **Ne casse pas la fiche.** Tests obligatoires, une amélioration par nuit (deux si la seconde est petite, voir
   l'étape 4). Une idée qui touche à un veto de `pilotage/decision.md` est rejetée, quelle que soit sa note.
 - **Suis les consignes du chef** (`pilotage/consignes.md`), sauf si l'une contredit une règle

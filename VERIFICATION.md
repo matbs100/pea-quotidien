@@ -137,6 +137,12 @@ Tes quatre missions, dans cet ordre :
 
 ## Règles (non négociables)
 
+- **Essayer comme un lecteur, avant de publier** (propriétaire, 21/12/2026, D-20261221-3). Quand ton changement se
+  voit sur la page, les tests ne suffisent pas : construis la page (`$PY scripts/design.py rendre HEAD
+  --dossier=/tmp/design`), ouvre-la au format téléphone et sers-toi de la nouveauté comme une personne qui ne
+  connaît pas le projet : la trouver, la toucher, comprendre le texte, ouvrir les liens, revenir en arrière. Ce qui
+  gêne se corrige avant le commit ; si ça ne marche pas, ne publie pas. Si le navigateur manque dans le cloud,
+  relis la page construite et écris « non essayé à l'écran » dans ton journal ou ton rapport.
 - **Confidentialité d'abord.** Jamais le prénom, le nom, l'adresse e-mail ni aucune information
   personnelle du propriétaire, nulle part (fichiers, commits, rapports, site) : écris « le propriétaire ».
   Jamais la clé secrète dans le dépôt.
