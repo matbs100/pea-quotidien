@@ -98,6 +98,7 @@ JOURNAUX = [
      "rss": ["https://fd.nl/?rss"], "langue": "nl"},
 ]
 PAR_ID = {j["id"]: j for j in JOURNAUX}
+LANGUES_LUES = ("fr", "en")  # langues lues par le propriétaire (D-20261221-1) : tout lien affiché est dans l'une d'elles
 GN_LANGUE = {"en-US": ("en-US", "US", "US:en"), "en-GB": ("en-GB", "GB", "GB:en"), "fr": ("fr", "FR", "FR:fr"),
              "de": ("de", "DE", "DE:de"), "it": ("it", "IT", "IT:it"), "es": ("es", "ES", "ES:es"), "nl": ("nl", "NL", "NL:nl")}
 
@@ -484,12 +485,29 @@ def lire(jour):
                 pass
     for i in d["infos"]:
         st, n = statut(i, arts)
-        print(f"\n[{i['id']}]{'' if i.get('verifie') else ' NOUVEAU'} {'✓' if st == 'confirmee' else '·'} {n} journal(aux) · titre chef : {i.get('titre') or '—'}")
+        print(f"\n[{i['id']}]{'' if i.get('verifie') else ' NOUVEAU'} {'✓' if st == 'confirmee' else '·'} {n} journal(aux) · titre chef : {i.get('titre') or '—'}"
+              + ("" if article_a_lire(i, arts) else " · ⚠ AUCUN ARTICLE EN FRANÇAIS OU EN ANGLAIS"))
         for a in i["articles"]:
             x = arts[a]
             print(f"   {a} {PAR_ID[x['journal']]['nom']} ({x['publie'][11:16]}) : {x['titre']}\n      {x['lien']}")
             if chapeaux.get(x["lien"]):
                 print(f"      « {chapeaux[x['lien']]} »")
+
+
+def lisible(article):
+    """Vrai si l'article est en français ou en anglais (langue de son journal ; « /de/ » dans l'adresse = allemand)."""
+    chemin_url = article["lien"].split("?")[0] + "/"
+    return PAR_ID[article["journal"]]["langue"][:2] in LANGUES_LUES and "/de/" not in chemin_url
+
+
+def article_a_lire(info, arts):
+    """L'article d'une info vers lequel la page envoie : celui choisi par le chef s'il est lisible (français ou
+    anglais), sinon un article lisible, lien direct avant Google Actualités, puis français avant anglais, puis le
+    plus ancien. None si aucun article de l'info n'est en français ou en anglais."""
+    A = [arts[a] for a in info["articles"] if a in arts and lisible(arts[a])]
+    choisi = next((a for a in A if a["lien"] == info.get("lien")), None)
+    return choisi or min(A, key=lambda a: ("news.google." in a["lien"], not PAR_ID[a["journal"]]["langue"].startswith("fr"),
+                                           a["publie"]), default=None)
 
 
 def problemes(d):
@@ -536,6 +554,9 @@ def valider(jour, par_chef=False):
                 i["verifie"] = True
             d["chef"] = {"verifie_le": datetime.now(PARIS).isoformat(timespec="minutes")}
     pb += problemes(d)
+    sans = [i["id"] for i in d["infos"] if i.get("articles") and not article_a_lire(i, arts)]
+    if sans:
+        print(f"⚠ {len(sans)} info(s) sans article en français ou en anglais, pas affichée(s) sur la page : {', '.join(sans)}")
     f.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for p in pb:
         print("✗", p)
@@ -571,18 +592,17 @@ def pour_la_page(jour, jours_max=3):
         for i in d["infos"]:
             st, n = statut(i, arts)
             A = sorted((arts[a] for a in i["articles"] if a in arts), key=lambda a: a["publie"])
-            if not A:
+            choisi = article_a_lire(i, arts)
+            if not choisi:  # aucun article en français ou en anglais : le propriétaire ne pourrait pas le lire
                 continue
             noms = []
             for a in A:
                 if PAR_ID[a["journal"]]["nom"] not in noms:
                     noms.append(PAR_ID[a["journal"]]["nom"])
             if st == "confirmee":
-                lien = i.get("lien") or next((a["lien"] for a in A if "news.google." not in a["lien"]), A[0]["lien"])
-                choisi = next((a for a in A if a["lien"] == lien), A[0])
-                lien_nom = PAR_ID[choisi["journal"]]["nom"]
+                lien, lien_nom = choisi["lien"], PAR_ID[choisi["journal"]]["nom"]
             else:
-                lien, lien_nom = PAR_ID[A[0]["journal"]]["site"], PAR_ID[A[0]["journal"]]["nom"]
+                lien, lien_nom = PAR_ID[choisi["journal"]]["site"], PAR_ID[choisi["journal"]]["nom"]
             out.append({"titre": (i.get("titre") or i.get("titre_origine") or A[-1]["titre"]).strip(),
                         "confirmee": st == "confirmee", "nb": n, "journaux": noms, "lien": lien, "lien_nom": lien_nom,
                         "heure": A[-1]["publie"]})

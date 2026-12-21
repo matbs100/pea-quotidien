@@ -1917,6 +1917,24 @@ def journaux_et_verification():
             c, n = pg["infos"]
             assert c["confirmee"] and c["nb"] == 2 and c["lien"] in ("https://www.lemonde.fr/a", "https://www.bfmtv.com/b", "https://www.bfmtv.com/c")
             assert not n["confirmee"] and n["lien"] == "https://www.ft.com", "une info non confirmée renvoie au site du journal"
+            # liens en français ou en anglais seulement (D-20261221-1)
+            L = [{"id": "a1", "journal": "handelsblatt", "titre": "x", "lien": "https://www.handelsblatt.com/a", "publie": "2026-11-27T06:00+01:00"},
+                 {"id": "a2", "journal": "cnbc", "titre": "x", "lien": "https://www.cnbc.com/b", "publie": "2026-11-27T07:00+01:00"},
+                 {"id": "a3", "journal": "monde", "titre": "x", "lien": "https://www.lemonde.fr/c", "publie": "2026-11-27T08:00+01:00"},
+                 {"id": "a4", "journal": "expansion", "titre": "x", "lien": "https://www.expansion.com/d", "publie": "2026-11-27T08:00+01:00"},
+                 {"id": "a5", "journal": "lessentiel", "titre": "x", "lien": "https://www.lessentiel.lu/de/e", "publie": "2026-11-27T08:00+01:00"}]
+            pl = {a["id"]: a for a in L}
+            assert [J.lisible(a) for a in L] == [False, True, True, False, False]
+            va = lambda ids, lien=None: (J.article_a_lire({"articles": ids, "lien": lien}, pl) or {}).get("id")
+            assert va(["a1", "a2"]) == "a2" and va(["a1", "a2", "a3"]) == "a3", "lien pas en français ou en anglais"
+            assert va(["a1", "a2", "a3"], "https://www.cnbc.com/b") == "a2", "choix lisible du chef non gardé"
+            assert va(["a1", "a2"], "https://www.handelsblatt.com/a") == "a2", "choix illisible du chef gardé"
+            assert va(["a1", "a4"]) is None
+            e = {"date": "2026-11-20", "journaux": {}, "articles": L, "chef": d["chef"],
+                 "infos": [{"id": "i1", "articles": ["a1", "a2"], "titre": "Lisible"}, {"id": "i2", "articles": ["a4"], "titre": "Illisible"}]}
+            (Path(tmp) / "2026-11-20.json").write_text(json.dumps(e), encoding="utf-8")
+            pe = J.pour_la_page("2026-11-20")["infos"]
+            assert [(x["titre"], x["lien_nom"], x["nb"]) for x in pe] == [("Lisible", "CNBC", 2)], pe
             # second passage (16 h) : le travail du chef est gardé, les nouveaux articles attendent sa relecture
             d["infos"][0]["verifie"] = d["infos"][1]["verifie"] = True
             (Path(tmp) / "2026-11-27.json").write_text(json.dumps(d), encoding="utf-8")

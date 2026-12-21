@@ -337,6 +337,7 @@ du jour ; onglet « Globe » sous la bande des indices depuis le 27/11 (avant : 
 | `vocabulaire`, `entites`, `meme_info`, `regrouper` | noms propres du jour (majuscules d'un titre ordinaire, pas des titres « à l'anglaise »), synonymes en 6 langues (BCE/ECB/EZB, pétrole/oil…) ; un article rejoint un groupe s'il ressemble à au moins la moitié de ses articles (pas de chaîne) |
 | `ajouter`, `refaire_groupes` | article trouvé à la main quand un flux est bloqué (lien obligatoirement sur le site du journal), puis regroupement |
 | `statut`, `problemes`, `valider` | la règle (2 journaux différents = confirmée) est calculée par le script ; refuse une source inventée, un lien hors des articles, un titre manquant ou trop long |
+| `lisible`, `article_a_lire` | lien affiché toujours en français ou en anglais (`LANGUES_LUES`, D-20261221-1) : choix du chef s'il est lisible, sinon lien direct, français d'abord ; aucun article lisible = info non affichée |
 | `pour_la_page(jour)` | dernier fichier vérifié par le chef (3 jours au plus) : confirmées puis 15 non confirmées au plus |
 
 `globe.py` (sans réseau, appelé par `rendu.py`, clé `globe` de la page) :

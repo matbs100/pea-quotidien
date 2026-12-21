@@ -21,6 +21,10 @@ bande des indices. Les agents ne modifient pas ce fichier : seul le propriétair
   site (le script le fait), puis, en dernier recours, WebSearch limité à son site.
 - **Actualité du jour** : marchés financiers et nouvelles des entreprises publiées dans les 24 dernières
   heures. Pas de politique, de sport ni de faits divers sans effet sur les marchés.
+- **Liens en français ou en anglais seulement** (propriétaire, 21/12/2026, D-20261221-1) : le propriétaire ne lit
+  que ces deux langues. Les journaux en allemand, italien, espagnol et néerlandais servent encore à repérer et à
+  confirmer une info, mais le lien affiché mène toujours à un journal en français ou en anglais (calculé par
+  le script). Une info sans aucun article dans ces deux langues n'est pas affichée.
 - **Droits d'auteur** : le dépôt est public. On n'y garde que le titre de l'article et son lien ; jamais le
   texte, jamais le chapeau. Le titre affiché est écrit par le chef avec ses propres mots, en français.
 - **Lecture seule** : on lit des flux et des pages, rien d'autre. Jamais de compte, de connexion, de formulaire, de commentaire, de message ni de publication sur un site, et jamais au nom du propriétaire.
@@ -62,12 +66,17 @@ Tu es le **chef d'orchestre**. Tu repasses derrière l'agent Journaux et tu vér
    - **retire** les infos hors sujet (ni marchés ni entreprises) et les doublons d'un même journal ;
    - pour chaque info gardée, écris `titre` : une phrase en français, avec tes propres mots, factuelle,
      180 caractères au plus (pas de citation, pas de conseil, pas de point d'exclamation) ;
-   - pour une info confirmée, tu peux choisir `lien` : le lien d'un de ses articles, de préférence un
-     article lisible sans abonnement (sinon le script prend le premier qui ne passe pas par Google) ;
+   - pour une info confirmée, tu peux choisir `lien` : le lien d'un de ses articles **en français ou en
+     anglais**, de préférence lisible sans abonnement (sinon le script choisit : lien direct, français d'abord) ;
+   - pour une info utile marquée « ⚠ AUCUN ARTICLE EN FRANÇAIS OU EN ANGLAIS », cherche avec WebSearch la même
+     information dans un journal de la liste en français ou en anglais (`site:<domaine>`, 5 recherches au plus
+     en tout, les infos les plus importantes d'abord). Trouvée : `$PY scripts/journaux.py ajouter …` (étape 3 de
+     l'agent), puis réunis cet article à l'info et retire l'info vide créée par l'ajout. Pas trouvée : laisse
+     l'info telle quelle, le script ne l'affichera pas ;
    - garde **toutes les infos confirmées** utiles et **au plus 15 infos non confirmées**, les plus
      importantes pour un épargnant en PEA (grandes entreprises, indices, taux, devises, matières premières).
    Tu ne peux pas inventer de source : seuls les articles collectés comptent. La règle est calculée par le
-   script, pas par toi : **2 journaux différents = « ✓ 2 sources »** (lien vers un des articles) ;
+   script, pas par toi : **2 journaux différents = « ✓ 2 sources »** (lien vers un de ses articles en français ou en anglais) ;
    **1 seul journal = « non confirmée »** (lien vers le site du journal).
 4. `$PY scripts/journaux.py valider $JOUR --chef` : il doit finir par « 0 problème(s) ». Sinon corrige et
    relance. La fiche n'affiche que des nouvelles validées par toi.
