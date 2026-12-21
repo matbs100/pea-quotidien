@@ -567,8 +567,8 @@ def valider(jour, par_chef=False):
 
 def pour_la_page(jour, jours_max=3):
     """Nouvelles vérifiées par le chef pour la fiche : le fichier le plus récent (au plus 3 jours avant)
-    qui a été vérifié. Confirmées d'abord (lien vers un article), puis au plus 15 non confirmées (lien
-    vers le site du journal). None s'il n'y en a pas."""
+    qui a été vérifié. Confirmées d'abord puis au plus 15 non confirmées, chacune
+    avec le lien d'un de ses articles. None s'il n'y en a pas."""
     try:
         j0 = datetime.strptime(jour, "%Y-%m-%d").date()
     except ValueError:
@@ -599,10 +599,7 @@ def pour_la_page(jour, jours_max=3):
             for a in A:
                 if PAR_ID[a["journal"]]["nom"] not in noms:
                     noms.append(PAR_ID[a["journal"]]["nom"])
-            if st == "confirmee":
-                lien, lien_nom = choisi["lien"], PAR_ID[choisi["journal"]]["nom"]
-            else:
-                lien, lien_nom = PAR_ID[choisi["journal"]]["site"], PAR_ID[choisi["journal"]]["nom"]
+            lien, lien_nom = choisi["lien"], PAR_ID[choisi["journal"]]["nom"]  # confirmée ou non : l'article (D-20261221-2)
             out.append({"titre": (i.get("titre") or i.get("titre_origine") or A[-1]["titre"]).strip(),
                         "confirmee": st == "confirmee", "nb": n, "journaux": noms, "lien": lien, "lien_nom": lien_nom,
                         "heure": A[-1]["publie"]})

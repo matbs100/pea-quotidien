@@ -1916,7 +1916,7 @@ def journaux_et_verification():
             assert pg and pg["date"] == "2026-11-27" and len(pg["infos"]) == 2
             c, n = pg["infos"]
             assert c["confirmee"] and c["nb"] == 2 and c["lien"] in ("https://www.lemonde.fr/a", "https://www.bfmtv.com/b", "https://www.bfmtv.com/c")
-            assert not n["confirmee"] and n["lien"] == "https://www.ft.com", "une info non confirmée renvoie au site du journal"
+            assert not n["confirmee"] and n["lien"] == "https://www.ft.com/d", "une info non confirmée renvoie à son article"
             # liens en français ou en anglais seulement (D-20261221-1)
             L = [{"id": "a1", "journal": "handelsblatt", "titre": "x", "lien": "https://www.handelsblatt.com/a", "publie": "2026-11-27T06:00+01:00"},
                  {"id": "a2", "journal": "cnbc", "titre": "x", "lien": "https://www.cnbc.com/b", "publie": "2026-11-27T07:00+01:00"},

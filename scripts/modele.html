@@ -540,7 +540,7 @@ table.tab td:first-child { color: var(--muted); padding-right: 14px; width: 42%;
     <section id="sec-actu">
       <div class="sec-head"><div><h2 class="vh">Actualité des marchés</h2><div class="sub" id="actu-sub">Les nouvelles des marchés et des entreprises, lues dans 21 grands journaux et vérifiées par le chef</div></div></div>
       <div id="actus"></div>
-      <p class="note">« ✓ 2 sources » : au moins deux journaux différents annoncent la même chose ; le lien ouvre l'un des articles (il peut être réservé aux abonnés). « Non confirmée » : un seul journal en parle pour l'instant ; le lien ouvre le site du journal. Titres résumés par le chef avec ses mots. Information, pas un conseil en investissement.</p>
+      <p class="note">« ✓ 2 sources » : au moins deux journaux différents annoncent la même chose ; le lien ouvre l'un des articles (il peut être réservé aux abonnés). « Non confirmée » : un seul journal en parle pour l'instant ; le lien ouvre son article. Titres résumés par le chef avec ses mots. Information, pas un conseil en investissement.</p>
     </section>
   </div>
   <div class="panneau" id="p-top" role="tabpanel" aria-labelledby="o-top" tabindex="0" hidden>
@@ -1006,7 +1006,7 @@ addEventListener("DOMContentLoaded", function () {
   const carteActu = (x) => {
     const lien = lienSur(x.lien);
     const badge = x.confirmee ? `<span class="vf ok">✓ ${x.nb} sources</span>` : `<span class="vf seul">non confirmée</span>`;
-    const a = lien ? `<a href="${esc(lien)}" target="_blank" rel="noopener noreferrer">${x.confirmee ? "Lire l'article · " + esc(x.lien_nom) : "Site du journal"} ↗</a>` : "";
+    const a = lien ? `<a href="${esc(lien)}" target="_blank" rel="noopener noreferrer">Lire l'article · ${esc(x.lien_nom)} ↗</a>` : "";
     return `<article class="actu"><p>${esc(x.titre)}</p><div class="am">${badge}<span>${esc(x.journaux.join(" · "))}</span>${a}</div></article>`;
   };
   const conf = A.infos.filter((x) => x.confirmee), non = A.infos.filter((x) => !x.confirmee), N = 5;

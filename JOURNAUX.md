@@ -77,7 +77,7 @@ Tu es le **chef d'orchestre**. Tu repasses derrière l'agent Journaux et tu vér
      importantes pour un épargnant en PEA (grandes entreprises, indices, taux, devises, matières premières).
    Tu ne peux pas inventer de source : seuls les articles collectés comptent. La règle est calculée par le
    script, pas par toi : **2 journaux différents = « ✓ 2 sources »** (lien vers un de ses articles en français ou en anglais) ;
-   **1 seul journal = « non confirmée »** (lien vers le site du journal).
+   **1 seul journal = « non confirmée »** (lien vers son article, D-20261221-2).
 4. `$PY scripts/journaux.py valider $JOUR --chef` : il doit finir par « 0 problème(s) ». Sinon corrige et
    relance. La fiche n'affiche que des nouvelles validées par toi.
 5. Avant le commit, ajoute une ligne à `pilotage/rapports/$JOUR.md` (crée la partie `## Journaux (8 h 30)` si besoin) : nombre
