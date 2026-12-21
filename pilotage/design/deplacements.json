@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "commit": "b00903a",
+  "retire": "avertissement:« ✓ 2 sources » : au moins deux journaux différents annoncent la même chose ; le lien ouvre l'un des articles (il peut être réservé aux abonnés). « Non confirmée » : un seul journal en parle pour l'instant ; le lien ouvre le site du journal. Titres résumés par le chef avec ses mots. Information, pas un conseil en investissement.",
+  "nouveau": "avertissement:« ✓ 2 sources » : au moins deux journaux différents annoncent la même chose ; le lien ouvre l'un des articles (il peut être réservé aux abonnés). « Non confirmée » : un seul journal en parle pour l'instant ; le lien ouvre son article. Titres résumés par le chef avec ses mots. Information, pas un conseil en investissement.",
+  "raison": "Demande du propriétaire (D-20261221-2) : le lien d'une info non confirmée ouvre son article ; seule la fin de la phrase change, l'avertissement reste"
+ },
+ {
+  "commit": "b00903a",
+  "retire": "texte:« ✓ 2 sources » : au moins deux journaux différents annoncent la même chose ; le lien ouvre l'un des articles (il peut être réservé aux abonnés). « Non confirmée » : un seul journal en parle pour l'instant ; le lien ouvre le site du journal. Titres résumés par le chef avec ses mots. Information, pas un conseil en investissement.",
+  "nouveau": "texte:« ✓ 2 sources » : au moins deux journaux différents annoncent la même chose ; le lien ouvre l'un des articles (il peut être réservé aux abonnés). « Non confirmée » : un seul journal en parle pour l'instant ; le lien ouvre son article. Titres résumés par le chef avec ses mots. Information, pas un conseil en investissement.",
+  "raison": "Demande du propriétaire (D-20261221-2) : le lien d'une info non confirmée ouvre son article ; seule la fin de la phrase change, l'avertissement reste"
+ }
+]
