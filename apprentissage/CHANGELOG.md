@@ -1,12 +1,12 @@
-## 2026-12-22 · Libellé « PEA à vérifier » dans la fiche d'un titre en doute (Design, D-20261222-1)
-La fiche d'un titre « doute » du contrôle quotidien porte maintenant « ⚠ PEA à vérifier » en tête du bloc Éligibilité PEA (aucun texte retiré). `design.py comparer` 🟢, 78/78 tests.
-
 ---
 tags: [pea, agent, apprentissage]
 ---
 # 🛠 Nouveautés du programme
 
 Du plus récent au plus ancien. Chaque entrée commence par `## AAAA-MM-JJ · titre` : la fiche du jour affiche la plus récente.
+
+## 2026-12-22 · Libellé « PEA à vérifier » dans la fiche d'un titre en doute (Design, D-20261222-1)
+La fiche d'un titre « doute » du contrôle quotidien porte maintenant « ⚠ PEA à vérifier » en tête du bloc Éligibilité PEA (aucun texte retiré). `design.py comparer` 🟢, 78/78 tests.
 
 ## 2026-12-14 · Derniers détachements de dividende de trois grandes valeurs (Nuit, D-20261214-1)
 
