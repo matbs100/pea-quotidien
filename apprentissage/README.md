@@ -47,6 +47,7 @@ Ce dossier fait partie du dépôt GitHub, et il arrive dans Obsidian avec la fic
 - Il n'exécute jamais de code téléchargé.
 
 ## Journaux
+- [2026-12-22](journal/2026-12-22-veille.md) : veille marchés, décision BCE du 17/12 (dépôt 2,75 % dès le 23/12), éligibilité du jour
 - [2026-12-17](journal/2026-12-17.md) : esthétique (graphiques accessibles, appli mobile), lecture AMF sur le DIC
 - [2026-12-16](journal/2026-12-16.md) : indicateurs et méthodes (déclin du suivi de tendance, surapprentissage), éligibilité 253 oui / 1 à vérifier
 - [2026-12-15](journal/2026-12-15.md) : marchés (BCE, séances), lecture du bulletin de la BCE, éligibilité 253 oui / 1 à vérifier

@@ -7,7 +7,19 @@ Tenu par le chef d'orchestre (étape 8 bis de `CHEF.md`). Chaque matin, il corri
 veille (✅ réussi, 🔁 à refaire, ❌ abandonné) et donne ceux du jour. L'agent de nuit les fait (étape
 2 bis de `AMELIORATION.md`) et rend compte dans la partie `## Devoirs du chef` de son journal.
 
-## Devoirs donnés le 2026-12-17 (pour la nuit du 18 décembre)
+## Devoirs donnés le 2026-12-22 (pour la nuit du 23 décembre)
+1. **Presse (nuit).** Une source, sa page « séance du jour », date relue ; sinon ❔ (3e jour).
+2. **Lecture (code).** Un PDF CNIL ou OWASP trouvé par recherche ciblée.
+3. **Design.** Rendre cohérentes les deux phrases de la fiche ESE.PA.
+4. **Chef.** Mesurer D-20261222-1 (libellé « PEA à vérifier ») le 25/12.
+
+## Résultats du 2026-12-22 (devoirs du 2026-12-17)
+- 1 Presse : ❌ 3e fois sans résultat (aucun passage de nuit entre le 17 et le 21) : à garder en une source.
+- 2 Nouveaux fonds : ✅ PSPH.PA ticker confirmé, ajouté le 19/12.
+- 3 Lecture code : 🔁 aucune lecture le 22/12 (j'ai noté la technique OWASP sans PDF).
+- 4 Chef : ❌ le chef n'a pas passé le 19/12 (mesure reportée au 25/12).
+
+## Archive : Devoirs donnés le 2026-12-17 (pour la nuit du 18 décembre)
 1. **Presse (nuit).** Une seule source déjà ouverte : sa page « séance du jour » ou son flux, date relue dans le corps ; sinon ❔.
 2. **Nouveaux fonds (nuit).** Ticker Euronext de PSPH.PA (ISIN FR0011871136 déjà confirmé chez Amundi).
 3. **Lecture (code).** Un PDF avec adresse trouvée par recherche ciblée (CNIL ou OWASP).
