@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15",
+ "maj": "2026-12-22",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPRUI/",
   "isin": "FR0013269123",
@@ -7,13 +7,13 @@
   "secteur": "Énergie en aval et en milieu de chaîne",
   "indice": "SBF 120",
   "valorisation": "4 Md EUR",
-  "rendement": "5,91%",
-  "per": "10,68",
+  "rendement": "6,15%",
+  "per": "10,50",
   "dernier_dividende": "1,50 EUR (14/12/26)",
   "per_annee": "2026",
   "effectif": "4 614",
-  "nb_titres": "103 412 096",
-  "capitalisation": "3,66 Md EUR",
+  "nb_titres": "114 787 246",
+  "capitalisation": "4,24 Md EUR",
   "marche": "Compartiment A",
   "site": "https://www.rubis.fr/fr",
   "pays": "France"

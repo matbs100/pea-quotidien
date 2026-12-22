@@ -1,18 +1,18 @@
 {
- "maj": "2026-12-15",
+ "maj": "2026-12-22",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPMC/",
   "isin": "FR0000121014",
   "pea_bourso": true,
   "secteur": "Biens de consommation",
   "indice": "CAC 40",
-  "valorisation": "186 Md EUR",
-  "rendement": "3,35%",
-  "per": "17,84",
+  "valorisation": "183 Md EUR",
+  "rendement": "3,53%",
+  "per": "17,02",
   "dernier_dividende": "5,50 EUR (01/12/26)",
   "per_annee": "2026",
   "nb_titres": "494 606 080",
-  "capitalisation": "188,22 Md EUR",
+  "capitalisation": "182,39 Md EUR",
   "marche": "Compartiment A",
   "site": "https://www.lvmh.fr/",
   "pays": "France"

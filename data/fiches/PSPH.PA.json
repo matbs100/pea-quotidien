@@ -1,0 +1,22 @@
+{
+ "maj": "2026-12-22",
+ "infos": {
+  "url_boursorama": "https://www.boursorama.com/bourse/trackers/cours/1rTPSPH/",
+  "isin": "FR0011871136",
+  "societe": "Amundi Asset Management",
+  "pea_bourso": true,
+  "actif_net": "1 601M  • 30/11/2026",
+  "sri_officiel": 4,
+  "creation": "26/11/2018",
+  "forme": "FCP",
+  "classe": "Actions Secteurs",
+  "zone": "Etats-Unis",
+  "categorie_ms": "Actions Secteur Autres",
+  "affectation": "Capitalisation",
+  "replication": "Synthétique",
+  "frais_entree": "0 %",
+  "frais_sortie": "0 %",
+  "frais_gestion": "0,15 %",
+  "dic": "https://doc.morningstar.com/LatestDoc.aspx?clientid=boursorama&key=507703e53b7dec23&language=454&investmentid=F000011K0C&documenttype=299&market=1443&investmenttype=1&format=PDF&frame=0"
+ }
+}

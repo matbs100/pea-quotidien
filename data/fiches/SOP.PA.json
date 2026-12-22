@@ -1,18 +1,18 @@
 {
- "maj": "2026-12-04",
+ "maj": "2026-12-22",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPSOP/",
   "isin": "FR0000050809",
   "pea_bourso": true,
   "secteur": "Logiciels et conseils",
   "indice": "SBF 120",
-  "valorisation": "3 985 MEUR",
-  "rendement": "2,80%",
-  "per": "11,03",
+  "valorisation": "4 Md EUR",
+  "rendement": "2,75%",
+  "per": "11,62",
   "dernier_dividende": "5,30 EUR (02/06/26)",
   "per_annee": "2026",
   "nb_titres": "19 418 067",
-  "capitalisation": "3 984,59 MEUR",
+  "capitalisation": "3,93 Md EUR",
   "marche": "Compartiment A",
   "site": "https://www.soprasteria.com",
   "pays": "France"
