@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11",
+ "maj": "2026-12-22",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPVIRP/",
   "isin": "FR0000031577",
@@ -8,12 +8,12 @@
   "indice": "SBF 120",
   "valorisation": "3 Md EUR",
   "rendement": "0,45%",
-  "per": "17,77",
+  "per": "17,85",
   "dernier_dividende": "1,45 EUR (02/07/26)",
   "per_annee": "2026",
   "effectif": "6 442",
   "nb_titres": "8 390 660",
-  "capitalisation": "3,07 Md EUR",
+  "capitalisation": "3,21 Md EUR",
   "marche": "Compartiment A",
   "site": "https://corporate.virbac.com",
   "pays": "France"

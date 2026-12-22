@@ -515,9 +515,7 @@
  "BN.PA": {
   "boursorama": "1rPBN",
   "ft": "BN:PAR",
-  "echecs": {
-   "boursorama": 1
-  }
+  "echecs": {}
  },
  "ETE.AT": {
   "boursorama": null,
@@ -966,6 +964,16 @@
  "BNKE.PA": {
   "boursorama": "1rTBNKE",
   "ft": "BNKE:PAR:EUR",
+  "echecs": {}
+ },
+ "EN.PA": {
+  "boursorama": "1rPEN",
+  "ft": "EN:PAR",
+  "echecs": {}
+ },
+ "ALPRI.PA": {
+  "boursorama": "1rPALPRI",
+  "ft": "ALPRI:PAR",
   "echecs": {}
  }
 }

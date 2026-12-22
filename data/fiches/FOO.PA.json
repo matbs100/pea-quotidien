@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11",
+ "maj": "2026-12-22",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/bourse/trackers/cours/1rTFOO/",
   "isin": "LU1834985845",
@@ -8,7 +8,7 @@
   "actif_net": "104M  • 30/11/2026",
   "sri_officiel": 4,
   "creation": "20/06/2024",
-  "forme": "SICAV",
+  "forme": "ETF",
   "classe": "Actions Secteurs",
   "zone": "Europe",
   "categorie_ms": "Actions Secteur Biens Conso. & Services",

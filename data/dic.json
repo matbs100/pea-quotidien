@@ -18,6 +18,15 @@
    "frais_courants": 0.3,
    "couts_transaction": 0.0
   },
+  "BNKE.PA": {
+   "isin": "LU1829219390",
+   "source": "Fundsquare",
+   "page": "https://www.fundsquare.net/search-results?fastSearch=O&isISIN=O&search=LU1829219390",
+   "lu_le": "2026-12-22",
+   "sri": 6,
+   "frais_courants": 0.3,
+   "couts_transaction": 0.1
+  },
   "BX4.PA": {
    "isin": "FR0010411884",
    "source": "Amundi ETF",
@@ -418,7 +427,17 @@
    "isin": "FR0011871128",
    "source": "Amundi ETF",
    "page": "https://www.amundietf.fr/pdfDocuments/kid-priips/FR0011871128/FRA/FRA",
-   "lu_le": "2026-11-17",
+   "lu_le": "2026-12-22",
+   "sri": 4,
+   "frais_courants": 0.12,
+   "couts_transaction": 0.0,
+   "date_doc": "06/08/2026"
+  },
+  "PSPH.PA": {
+   "isin": "FR0011871136",
+   "source": "Amundi ETF",
+   "page": "https://www.amundietf.fr/pdfDocuments/kid-priips/FR0011871136/FRA/FRA",
+   "lu_le": "2026-12-22",
    "sri": 4,
    "frais_courants": 0.12,
    "couts_transaction": 0.0,

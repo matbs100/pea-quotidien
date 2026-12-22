@@ -1,39 +1,39 @@
 {
  "vl": {
   "FR0010298596": {
-   "prix": 472.14,
-   "date_cours": "2026-12-18",
-   "var_1j": 0.82,
+   "prix": 476.53,
+   "date_cours": "2026-12-21",
+   "var_1j": 1.76,
    "source_vl": "Financial Times"
   },
   "FR0007076930": {
-   "prix": 569.93,
-   "date_cours": "2026-12-18",
-   "var_1j": 1.25,
+   "prix": 575.01,
+   "date_cours": "2026-12-21",
+   "var_1j": 2.16,
    "source_vl": "Financial Times"
   },
   "FR0011169341": {
-   "prix": 596.87,
-   "date_cours": "2026-12-18",
-   "var_1j": 0.86,
+   "prix": 599.88,
+   "date_cours": "2026-12-21",
+   "var_1j": 1.37,
    "source_vl": "Financial Times"
   },
   "FR0010546929": {
-   "prix": 40.07,
-   "date_cours": "2026-12-18",
-   "var_1j": 0.91,
+   "prix": 40.35,
+   "date_cours": "2026-12-21",
+   "var_1j": 1.61,
    "source_vl": "Financial Times"
   },
   "FR0010321810": {
-   "prix": 472.86,
-   "date_cours": "2026-12-18",
-   "var_1j": 1.38,
+   "prix": 477.02,
+   "date_cours": "2026-12-21",
+   "var_1j": 0.88,
    "source_vl": "Financial Times"
   },
   "FR0013532710": {
-   "prix": 177.49,
-   "date_cours": "2026-12-18",
-   "var_1j": 0.11,
+   "prix": 178.34,
+   "date_cours": "2026-12-21",
+   "var_1j": 0.59,
    "source_vl": "Financial Times"
   },
   "FR0010601971": {
@@ -61,9 +61,9 @@
    "source_vl": "Financial Times"
   },
   "FR0010354837": {
-   "prix": 207.81,
-   "date_cours": "2026-12-18",
-   "var_1j": 0.66,
+   "prix": 208.97,
+   "date_cours": "2026-12-21",
+   "var_1j": 1.22,
    "source_vl": "Financial Times"
   }
  },

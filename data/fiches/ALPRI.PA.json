@@ -1,15 +1,15 @@
 {
- "maj": "2026-11-06",
+ "maj": "2026-12-22",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPALPRI/",
   "isin": "FR0004044600",
   "pea_bourso": true,
   "secteur": "Services aux entreprises",
-  "valorisation": "11 MEUR",
+  "valorisation": "9 M EUR",
   "per_annee": "2026",
   "effectif": "354",
   "nb_titres": "1 360 490",
-  "capitalisation": "10,50 MEUR",
+  "capitalisation": "9,47 M EUR",
   "marche": "Euronext Growth Paris",
   "site": "https://www.prismaflex.com/",
   "pays": "France"
