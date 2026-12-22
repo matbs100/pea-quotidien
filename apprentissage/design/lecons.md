@@ -64,3 +64,4 @@ Une leçon par ligne, datée, 60 lignes au plus. Relue chaque nuit avant de trav
 - 2026-11-18 · Tester un glissement tactile avec Input.dispatchTouchEvent par petits pas (synthesizeScrollGesture ne défile pas en headless) ; pas de WebKit ici : un bug iOS reste à confirmer par le propriétaire.
 - 2026-11-21 · Installer playwright==1.63.0 avant `design.py rendre` ; photographier une fenêtre 390×844 (la page entière fait 24 000 px).
 - 2026-11-23 · Mesurer le bord droit de chaque élément contre sa carte (overflow:hidden cache les coupures, scrollWidth ne les voit pas) ; flex-wrap règle sans retirer d'information.
+- 2026-12-22 · Fiche « doute » : libellé « PEA à vérifier » ajouté (D-20261222-1) ; lire le texte de .feuille, pas de la page. Signaler au chef : ESE.PA « Information non disponible » malgré éligible. Étude de marché à refaire demain.

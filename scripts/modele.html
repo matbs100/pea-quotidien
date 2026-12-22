@@ -1705,7 +1705,8 @@ function blocPEA(m, inf, det) {
   if (ctl && ctl[0] === "non") return bloc("Éligibilité PEA", `<div class="pea non">✕ <b>Non éligible au PEA</b> d'après le contrôle quotidien du ${quand} : ${esc(ctl[1])}. Il n'a pas sa place dans un PEA.</div>`);
   const note = ctl ? `<p class="note">Contrôle quotidien du ${quand} : <b>à vérifier</b>, ${esc(ctl[1])}.</p>`
     : ok ? `<p class="note">Contrôle quotidien du ${quand} : éligible, ${m.categorie === "etf" ? "d'après la déclaration de l'émetteur lue sur Boursorama" : "d'après deux sources (siège dans l'Union européenne ou l'EEE, et Boursorama)"}.</p>` : "";
-  return bloc("Éligibilité PEA", `<div class="pea ${v === true ? "oui" : v === false ? "non" : "inconnu"}">${txt}</div>${note}`);
+  const tete = ctl ? "⚠ <b>PEA à vérifier</b> · " : "";
+  return bloc("Éligibilité PEA", `<div class="pea ${v === true ? "oui" : v === false ? "non" : "inconnu"}">${tete}${txt}</div>${note}`);
 }
 
 function rendementsMensuels(serie) {  // D-20261106-6 : rendement de chaque mois civil d'après la dernière clôture hebdomadaire du mois

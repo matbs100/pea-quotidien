@@ -1,3 +1,6 @@
+## 2026-12-22 · Libellé « PEA à vérifier » dans la fiche d'un titre en doute (Design, D-20261222-1)
+La fiche d'un titre « doute » du contrôle quotidien porte maintenant « ⚠ PEA à vérifier » en tête du bloc Éligibilité PEA (aucun texte retiré). `design.py comparer` 🟢, 78/78 tests.
+
 ---
 tags: [pea, agent, apprentissage]
 ---
