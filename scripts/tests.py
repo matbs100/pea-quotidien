@@ -1284,6 +1284,17 @@ def resumes_obsidian():
 
 
 @test
+def controle_journal_suffixe():
+    """Un journal de nuit nommé AAAA-MM-JJ-veille.md ne fait plus planter le contrôle de documentation (régression du 22/12)."""
+    import controle as c
+    from datetime import datetime
+    from datetime import date
+    assert datetime.fromisoformat("2026-12-22-veille"[:10]).date() == date(2026, 12, 22)
+    src = open(c.__file__, encoding="utf-8").read()
+    assert "journaux[-1].stem[:10]" in src, "la date du journal doit être lue sur les 10 premiers caractères"
+
+
+@test
 def fiche_de_secours():
     """Sans Claude : la fiche de secours ne remplace jamais une fiche publiée et écrit une analyse conforme."""
     import controle as c

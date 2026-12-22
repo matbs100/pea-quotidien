@@ -514,7 +514,7 @@ def c_documentation(d, maintenant):
         dernier = lire(journaux[-1])
         al += [f"journal {journaux[-1].stem} : partie « {t} » absente" for t in
                ("Veille du jour", "Ce que j'ai appris", "À retenir", "Amélioration") if f"# {t}" not in dernier]
-        if (maintenant.date() - datetime.fromisoformat(journaux[-1].stem).date()).days > 1:
+        if (maintenant.date() - datetime.fromisoformat(journaux[-1].stem[:10]).date()).days > 1:
             al.append(f"aucun journal de nuit depuis le {journaux[-1].stem}")
     textes = [lire(p) for p in (RACINE / "apprentissage" / "connaissances").glob("*.md") if p.name != "README.md"]
     attente, douteux = sum(t.count("⏳") for t in textes), sum(t.count("❔") for t in textes)
