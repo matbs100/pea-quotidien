@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-22T18:05+01:00",
+ "genere_le": "2026-12-22T18:49+01:00",
  "fiche": "2026-12-22 (cloture)",
  "lieu": "cloud",
  "etat": "orange",
- "resume": "À surveiller. 79/79 tests, 36/36 liens valides, site à jour. Points à voir : cohérence des données, travail des agents (30 dernières heures), lectures des agents (PDF de sources vérifiées).",
+ "resume": "À surveiller. 79/79 tests, 8/8 prix revérifiés, 34/34 liens valides, site à jour. Points à voir : cohérence des données, travail des agents (30 dernières heures), lectures des agents (PDF de sources vérifiées).",
  "controles": [
   {
    "nom": "tests",
@@ -51,22 +51,22 @@
   {
    "nom": "prix",
    "titre": "Prix revérifiés après coup",
-   "niveau": "non_verifiable",
-   "resume": "une séance a eu lieu depuis la fiche : rien de comparable",
+   "niveau": "ok",
+   "resume": "8/8 prix identiques sur Boursorama",
    "details": []
   },
   {
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "36/36 liens valides sur 8 titres, 8 non ouverts (robots.txt)",
+   "resume": "34/34 liens valides sur 8 titres, 8 non ouverts (robots.txt), 2 injoignables d'ici",
    "details": []
   },
   {
    "nom": "site",
    "titre": "Site en ligne",
    "niveau": "ok",
-   "resume": "le site affiche la fiche du 2026-12-17 (ouverture)",
+   "resume": "le site affiche la fiche du 2026-12-22 (cloture)",
    "details": []
   },
   {
@@ -83,10 +83,12 @@
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "alerte",
-   "resume": "12 commit(s), 0 problème(s), 2 alerte(s)",
+   "resume": "13 commit(s), 0 problème(s), 3 alerte(s)",
    "details": [
+    "2f86c9e « Matin PEA 2026-12-22 (cloture) » : pilotage/etat.json : hors du rôle de l'agent « fiche »",
     "83f7095 « Chef : passage de mi-journée du 2026-12-22 (rouge  » : data/analyses/2026-12-22.md : hors du rôle de l'agent « chef »",
     "83f7095 « Chef : passage de mi-journée du 2026-12-22 (rouge  » : data/jours/2026-12-22.json : hors du rôle de l'agent « chef »",
+    "2f86c9e [fiche] Matin PEA 2026-12-22 (cloture)",
     "83f7095 [chef] Chef : passage de mi-journée du 2026-12-22 (rouge → orange)",
     "deeab79 [chef] Chef : vérification des journaux du 2026-12-22, 8 h 30 (20 confirmées,",
     "d9a7aed [journaux] Journaux : collecte du 2026-12-22, 8 h (337 articles, 20 journaux)",
