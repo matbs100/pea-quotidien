@@ -10,6 +10,7 @@ dans [[Finance/PEA Quotidien/pilotage/sources-verifiees|les sources vérifiées]
 vérifier » jusqu'à la relecture du chef.
 
 ## Journal
+- [[Finance/PEA Quotidien/apprentissage/code/2026-12-23|2026-12-23]] : politique de sécurité stricte (MDN)
 - [[Finance/PEA Quotidien/apprentissage/code/2026-12-22|2026-12-22]] : validation par liste d'autorisation (OWASP)
 - [[Finance/PEA Quotidien/apprentissage/code/2026-12-17|2026-12-17]] : CSP, empreintes et mode « Report-Only » (MDN)
 
