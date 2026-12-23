@@ -5,6 +5,9 @@ tags: [pea, agent, apprentissage]
 
 Du plus récent au plus ancien. Chaque entrée commence par `## AAAA-MM-JJ · titre` : la fiche du jour affiche la plus récente.
 
+## 2026-12-23 · Étude de marché design, page inchangée (Design)
+Trois sources étudiées par recherche, un motif ajouté, aucune modification de la page.
+
 ## 2026-12-22 · Libellé « PEA à vérifier » dans la fiche d'un titre en doute (Design, D-20261222-1)
 La fiche d'un titre « doute » du contrôle quotidien porte maintenant « ⚠ PEA à vérifier » en tête du bloc Éligibilité PEA (aucun texte retiré). `design.py comparer` 🟢, 78/78 tests.
 
