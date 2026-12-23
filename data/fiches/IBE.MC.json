@@ -1,13 +1,18 @@
 {
- "maj": "2026-12-15",
+ "maj": "2026-12-23",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/FF55-IBE/",
   "isin": "ES0144580Y14",
   "pea_bourso": false,
+  "secteur": "Services publics",
   "indice": "EURO STOXX 50",
-  "valorisation": "dernier échange",
+  "valorisation": "120 Md EUR",
+  "rendement": "3,11%",
+  "per": "22,88",
+  "dernier_dividende": "0,43 EUR (06/07/26)",
   "per_annee": "2026",
-  "nb_titres": "0",
+  "nb_titres": "6 673 141 516",
+  "capitalisation": "120,35 Md EUR",
   "marche": "Mercado Continuo",
   "site": "https://www.iberdrola.com",
   "pays": "Espagne"

@@ -7,9 +7,7 @@
  "^STOXX50E": {
   "boursorama": "2cSX5E",
   "ft": "SX5E:STX",
-  "echecs": {
-   "boursorama": 1
-  }
+  "echecs": {}
  },
  "^STOXX": {
   "boursorama": "2cSXXP",
@@ -34,9 +32,7 @@
  "^IXIC": {
   "boursorama": "$COMPX",
   "ft": "COMP:NAS",
-  "echecs": {
-   "boursorama": 1
-  }
+  "echecs": {}
  },
  "^NDX": {
   "boursorama": null,
@@ -278,7 +274,9 @@
  "IBE.MC": {
   "boursorama": "FF55-IBE",
   "ft": "IBE:MCE",
-  "echecs": {}
+  "echecs": {
+   "boursorama": 1
+  }
  },
  "ENX.PA": {
   "boursorama": "1rPENX",
@@ -989,5 +987,12 @@
   "boursorama": "1rPNK",
   "ft": "NK:PAR",
   "echecs": {}
+ },
+ "ALHPI.PA": {
+  "boursorama": "1rPALHPI",
+  "ft": "ALHPI:PAR",
+  "echecs": {
+   "boursorama": 1
+  }
  }
 }
