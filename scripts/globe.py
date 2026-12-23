@@ -70,6 +70,8 @@ SIEGES = {"STLAM.MI": "NL",   # Stellantis N.V., société de droit néerlandais
           "ALCLS.PA": "FR",   # Cellectis, Paris
           "ADOC.PA": "FR",    # Adocia, Lyon
           "ALGEN.PA": "FR",   # Genomic Vision, Bagneux
+          "ALCOX.PA": "FR",   # Nicox, Sophia Antipolis (société anonyme de droit français)
+          "ALTXC.PA": "FR",   # Texcell, Évry (Euronext Growth Paris)
           # places que Boursorama ne couvre pas : le pays ne vient que de Yahoo, qui l'omet parfois (EUROB.AT, 23/11)
           "EUROB.AT": "GR",   # Eurobank, Athènes
           "ALPHA.AT": "GR",   # Alpha Bank (Alpha Services and Holdings), Athènes
