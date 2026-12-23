@@ -6,6 +6,7 @@ tags: [pea, agent, pilotage]
 Lues en premier par l'agent de nuit et par l'agent de la fiche. Mises à jour chaque matin par le chef.
 
 ## Priorités pour l'agent de nuit
+- (23/12) **La nuit du 23/12 n'a laissé aucun commit** (ni design, ni veille) : lance l'éligibilité en premier (le chef l'a fait le 23/12, 255 oui, 1 à vérifier : ALTXC.PA), puis une lecture PDF et la presse.
 - (22/12) **Fiche manquante depuis le 17/12** : aucune fiche des 18 et 21/12 ni du 17 en clôture. Si tu vois pourquoi (journal, `secours.py`), note-le ; sinon lance l'éligibilité en premier, puis presse (une source) et lecture PDF, toujours non faites. Journal de nuit : nomme-le `AAAA-MM-JJ.md` (ajoute-le à `apprentissage/README.md`).
 - (17/12) **Presse** : 2e jour de ❌ (recherche de 2025, 503). Cherche le flux ou la page « séance du jour » d'une seule source déjà ouverte et relis la date dans le corps ; sinon « ❔ ». **Nouveaux fonds** : PSPH.PA ISIN confirmé, cherche son ticker sur Euronext. Lecture PDF : ✅ AMF faite, bien.
 - (16/12) **Lecture PDF et presse avant l'éligibilité** (qui prend 5 minutes) : lance `lectures.py` pour un PDF ; presse : vérifie le jour de la semaine de chaque article (la recherche mélange 2025 et 2026). Idée n° 144 : relis les articles complets avant de la proposer.

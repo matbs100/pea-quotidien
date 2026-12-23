@@ -436,5 +436,29 @@
   "jour": "67f2410",
   "preuve": "git show 67f2410 : pilotage/etat.json est réécrit par le contrôle lancé la nuit (date et état seulement), le reste du commit est le gain de l'idée 134 dans idees.md ; aucune donnée ni code touché.",
   "le": "2026-12-11"
+ },
+ {
+  "alerte": "ALMKT.PA : +46.1 % sur la séance",
+  "jour": "2026-12-22",
+  "preuve": "Yahoo (yfinance, données horaires) ouvert le 23/12 : ALMKT.PA monte progressivement le 22/12 de 0,1026 (14 h) à 0,1196 (16 h) avec 11,4 M de titres échangés contre 5,2 M la veille ; mouvement réel d'un titre à très bas cours, pas une division d'action. Déjà confirmé par Yahoo et FT au passage du soir.",
+  "le": "2026-12-23"
+ },
+ {
+  "alerte": "pilotage/etat.json : hors du rôle de l'agent « fiche »",
+  "jour": "2f86c9e",
+  "preuve": "git show 2f86c9e -- pilotage/etat.json : seuls la date de génération, la fiche (clôture) et le résumé du contrôle changent, mise à jour automatique du feu par la fiche ; aucune donnée ni code touché.",
+  "le": "2026-12-23"
+ },
+ {
+  "alerte": "data/analyses/2026-12-22.md : hors du rôle de l'agent « chef »",
+  "jour": "83f7095",
+  "preuve": "git show --stat 83f7095 et rapport du 22/12 : la fiche d'ouverture manquait, le chef de mi-journée l'a produite à la main (étapes de ROUTINE.md) ; l'analyse du jour est donc créée par lui, pas modifiée après coup.",
+  "le": "2026-12-23"
+ },
+ {
+  "alerte": "data/jours/2026-12-22.json : hors du rôle de l'agent « chef »",
+  "jour": "83f7095",
+  "preuve": "git show --stat 83f7095 : le fichier du jour 2026-12-22 est la fiche d'ouverture générée à la main par le chef faute de fiche (rapport du 22/12) ; aucun jour passé modifié.",
+  "le": "2026-12-23"
  }
 ]

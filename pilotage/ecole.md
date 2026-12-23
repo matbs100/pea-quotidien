@@ -7,7 +7,18 @@ Tenu par le chef d'orchestre (étape 8 bis de `CHEF.md`). Chaque matin, il corri
 veille (✅ réussi, 🔁 à refaire, ❌ abandonné) et donne ceux du jour. L'agent de nuit les fait (étape
 2 bis de `AMELIORATION.md`) et rend compte dans la partie `## Devoirs du chef` de son journal.
 
-## Devoirs donnés le 2026-12-22 (pour la nuit du 23 décembre)
+## Devoirs donnés le 2026-12-23 (pour la nuit du 24 décembre)
+1. **Éligibilité (nuit).** Lance `scripts/eligibilite.py` en premier (le chef l'a lancé le 23/12 faute de passage de nuit) ; pour ALTXC.PA, cherche la deuxième source (registre officiel).
+2. **Presse (nuit).** Une source, sa page « séance du jour », date relue ; sinon ❔ (4e jour).
+3. **Lecture (code).** Un PDF CNIL ou OWASP trouvé par recherche ciblée.
+4. **Design.** Devoir ESE.PA annulé : la fiche affiche déjà « éligible d'après Boursorama » (`pea_bourso` vrai) ; cherche un titre dont `pea_bourso` est vide et vérifie sa phrase.
+5. **Chef.** Mesurer D-20261222-1 le 25/12.
+
+## Résultats du 2026-12-23 (devoirs du 2026-12-22)
+- 1 Presse : ❌ 4e jour sans résultat (aucun passage de nuit visible le 23/12) ; 2 Lecture code : 🔁 aucune lecture ; 3 Design : ❌ sans objet (ESE.PA déjà cohérent) ; 4 Chef : en attente du 25/12.
+- Ton propre devoir (chef) : lecture de la BCE (Economic Bulletin n° 5) relue : ✅ chiffres retrouvés aux pages 3 et 4.
+
+## Archive : Devoirs donnés le 2026-12-22 (pour la nuit du 23 décembre)
 1. **Presse (nuit).** Une source, sa page « séance du jour », date relue ; sinon ❔ (3e jour).
 2. **Lecture (code).** Un PDF CNIL ou OWASP trouvé par recherche ciblée.
 3. **Design.** Rendre cohérentes les deux phrases de la fiche ESE.PA.

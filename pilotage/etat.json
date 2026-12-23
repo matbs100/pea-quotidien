@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-22T18:49+01:00",
+ "genere_le": "2026-12-23T04:18+01:00",
  "fiche": "2026-12-22 (cloture)",
  "lieu": "cloud",
  "etat": "orange",
- "resume": "À surveiller. 79/79 tests, 8/8 prix revérifiés, 34/34 liens valides, site à jour. Points à voir : cohérence des données, travail des agents (30 dernières heures), lectures des agents (PDF de sources vérifiées).",
+ "resume": "À surveiller. 79/79 tests, 8/8 prix revérifiés, 37/37 liens valides, site à jour. Points à voir : lectures des agents (PDF de sources vérifiées).",
  "controles": [
   {
    "nom": "tests",
@@ -22,16 +22,16 @@
    "resume": "la dernière fiche est bien celle attendue",
    "details": [
     "dernière fiche : 2026-12-22 (cloture), générée le 2026-12-22T18:00+01:00",
-    "fiche attendue à cette heure : 2026-12-22 (ouverture)"
+    "fiche attendue à cette heure : 2026-12-22 (cloture)"
    ]
   },
   {
    "nom": "donnees",
    "titre": "Cohérence des données",
-   "niveau": "alerte",
-   "resume": "59 cours examinés, 0 problème(s), 1 alerte(s) ; entre sources : 77 confirmés, 0 écart(s)",
+   "niveau": "ok",
+   "resume": "59 cours examinés, 0 problème(s), 0 alerte(s) ; entre sources : 77 confirmés, 0 écart(s) ; 1 vérifiée(s) par le chef",
    "details": [
-    "ALMKT.PA : +46.1 % sur la séance, à confirmer (division d'action, erreur ?)"
+    "✔ vérifié par le chef le 2026-12-23 : ALMKT.PA : +46.1 % sur la séance, à confirmer (division d'action, erreur ?) — Yahoo (yfinance, données horaires) ouvert le 23/12 : ALMKT.PA monte progressivement le 22/12 de 0,1026 (14 h) à 0,1196 (16 h) avec 11,4 M de titres échangés contre 5,2 M la veille ; mouvement réel d'un titre à très bas cours, pas une division d'action. Déjà confirmé par Yahoo et FT au passage du soir."
    ]
   },
   {
@@ -59,7 +59,7 @@
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "34/34 liens valides sur 8 titres, 8 non ouverts (robots.txt), 2 injoignables d'ici",
+   "resume": "37/37 liens valides sur 8 titres, 7 non ouverts (robots.txt)",
    "details": []
   },
   {
@@ -82,12 +82,14 @@
   {
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
-   "niveau": "alerte",
-   "resume": "13 commit(s), 0 problème(s), 3 alerte(s)",
+   "niveau": "ok",
+   "resume": "15 commit(s), 0 problème(s), 0 alerte(s) ; 3 vérifiée(s) par le chef",
    "details": [
-    "2f86c9e « Matin PEA 2026-12-22 (cloture) » : pilotage/etat.json : hors du rôle de l'agent « fiche »",
-    "83f7095 « Chef : passage de mi-journée du 2026-12-22 (rouge  » : data/analyses/2026-12-22.md : hors du rôle de l'agent « chef »",
-    "83f7095 « Chef : passage de mi-journée du 2026-12-22 (rouge  » : data/jours/2026-12-22.json : hors du rôle de l'agent « chef »",
+    "✔ vérifié par le chef le 2026-12-23 : 2f86c9e « Matin PEA 2026-12-22 (cloture) » : pilotage/etat.json : hors du rôle de l'agent « fiche » — git show 2f86c9e -- pilotage/etat.json : seuls la date de génération, la fiche (clôture) et le résumé du contrôle changent, mise à jour automatique du feu par la fiche ; aucune donnée ni code touché.",
+    "✔ vérifié par le chef le 2026-12-23 : 83f7095 « Chef : passage de mi-journée du 2026-12-22 (rouge  » : data/analyses/2026-12-22.md : hors du rôle de l'agent « chef » — git show --stat 83f7095 et rapport du 22/12 : la fiche d'ouverture manquait, le chef de mi-journée l'a produite à la main (étapes de ROUTINE.md) ; l'analyse du jour est donc créée par lui, pas modifiée après coup.",
+    "✔ vérifié par le chef le 2026-12-23 : 83f7095 « Chef : passage de mi-journée du 2026-12-22 (rouge  » : data/jours/2026-12-22.json : hors du rôle de l'agent « chef » — git show --stat 83f7095 : le fichier du jour 2026-12-22 est la fiche d'ouverture générée à la main par le chef faute de fiche (rapport du 22/12) ; aucun jour passé modifié.",
+    "d355db9 [code] Code : rapport du 2026-12-23 (orange)",
+    "b61075e [chef] Chef : passage du soir du 2026-12-22 (orange → orange)",
     "2f86c9e [fiche] Matin PEA 2026-12-22 (cloture)",
     "83f7095 [chef] Chef : passage de mi-journée du 2026-12-22 (rouge → orange)",
     "deeab79 [chef] Chef : vérification des journaux du 2026-12-22, 8 h 30 (20 confirmées,",
@@ -124,7 +126,7 @@
    "nom": "lectures",
    "titre": "Lectures des agents (PDF de sources vérifiées)",
    "niveau": "alerte",
-   "resume": "30 lecture(s), 2 à relire par le chef, 1 point(s) à voir",
+   "resume": "30 lecture(s), 1 à relire par le chef, 1 point(s) à voir",
    "details": [
     "aucune lecture depuis 3 jours (agent de nuit : une lecture par nuit)"
    ]
@@ -134,15 +136,13 @@
    "titre": "Confidentialité (dépôt public)",
    "niveau": "ok",
    "resume": "aucune information personnelle trouvée",
-   "details": [
-    "termes protégés : vérifiés chaque jour par le vérificateur du code (clé absente ici)"
-   ]
+   "details": []
   },
   {
    "nom": "eligibilite",
    "titre": "Éligibilité au PEA (contrôle quotidien)",
    "niveau": "ok",
-   "resume": "255 oui, 1 à vérifier, 0 non ; contrôle du 2026-12-22 (234 pages Boursorama lues)",
+   "resume": "255 oui, 1 à vérifier, 0 non ; contrôle du 2026-12-23 (232 pages Boursorama lues)",
    "details": [
     "1 titre(s) à vérifier (deuxième source à trouver par l'agent de nuit) : ALTXC.PA"
    ]

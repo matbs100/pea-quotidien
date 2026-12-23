@@ -6,7 +6,7 @@ url: https://www.ecb.europa.eu/pub/pdf/ecbu/eb202605.en.pdf
 publie_le: 2026-08 (jour non lu)
 lu_le: 2026-12-15
 lu_par: nuit
-statut: ⏳ à vérifier
+statut: ✅ relue le 2026-12-23
 ---
 # 📄 Economic Bulletin, numéro 5 / 2026
 
@@ -26,4 +26,4 @@ Ce numéro du bulletin de la BCE résume la réunion de politique monétaire du 
 - Contexte pour la note des taux : la BCE avait relevé ses taux en juin puis en septembre 2026 (voir connaissances/marches.md) ; ce numéro explique la pause de juillet. Rien de nouveau à coder pour la fiche.
 
 ## Vérification du chef
-- (le chef relit : le lien ouvre bien ce PDF, le résumé est fidèle, rien n'est copié)
+- ✅ 2026-12-23 : PDF téléchargé et relu ; inflation 2,8 %, 3,2 %, énergie 8,5 %, 10,8 %, services, hors énergie 2,4 % (p. 4), chômage 6,2 % (p. 3), réunion du 23/07 et taux inchangés (p. 3), euro numérique (p. 4) retrouvés ; résumé fidèle, aucune copie.
