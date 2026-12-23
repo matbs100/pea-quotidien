@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-23T03:17+00:00",
+ "maj": "2026-12-23T18:21+00:00",
  "jour": "2026-12-23",
  "lecture": "Boursorama relu",
- "pages_lues": 232,
+ "pages_lues": 233,
  "resume": {
   "oui": 255,
   "doute": 1,
@@ -925,8 +925,7 @@
    "boursorama": true,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-11-23",
-   "relu": "2026-12-22",
-   "non_relu": "2026-12-23"
+   "relu": "2026-12-23"
   },
   "ALO.PA": {
    "statut": "oui",
@@ -3005,7 +3004,8 @@
    "boursorama": true,
    "secteur": "Production de produits alimentaires et de tabac",
    "depuis": "2026-11-23",
-   "relu": "2026-12-23"
+   "relu": "2026-12-23",
+   "non_relu": "2026-12-23"
   },
   "UCG.MI": {
    "statut": "oui",
@@ -3960,7 +3960,7 @@
    "boursorama": false,
    "secteur": "Fabrication industrielle",
    "depuis": "2026-12-08",
-   "relu": "2026-12-22"
+   "relu": "2026-12-23"
   },
   "ALPHA.AT": {
    "statut": "oui",

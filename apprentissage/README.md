@@ -37,6 +37,7 @@ Ce dossier fait partie du dépôt GitHub, et il arrive dans Obsidian avec la fic
 | Dimanche | Données, robustesse et bilan : fiabilité des signaux, bilan de la semaine |
 
 ## Garde-fous
+- [2026-12-23](journal/2026-12-23.md)
 - **Pas de publication sans tests réussis**, et une seule amélioration par nuit.
 - Si la fiche du matin plante juste après une amélioration, l'agent du matin **l'annule** et le signale.
 - Le chef d'orchestre relit chaque amélioration le matin et **annule** celle qui casse une règle ou le programme.
