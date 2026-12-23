@@ -7,7 +7,9 @@
  "^STOXX50E": {
   "boursorama": "2cSX5E",
   "ft": "SX5E:STX",
-  "echecs": {}
+  "echecs": {
+   "boursorama": 1
+  }
  },
  "^STOXX": {
   "boursorama": "2cSXXP",
@@ -32,7 +34,9 @@
  "^IXIC": {
   "boursorama": "$COMPX",
   "ft": "COMP:NAS",
-  "echecs": {}
+  "echecs": {
+   "boursorama": 1
+  }
  },
  "^NDX": {
   "boursorama": null,
@@ -974,6 +978,16 @@
  "ALPRI.PA": {
   "boursorama": "1rPALPRI",
   "ft": "ALPRI:PAR",
+  "echecs": {}
+ },
+ "ORA.PA": {
+  "boursorama": "1rPORA",
+  "ft": "ORA:PAR",
+  "echecs": {}
+ },
+ "NK.PA": {
+  "boursorama": "1rPNK",
+  "ft": "NK:PAR",
   "echecs": {}
  }
 }

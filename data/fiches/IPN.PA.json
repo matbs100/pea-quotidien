@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15",
+ "maj": "2026-12-23",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPIPN/",
   "isin": "FR0010259150",
@@ -7,13 +7,13 @@
   "secteur": "Produits biopharmaceutiques",
   "indice": "SBF 120",
   "valorisation": "15 Md EUR",
-  "rendement": "0,80%",
-  "per": "11,23",
+  "rendement": "0,82%",
+  "per": "10,95",
   "dernier_dividende": "1,60 EUR (03/06/26)",
   "per_annee": "2026",
   "effectif": "5 535",
   "nb_titres": "83 814 526",
-  "capitalisation": "14,80 Md EUR",
+  "capitalisation": "14,76 Md EUR",
   "marche": "Compartiment A",
   "site": "https://www.ipsen.com/fr/investisseurs/",
   "pays": "France"

@@ -1,15 +1,15 @@
 {
- "maj": "2026-12-09",
+ "maj": "2026-12-23",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPALNOV/",
   "isin": "FR0010397232",
   "pea_bourso": true,
   "secteur": "Équipement médical",
-  "valorisation": "29 MEUR",
+  "valorisation": "30 M EUR",
   "per_annee": "2026",
   "effectif": "224",
   "nb_titres": "72 588 088",
-  "capitalisation": "28,93 MEUR",
+  "capitalisation": "30,38 M EUR",
   "marche": "Euronext Growth Paris",
   "site": "https://novacyt.com/investors/",
   "pays": "France"

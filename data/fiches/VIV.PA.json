@@ -1,18 +1,18 @@
 {
- "maj": "2026-12-09",
+ "maj": "2026-12-23",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPVIV/",
   "isin": "FR0000127771",
   "pea_bourso": true,
   "secteur": "Logiciels et conseils",
   "indice": "SBF 120",
-  "valorisation": "1 637 MEUR",
-  "rendement": "2,48%",
-  "per": "25,69",
+  "valorisation": "2 Md EUR",
+  "rendement": "2,43%",
+  "per": "24,13",
   "dernier_dividende": "0,04 EUR (22/04/26)",
   "per_annee": "2026",
   "nb_titres": "997 771 611",
-  "capitalisation": "1 637,34 MEUR",
+  "capitalisation": "1,71 Md EUR",
   "marche": "Compartiment A",
   "site": "https://www.vivendi.com",
   "pays": "France"

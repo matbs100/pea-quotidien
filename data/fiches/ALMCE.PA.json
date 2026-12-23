@@ -1,16 +1,16 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-23",
  "infos": {
   "url_boursorama": "https://www.boursorama.com/cours/1rPALMCE/",
   "isin": "FR001400H3A0",
   "pea_bourso": true,
   "valorisation": "18 M EUR",
-  "rendement": "7,93%",
-  "per": "7,69",
+  "rendement": "8,02%",
+  "per": "7,59",
   "dernier_dividende": "0,39 EUR (30/06/26)",
   "per_annee": "2026",
   "nb_titres": "3 657 862",
-  "capitalisation": "17,70 M EUR",
+  "capitalisation": "18,22 M EUR",
   "marche": "Euronext Growth Paris",
   "site": "https://mce-finance.com/fr/",
   "pays": "France"
