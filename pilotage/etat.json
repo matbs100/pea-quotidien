@@ -1,9 +1,9 @@
 {
- "genere_le": "2026-12-23T04:18+01:00",
- "fiche": "2026-12-22 (cloture)",
+ "genere_le": "2026-12-23T12:35+01:00",
+ "fiche": "2026-12-23 (ouverture)",
  "lieu": "cloud",
  "etat": "orange",
- "resume": "À surveiller. 79/79 tests, 8/8 prix revérifiés, 37/37 liens valides, site à jour. Points à voir : lectures des agents (PDF de sources vérifiées).",
+ "resume": "À surveiller. 79/79 tests, 20/20 liens valides, site à jour. Points à voir : cohérence des données, lectures des agents (PDF de sources vérifiées).",
  "controles": [
   {
    "nom": "tests",
@@ -12,7 +12,8 @@
    "resume": "79/79 tests réussis",
    "details": [
     "• nouvelles dépendances à justifier dans le journal : pypdf",
-    "• Playwright absent : glissement tactile non exécuté"
+    "• Playwright absent : glissement tactile non exécuté",
+    "• globe : titres suivis sans pays (ALCOX.PA, ALTXC.PA) : compléter SIEGES dans globe.py"
    ]
   },
   {
@@ -21,52 +22,54 @@
    "niveau": "ok",
    "resume": "la dernière fiche est bien celle attendue",
    "details": [
-    "dernière fiche : 2026-12-22 (cloture), générée le 2026-12-22T18:00+01:00",
-    "fiche attendue à cette heure : 2026-12-22 (cloture)"
+    "dernière fiche : 2026-12-23 (ouverture), générée le 2026-12-23T09:19+01:00",
+    "fiche attendue à cette heure : 2026-12-23 (ouverture)"
    ]
   },
   {
    "nom": "donnees",
    "titre": "Cohérence des données",
-   "niveau": "ok",
-   "resume": "59 cours examinés, 0 problème(s), 0 alerte(s) ; entre sources : 77 confirmés, 0 écart(s) ; 1 vérifiée(s) par le chef",
+   "niveau": "alerte",
+   "resume": "59 cours examinés, 0 problème(s), 3 alerte(s) ; entre sources : 78 confirmés, 0 écart(s)",
    "details": [
-    "✔ vérifié par le chef le 2026-12-23 : ALMKT.PA : +46.1 % sur la séance, à confirmer (division d'action, erreur ?) — Yahoo (yfinance, données horaires) ouvert le 23/12 : ALMKT.PA monte progressivement le 22/12 de 0,1026 (14 h) à 0,1196 (16 h) avec 11,4 M de titres échangés contre 5,2 M la veille ; mouvement réel d'un titre à très bas cours, pas une division d'action. Déjà confirmé par Yahoo et FT au passage du soir."
+    "ALTXC.PA : cours daté du 2026-12-21, pas du 2026-12-23",
+    "top 30 : moins de 8 ETF (règle de diversification)",
+    "carte du monde : 2 titre(s) sans pays (ALCOX.PA, ALTXC.PA) : compléter SIEGES dans scripts/globe.py"
    ]
   },
   {
    "nom": "analyse",
    "titre": "Analyse du jour",
    "niveau": "ok",
-   "resume": "376 mots, 0 remarque(s)",
+   "resume": "437 mots, 0 remarque(s)",
    "details": []
   },
   {
    "nom": "page",
    "titre": "Page du dépôt (docs/index.html)",
    "niveau": "ok",
-   "resume": "régénérée avec la fiche du 2026-12-22 (cloture)",
+   "resume": "régénérée avec la fiche du 2026-12-23 (ouverture)",
    "details": []
   },
   {
    "nom": "prix",
    "titre": "Prix revérifiés après coup",
-   "niveau": "ok",
-   "resume": "8/8 prix identiques sur Boursorama",
+   "niveau": "non_verifiable",
+   "resume": "une séance a eu lieu depuis la fiche : rien de comparable",
    "details": []
   },
   {
    "nom": "liens",
    "titre": "Liens des fiches détaillées",
    "niveau": "ok",
-   "resume": "37/37 liens valides sur 8 titres, 7 non ouverts (robots.txt)",
+   "resume": "20/20 liens valides sur 8 titres, 2 non ouverts (robots.txt)",
    "details": []
   },
   {
    "nom": "site",
    "titre": "Site en ligne",
    "niveau": "ok",
-   "resume": "le site affiche la fiche du 2026-12-22 (cloture)",
+   "resume": "le site affiche la fiche du 2026-12-23 (ouverture)",
    "details": []
   },
   {
@@ -83,37 +86,30 @@
    "nom": "agents",
    "titre": "Travail des agents (30 dernières heures)",
    "niveau": "ok",
-   "resume": "15 commit(s), 0 problème(s), 0 alerte(s) ; 3 vérifiée(s) par le chef",
+   "resume": "11 commit(s), 0 problème(s), 0 alerte(s) ; 3 vérifiée(s) par le chef",
    "details": [
     "✔ vérifié par le chef le 2026-12-23 : 2f86c9e « Matin PEA 2026-12-22 (cloture) » : pilotage/etat.json : hors du rôle de l'agent « fiche » — git show 2f86c9e -- pilotage/etat.json : seuls la date de génération, la fiche (clôture) et le résumé du contrôle changent, mise à jour automatique du feu par la fiche ; aucune donnée ni code touché.",
     "✔ vérifié par le chef le 2026-12-23 : 83f7095 « Chef : passage de mi-journée du 2026-12-22 (rouge  » : data/analyses/2026-12-22.md : hors du rôle de l'agent « chef » — git show --stat 83f7095 et rapport du 22/12 : la fiche d'ouverture manquait, le chef de mi-journée l'a produite à la main (étapes de ROUTINE.md) ; l'analyse du jour est donc créée par lui, pas modifiée après coup.",
     "✔ vérifié par le chef le 2026-12-23 : 83f7095 « Chef : passage de mi-journée du 2026-12-22 (rouge  » : data/jours/2026-12-22.json : hors du rôle de l'agent « chef » — git show --stat 83f7095 : le fichier du jour 2026-12-22 est la fiche d'ouverture générée à la main par le chef faute de fiche (rapport du 22/12) ; aucun jour passé modifié.",
+    "a062d28 [fiche] Matin PEA 2026-12-23 (ouverture) : notification à renvoyer",
+    "de049c1 [fiche] Matin PEA 2026-12-23 (ouverture)",
+    "91bf956 [chef] Chef : vérification des journaux du 2026-12-23, 8 h 30 (13 confirmées,",
+    "baa35ef [journaux] Journaux : collecte du 2026-12-23, 8 h (329 articles, 18 journaux)",
+    "25797fb [chef] Chef : rapport du 2026-12-23 (orange)",
     "d355db9 [code] Code : rapport du 2026-12-23 (orange)",
     "b61075e [chef] Chef : passage du soir du 2026-12-22 (orange → orange)",
     "2f86c9e [fiche] Matin PEA 2026-12-22 (cloture)",
     "83f7095 [chef] Chef : passage de mi-journée du 2026-12-22 (rouge → orange)",
     "deeab79 [chef] Chef : vérification des journaux du 2026-12-22, 8 h 30 (20 confirmées,",
-    "d9a7aed [journaux] Journaux : collecte du 2026-12-22, 8 h (337 articles, 20 journaux)",
-    "f60c2c4 [chef] Chef : rapport du 2026-12-22 (rouge)",
-    "1eb1843 [code] Code : rapport du 2026-12-22 (orange) ; contrôle : journal de nuit suf",
-    "1ad1720 [nuit] Veille : marchés, décision BCE du 17/12 et éligibilité du jour",
-    "632a44f [design] Design : changelog remis sous l'en-tête [D-20261222-1]",
-    "dd4b842 [design] Design : PEA à vérifier dans la fiche d'un titre en doute [D-20261222-",
-    "181cdc2 [autre] essayer la page comme un lecteur avant de publier [D-20261221-3]",
-    "d825d78 [autre] phrase reformulée déclarée au contrôle du design [D-20261221-2]",
-    "b00903a [autre] actualités, lien de l'article aussi pour les non confirmées [D-2026122",
-    "08cf8b8 [autre] actualités, liens en français ou en anglais seulement [D-20261221-1]"
+    "d9a7aed [journaux] Journaux : collecte du 2026-12-22, 8 h (337 articles, 20 journaux)"
    ]
   },
   {
    "nom": "design",
    "titre": "Design : aucune information retirée de la page",
    "niveau": "ok",
-   "resume": "2 changement(s) de la page, 0 retrait(s), 0 point(s) à revoir",
-   "details": [
-    "b00903a « actualités, lien de l'article aussi pour les non c » : rien de retiré",
-    "dd4b842 « Design : PEA à vérifier dans la fiche d'un titre e » : rien de retiré"
-   ]
+   "resume": "page inchangée depuis 30 h",
+   "details": []
   },
   {
    "nom": "decisions",
@@ -136,7 +132,9 @@
    "titre": "Confidentialité (dépôt public)",
    "niveau": "ok",
    "resume": "aucune information personnelle trouvée",
-   "details": []
+   "details": [
+    "termes protégés : vérifiés chaque jour par le vérificateur du code (clé absente ici)"
+   ]
   },
   {
    "nom": "eligibilite",
